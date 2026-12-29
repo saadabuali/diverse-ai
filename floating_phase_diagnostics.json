@@ -1,0 +1,416 @@
+{
+  "rows": [
+    {
+      "coverage": 0.24026918411254883,
+      "unique": 2.3984375,
+      "valid": 0.08935546875,
+      "solved": 0.93359375,
+      "kind": "noise",
+      "scale": 0.5,
+      "seed": 0,
+      "inference_cpu_s": 0.004794129
+    },
+    {
+      "coverage": 0.24502187967300415,
+      "unique": 2.390625,
+      "valid": 0.088134765625,
+      "solved": 0.9453125,
+      "kind": "noise",
+      "scale": 1.0,
+      "seed": 0,
+      "inference_cpu_s": 0.004866497
+    },
+    {
+      "coverage": 0.24899789690971375,
+      "unique": 2.4296875,
+      "valid": 0.0921630859375,
+      "solved": 0.93359375,
+      "kind": "phase",
+      "scale": 0.5,
+      "seed": 0,
+      "inference_cpu_s": 0.003640521
+    },
+    {
+      "coverage": 0.25136080384254456,
+      "unique": 2.40234375,
+      "valid": 0.0904541015625,
+      "solved": 0.94140625,
+      "kind": "phase",
+      "scale": 1.0,
+      "seed": 0,
+      "inference_cpu_s": 0.003422107
+    },
+    {
+      "coverage": 0.2622781991958618,
+      "unique": 2.54296875,
+      "valid": 0.096435546875,
+      "solved": 0.9453125,
+      "kind": "phase",
+      "scale": 0.5,
+      "seed": 1,
+      "inference_cpu_s": 0.003026868
+    },
+    {
+      "coverage": 0.2586402893066406,
+      "unique": 2.46875,
+      "valid": 0.093017578125,
+      "solved": 0.95703125,
+      "kind": "phase",
+      "scale": 1.0,
+      "seed": 1,
+      "inference_cpu_s": 0.004124713
+    },
+    {
+      "coverage": 0.2626892030239105,
+      "unique": 2.53125,
+      "valid": 0.0955810546875,
+      "solved": 0.9453125,
+      "kind": "noise",
+      "scale": 0.5,
+      "seed": 1,
+      "inference_cpu_s": 0.003327926
+    },
+    {
+      "coverage": 0.25733453035354614,
+      "unique": 2.4921875,
+      "valid": 0.09375,
+      "solved": 0.9375,
+      "kind": "noise",
+      "scale": 1.0,
+      "seed": 1,
+      "inference_cpu_s": 0.003776595
+    },
+    {
+      "coverage": 0.25613951683044434,
+      "unique": 2.4765625,
+      "valid": 0.0953369140625,
+      "solved": 0.9296875,
+      "kind": "noise",
+      "scale": 0.5,
+      "seed": 2,
+      "inference_cpu_s": 0.003215549
+    },
+    {
+      "coverage": 0.2527941167354584,
+      "unique": 2.40234375,
+      "valid": 0.0911865234375,
+      "solved": 0.921875,
+      "kind": "noise",
+      "scale": 1.0,
+      "seed": 2,
+      "inference_cpu_s": 0.003615745
+    },
+    {
+      "coverage": 0.24918232858181,
+      "unique": 2.49609375,
+      "valid": 0.09814453125,
+      "solved": 0.92578125,
+      "kind": "phase",
+      "scale": 0.5,
+      "seed": 2,
+      "inference_cpu_s": 0.004582044
+    },
+    {
+      "coverage": 0.2541004419326782,
+      "unique": 2.515625,
+      "valid": 0.09765625,
+      "solved": 0.92578125,
+      "kind": "phase",
+      "scale": 1.0,
+      "seed": 2,
+      "inference_cpu_s": 0.003956943
+    },
+    {
+      "coverage": 0.2547703981399536,
+      "unique": 2.39453125,
+      "valid": 0.091796875,
+      "solved": 0.953125,
+      "kind": "phase",
+      "scale": 0.5,
+      "seed": 3,
+      "inference_cpu_s": 0.005072333
+    },
+    {
+      "coverage": 0.2564442753791809,
+      "unique": 2.39453125,
+      "valid": 0.0911865234375,
+      "solved": 0.96484375,
+      "kind": "phase",
+      "scale": 1.0,
+      "seed": 3,
+      "inference_cpu_s": 0.004996621
+    },
+    {
+      "coverage": 0.2476104199886322,
+      "unique": 2.421875,
+      "valid": 0.089599609375,
+      "solved": 0.93359375,
+      "kind": "noise",
+      "scale": 0.5,
+      "seed": 3,
+      "inference_cpu_s": 0.003774452
+    },
+    {
+      "coverage": 0.24992333352565765,
+      "unique": 2.4453125,
+      "valid": 0.09130859375,
+      "solved": 0.9296875,
+      "kind": "noise",
+      "scale": 1.0,
+      "seed": 3,
+      "inference_cpu_s": 0.003763314
+    },
+    {
+      "coverage": 0.27592435479164124,
+      "unique": 2.6015625,
+      "valid": 0.094482421875,
+      "solved": 0.94921875,
+      "kind": "noise",
+      "scale": 0.5,
+      "seed": 4,
+      "inference_cpu_s": 0.003677787
+    },
+    {
+      "coverage": 0.2796778678894043,
+      "unique": 2.62890625,
+      "valid": 0.095458984375,
+      "solved": 0.953125,
+      "kind": "noise",
+      "scale": 1.0,
+      "seed": 4,
+      "inference_cpu_s": 0.004613771
+    },
+    {
+      "coverage": 0.2732386887073517,
+      "unique": 2.62109375,
+      "valid": 0.09814453125,
+      "solved": 0.9375,
+      "kind": "phase",
+      "scale": 0.5,
+      "seed": 4,
+      "inference_cpu_s": 0.003467904
+    },
+    {
+      "coverage": 0.27035972476005554,
+      "unique": 2.62109375,
+      "valid": 0.09765625,
+      "solved": 0.9375,
+      "kind": "phase",
+      "scale": 1.0,
+      "seed": 4,
+      "inference_cpu_s": 0.003645369
+    },
+    {
+      "coverage": 0.2505115270614624,
+      "unique": 2.38671875,
+      "valid": 0.094482421875,
+      "solved": 0.9453125,
+      "kind": "phase",
+      "scale": 0.5,
+      "seed": 5,
+      "inference_cpu_s": 0.003550317
+    },
+    {
+      "coverage": 0.2465488165616989,
+      "unique": 2.37890625,
+      "valid": 0.0924072265625,
+      "solved": 0.93359375,
+      "kind": "phase",
+      "scale": 1.0,
+      "seed": 5,
+      "inference_cpu_s": 0.00343169
+    },
+    {
+      "coverage": 0.2519712746143341,
+      "unique": 2.42578125,
+      "valid": 0.0928955078125,
+      "solved": 0.94921875,
+      "kind": "noise",
+      "scale": 0.5,
+      "seed": 5,
+      "inference_cpu_s": 0.003982347
+    },
+    {
+      "coverage": 0.2575080692768097,
+      "unique": 2.46484375,
+      "valid": 0.093994140625,
+      "solved": 0.96484375,
+      "kind": "noise",
+      "scale": 1.0,
+      "seed": 5,
+      "inference_cpu_s": 0.004045835
+    },
+    {
+      "coverage": 0.26808375120162964,
+      "unique": 2.59765625,
+      "valid": 0.097900390625,
+      "solved": 0.96875,
+      "kind": "noise",
+      "scale": 0.5,
+      "seed": 6,
+      "inference_cpu_s": 0.003597257
+    },
+    {
+      "coverage": 0.2586720883846283,
+      "unique": 2.5078125,
+      "valid": 0.09521484375,
+      "solved": 0.95703125,
+      "kind": "noise",
+      "scale": 1.0,
+      "seed": 6,
+      "inference_cpu_s": 0.003744026
+    },
+    {
+      "coverage": 0.2653924822807312,
+      "unique": 2.60546875,
+      "valid": 0.100341796875,
+      "solved": 0.96484375,
+      "kind": "phase",
+      "scale": 0.5,
+      "seed": 6,
+      "inference_cpu_s": 0.004037122
+    },
+    {
+      "coverage": 0.26428866386413574,
+      "unique": 2.57421875,
+      "valid": 0.09765625,
+      "solved": 0.96484375,
+      "kind": "phase",
+      "scale": 1.0,
+      "seed": 6,
+      "inference_cpu_s": 0.004301756
+    },
+    {
+      "coverage": 0.256542831659317,
+      "unique": 2.5,
+      "valid": 0.0936279296875,
+      "solved": 0.91796875,
+      "kind": "phase",
+      "scale": 0.5,
+      "seed": 7,
+      "inference_cpu_s": 0.005560241
+    },
+    {
+      "coverage": 0.2573775351047516,
+      "unique": 2.4921875,
+      "valid": 0.093017578125,
+      "solved": 0.953125,
+      "kind": "phase",
+      "scale": 1.0,
+      "seed": 7,
+      "inference_cpu_s": 0.004084523
+    },
+    {
+      "coverage": 0.2513166666030884,
+      "unique": 2.453125,
+      "valid": 0.091064453125,
+      "solved": 0.9375,
+      "kind": "noise",
+      "scale": 0.5,
+      "seed": 7,
+      "inference_cpu_s": 0.004763925
+    },
+    {
+      "coverage": 0.2458333820104599,
+      "unique": 2.40234375,
+      "valid": 0.0885009765625,
+      "solved": 0.94921875,
+      "kind": "noise",
+      "scale": 1.0,
+      "seed": 7,
+      "inference_cpu_s": 0.004763103
+    },
+    {
+      "coverage": 0.25453776121139526,
+      "unique": 2.4609375,
+      "valid": 0.0927734375,
+      "solved": 0.953125,
+      "kind": "noise",
+      "scale": 0.5,
+      "seed": 8,
+      "inference_cpu_s": 0.00400869
+    },
+    {
+      "coverage": 0.25610536336898804,
+      "unique": 2.46484375,
+      "valid": 0.09326171875,
+      "solved": 0.953125,
+      "kind": "noise",
+      "scale": 1.0,
+      "seed": 8,
+      "inference_cpu_s": 0.003470609
+    },
+    {
+      "coverage": 0.25573039054870605,
+      "unique": 2.45703125,
+      "valid": 0.095458984375,
+      "solved": 0.9296875,
+      "kind": "phase",
+      "scale": 0.5,
+      "seed": 8,
+      "inference_cpu_s": 0.003492782
+    },
+    {
+      "coverage": 0.25394079089164734,
+      "unique": 2.421875,
+      "valid": 0.0936279296875,
+      "solved": 0.94921875,
+      "kind": "phase",
+      "scale": 1.0,
+      "seed": 8,
+      "inference_cpu_s": 0.003731107
+    },
+    {
+      "coverage": 0.24810662865638733,
+      "unique": 2.37109375,
+      "valid": 0.0904541015625,
+      "solved": 0.92578125,
+      "kind": "phase",
+      "scale": 0.5,
+      "seed": 9,
+      "inference_cpu_s": 0.003131183
+    },
+    {
+      "coverage": 0.2504160404205322,
+      "unique": 2.3515625,
+      "valid": 0.0885009765625,
+      "solved": 0.9375,
+      "kind": "phase",
+      "scale": 1.0,
+      "seed": 9,
+      "inference_cpu_s": 0.003253445
+    },
+    {
+      "coverage": 0.24061386287212372,
+      "unique": 2.27734375,
+      "valid": 0.0875244140625,
+      "solved": 0.9453125,
+      "kind": "noise",
+      "scale": 0.5,
+      "seed": 9,
+      "inference_cpu_s": 0.00363282
+    },
+    {
+      "coverage": 0.24546726047992706,
+      "unique": 2.37109375,
+      "valid": 0.0897216796875,
+      "solved": 0.9296875,
+      "kind": "noise",
+      "scale": 1.0,
+      "seed": 9,
+      "inference_cpu_s": 0.004000548
+    }
+  ],
+  "active_memory": {
+    "noise": {
+      "preexisting_bytes": 100608,
+      "peak_bytes": 1461504,
+      "peak_extra_bytes": 1360896
+    },
+    "phase": {
+      "preexisting_bytes": 100608,
+      "peak_bytes": 1485056,
+      "peak_extra_bytes": 1384448
+    }
+  }
+}

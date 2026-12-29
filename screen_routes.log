@@ -1,27 +1,84 @@
-routes 701 dense_rms 1295 66 [('bit', 65.62, 20.48), ('pair', 65.62, 0.0), ('triple', 65.53, 0.0)]
-routes 701 densewide_rms 1404 70 [('bit', 66.06, 0.0), ('pair', 66.06, 0.0), ('triple', 65.62, 0.0)]
-routes 701 dense_adam 1295 54 [('bit', 56.25, 4.13), ('pair', 56.25, 0.0), ('triple', 56.64, 4.13)]
-routes 701 pair_static_adam 1343 45 [('joint', 53.37, 0.0)]
-routes 701 pair_static_rms 1343 48 [('joint', 64.5, 0.0)]
-routes 701 pair_input_rms 1367 47 [('joint', 63.53, 0.0)]
-routes 701 scn 1351 47 [('bit', 54.3, 5.86), ('pair', 54.3, 0.0), ('triple', 54.69, 0.0)]
-routes 701 dense_ada 1295 57 [('bit', 56.4, 26.9), ('pair', 56.4, 0.0), ('triple', 56.4, 0.0)]
-routes 701 triple_static_rms 1391 48 [('joint', 65.48, 0.0)]
-routes 702 densewide_rms 1404 68 [('bit', 63.72, 0.0), ('pair', 63.72, 0.0), ('triple', 63.96, 0.0)]
-routes 702 dense_rms 1295 57 [('bit', 59.42, 13.11), ('pair', 59.42, 0.0), ('triple', 59.62, 7.96)]
-routes 702 scn 1351 51 [('bit', 54.88, 16.02), ('pair', 54.88, 0.0), ('triple', 54.93, 0.0)]
-routes 702 triple_static_rms 1391 41 [('joint', 58.98, 0.0)]
-routes 702 pair_static_rms 1343 32 [('joint', 54.15, 0.0)]
-routes 702 pair_static_adam 1343 84 [('joint', 61.23, 23.24)]
-routes 702 dense_adam 1295 164 [('bit', 72.12, 71.0), ('pair', 72.12, 47.17), ('triple', 71.53, 29.57)]
-routes 702 dense_ada 1295 164 [('bit', 76.37, 68.58), ('pair', 76.37, 44.43), ('triple', 77.34, 18.82)]
-routes 702 pair_input_rms 1367 123 [('joint', 69.43, 45.14)]
-routes 703 scn 1351 135 [('bit', 71.0, 64.6), ('pair', 71.0, 39.82), ('triple', 71.58, 29.13)]
-routes 703 pair_static_adam 1343 88 [('joint', 64.01, 28.69)]
-routes 703 dense_rms 1295 213 [('bit', 72.56, 67.7), ('pair', 72.56, 48.75), ('triple', 72.51, 13.99)]
-routes 703 dense_ada 1295 168 [('bit', 75.93, 73.54), ('pair', 75.93, 35.84), ('triple', 75.63, 32.4)]
-routes 703 dense_adam 1295 185 [('bit', 71.83, 71.83), ('pair', 71.83, 31.52), ('triple', 71.48, 48.66)]
-routes 703 densewide_rms 1404 214 [('bit', 75.68, 73.39), ('pair', 75.68, 11.5), ('triple', 75.0, 51.51)]
-routes 703 pair_static_rms 1343 107 [('joint', 68.26, 43.95)]
-routes 703 triple_static_rms 1391 114 [('joint', 69.24, 27.49)]
-routes 703 pair_input_rms 1367 143 [('joint', 72.22, 14.26)]
+routes 301 orth_reg iid 393 50.34 21.39
+routes 301 orth_reg stratified 393 32.89 22.8
+routes 301 orth_reg structured 393 77.78 35.06
+routes 301 compact7 iid 496 45.41 19.19
+routes 301 compact7 stratified 496 52.69 18.99
+routes 301 compact7 structured 496 70.65 30.66
+routes 301 learned7 iid 511 52.83 21.24
+routes 301 learned7 stratified 511 51.81 23.1
+routes 301 learned7 structured 511 79.15 36.62
+routes 301 dense_same iid 663 51.46 21.19
+routes 301 dense_same stratified 663 50.81 22.95
+routes 301 dense_same structured 663 78.66 39.4
+routes 301 dense_matched iid 676 49.87 21.04
+routes 301 dense_matched stratified 676 49.63 22.56
+routes 301 dense_matched structured 676 75.54 38.72
+routes 301 compact_dense iid 646 42.92 16.5
+routes 301 compact_dense stratified 646 42.29 16.8
+routes 301 compact_dense structured 646 70.56 32.86
+routes 301 fused7 iid 502 52.41 21.14
+routes 301 fused7 stratified 502 51.29 23.34
+routes 301 fused7 structured 502 79.0 36.43
+routes 301 fusedcompact iid 515 45.87 18.41
+routes 301 fusedcompact stratified 515 46.52 18.8
+routes 301 fusedcompact structured 515 71.14 31.05
+routes 301 fused_orthinit iid 506 54.17 25.24
+routes 301 fused_orthinit stratified 506 54.74 25.29
+routes 301 fused_orthinit structured 506 83.74 39.89
+CLASSICAL 301 [{"cov": 100.0, "ms": 1.29407, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.416471, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.283865, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.689005, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.331505, "accuracy": 1.0, "attempts": 8}]
+routes 302 orth_reg iid 423 50.05 20.46
+routes 302 orth_reg stratified 423 50.8 23.97
+routes 302 orth_reg structured 423 75.39 36.72
+routes 302 compact7 iid 521 44.22 18.16
+routes 302 compact7 stratified 521 44.87 16.7
+routes 302 compact7 structured 521 69.43 28.61
+routes 302 compact_dense iid 671 34.93 15.72
+routes 302 compact_dense stratified 671 29.85 16.31
+routes 302 compact_dense structured 671 71.58 33.89
+routes 302 fused_orthinit iid 475 54.36 24.07
+routes 302 fused_orthinit stratified 475 53.71 23.83
+routes 302 fused_orthinit structured 475 81.88 41.26
+routes 302 dense_same iid 645 49.89 22.36
+routes 302 dense_same stratified 645 60.89 21.83
+routes 302 dense_same structured 645 78.37 39.7
+routes 302 learned7 iid 394 49.56 20.75
+routes 302 learned7 stratified 394 49.32 21.24
+routes 302 learned7 structured 394 74.9 35.79
+routes 302 fusedcompact iid 492 43.93 17.04
+routes 302 fusedcompact stratified 492 45.57 16.85
+routes 302 fusedcompact structured 492 68.12 28.66
+routes 302 dense_matched iid 606 48.37 21.19
+routes 302 dense_matched stratified 606 49.37 21.58
+routes 302 dense_matched structured 606 77.1 38.13
+routes 302 fused7 iid 430 50.02 21.83
+routes 302 fused7 stratified 430 51.77 22.41
+routes 302 fused7 structured 430 76.22 37.4
+CLASSICAL 302 [{"cov": 100.0, "ms": 1.32128, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.331516, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.328831, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.27434, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.30102, "accuracy": 1.0, "attempts": 8}]
+routes 303 dense_matched iid 569 49.19 19.14
+routes 303 dense_matched stratified 569 49.51 21.04
+routes 303 dense_matched structured 569 75.1 38.09
+routes 303 compact7 iid 512 46.39 17.82
+routes 303 compact7 stratified 512 46.0 18.46
+routes 303 compact7 structured 512 69.68 29.74
+routes 303 orth_reg iid 396 49.5 22.66
+routes 303 orth_reg stratified 396 51.66 22.22
+routes 303 orth_reg structured 396 75.98 35.74
+routes 303 dense_same iid 636 51.48 21.44
+routes 303 dense_same stratified 636 51.06 20.9
+routes 303 dense_same structured 636 77.15 38.57
+routes 303 fused_orthinit iid 484 53.81 24.07
+routes 303 fused_orthinit stratified 484 53.24 24.85
+routes 303 fused_orthinit structured 484 80.08 40.19
+routes 303 fused7 iid 495 52.1 22.61
+routes 303 fused7 stratified 495 51.86 23.44
+routes 303 fused7 structured 495 76.32 36.18
+routes 303 fusedcompact iid 500 46.57 17.68
+routes 303 fusedcompact stratified 500 44.19 18.36
+routes 303 fusedcompact structured 500 69.29 29.83
+routes 303 compact_dense iid 600 40.95 15.77
+routes 303 compact_dense stratified 600 41.03 16.06
+routes 303 compact_dense structured 600 70.07 32.03
+routes 303 learned7 iid 480 50.76 21.29
+routes 303 learned7 stratified 480 46.45 22.56
+routes 303 learned7 structured 480 76.03 34.96
+CLASSICAL 303 [{"cov": 100.0, "ms": 1.169004, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.148263, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.191647, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.075185, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.05173, "accuracy": 1.0, "attempts": 8}]

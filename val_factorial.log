@@ -1,82 +1,362 @@
 /opt/pyvenv/lib/python3.13/site-packages/torch/profiler/profiler.py:217: UserWarning: Warning: Profiler clears events at the end of each cycle.Only events from the current cycle will be reported.To keep events across cycles, set acc_events=True.
   _warn_once(
-factorial 711 dense_ada 1295 51 [('bit', 34.33, 0.0)]
-factorial 711 densewide_rms 1404 54 [('bit', 71.63, 7.42), ('pair', 71.63, 0.0), ('triple', 72.22, 0.0)]
-factorial 711 pair_input_rms 1367 32 [('joint', 49.9, 0.0)]
-factorial 711 full_adam 2832 101 [('bit', 81.69, 31.01)]
-factorial 711 scn 1351 22 [('bit', 18.9, 0.0)]
-factorial 711 dense_rms 1295 66 [('bit', 73.05, 26.46), ('pair', 73.05, 0.0), ('triple', 72.95, 0.0)]
-factorial 711 full_rms 2832 102 [('bit', 81.69, 18.97)]
-factorial 711 triple_static_rms 1391 34 [('joint', 51.07, 0.0)]
-factorial 712 full_adam 2832 90 [('bit', 73.97, 11.01)]
-factorial 712 pair_input_rms 1367 38 [('joint', 55.18, 0.0)]
-factorial 712 full_rms 2832 90 [('bit', 79.69, 26.88)]
-factorial 712 scn 1351 41 [('bit', 29.35, 2.32)]
-factorial 712 densewide_rms 1404 55 [('bit', 74.85, 20.14), ('pair', 74.85, 0.0), ('triple', 75.63, 0.0)]
-factorial 712 triple_static_rms 1391 35 [('joint', 49.85, 0.0)]
-factorial 712 dense_ada 1295 52 [('bit', 30.27, 3.47)]
-factorial 712 dense_rms 1295 63 [('bit', 63.18, 14.55), ('pair', 63.18, 0.0), ('triple', 63.38, 0.0)]
-factorial 713 scn 1351 42 [('bit', 36.38, 0.0)]
-factorial 713 densewide_rms 1404 57 [('bit', 68.36, 0.0), ('pair', 68.36, 0.0), ('triple', 67.82, 0.0)]
-factorial 713 pair_input_rms 1367 39 [('joint', 53.42, 0.0)]
-factorial 713 triple_static_rms 1391 39 [('joint', 59.52, 0.0)]
-factorial 713 dense_rms 1295 57 [('bit', 64.6, 15.04), ('pair', 64.6, 0.0), ('triple', 64.7, 0.0)]
-factorial 713 full_adam 2832 88 [('bit', 73.34, 7.5)]
-factorial 713 dense_ada 1295 47 [('bit', 35.11, 5.1)]
-factorial 713 full_rms 2832 98 [('bit', 84.57, 19.04)]
-factorial 714 dense_rms 1295 60 [('bit', 46.44, 18.97), ('pair', 46.44, 0.0), ('triple', 45.95, 0.0)]
-factorial 714 densewide_rms 1404 69 [('bit', 78.52, 11.21), ('pair', 78.52, 0.0), ('triple', 78.27, 0.0)]
-factorial 714 triple_static_rms 1391 44 [('joint', 44.34, 2.88)]
-factorial 714 full_adam 2832 108 [('bit', 73.97, 16.5)]
-factorial 714 scn 1351 44 [('bit', 29.79, 7.67)]
-factorial 714 pair_input_rms 1367 39 [('joint', 38.13, 0.0)]
-factorial 714 full_rms 2832 95 [('bit', 84.38, 0.0)]
-factorial 714 dense_ada 1295 35 [('bit', 20.07, 0.0)]
-factorial 715 full_rms 2832 103 [('bit', 81.2, 9.55)]
-factorial 715 dense_rms 1295 62 [('bit', 59.96, 20.58), ('pair', 59.96, 0.0), ('triple', 59.52, 0.0)]
-factorial 715 triple_static_rms 1391 39 [('joint', 52.2, 0.0)]
-factorial 715 full_adam 2832 74 [('bit', 75.05, 15.31)]
-factorial 715 dense_ada 1295 36 [('bit', 22.56, 20.19)]
-factorial 715 densewide_rms 1404 41 [('bit', 54.69, 15.92), ('pair', 54.69, 0.0), ('triple', 54.64, 0.0)]
-factorial 715 pair_input_rms 1367 35 [('joint', 52.83, 0.0)]
-factorial 715 scn 1351 42 [('bit', 31.79, 0.0)]
-factorial 716 densewide_rms 1404 69 [('bit', 71.29, 48.58), ('pair', 71.29, 0.0), ('triple', 71.34, 0.0)]
-factorial 716 full_rms 2832 120 [('bit', 84.42, 54.59)]
-factorial 716 triple_static_rms 1391 44 [('joint', 61.04, 8.86)]
-factorial 716 dense_rms 1295 88 [('bit', 76.61, 24.68), ('pair', 76.61, 0.0), ('triple', 77.0, 0.0)]
-factorial 716 full_adam 2832 132 [('bit', 89.4, 62.65)]
-factorial 716 scn 1351 60 [('bit', 46.29, 12.7)]
-factorial 716 dense_ada 1295 55 [('bit', 39.31, 16.8)]
-factorial 716 pair_input_rms 1367 50 [('joint', 63.87, 0.0)]
-factorial 717 triple_static_rms 1391 52 [('joint', 74.12, 0.0)]
-factorial 717 scn 1351 55 [('bit', 37.79, 4.3)]
-factorial 717 pair_input_rms 1367 52 [('joint', 70.65, 0.0)]
-factorial 717 full_rms 2832 112 [('bit', 92.14, 24.27)]
-factorial 717 densewide_rms 1404 57 [('bit', 74.12, 14.26), ('pair', 74.12, 0.0), ('triple', 74.71, 0.0)]
-factorial 717 full_adam 2832 92 [('bit', 82.57, 24.98)]
-factorial 717 dense_ada 1295 67 [('bit', 43.99, 13.75)]
-factorial 717 dense_rms 1295 83 [('bit', 85.25, 70.36), ('pair', 85.25, 0.0), ('triple', 85.21, 0.0)]
-factorial 718 dense_ada 1295 73 [('bit', 51.22, 30.44)]
-factorial 718 densewide_rms 1404 84 [('bit', 81.93, 36.55), ('pair', 81.93, 30.71), ('triple', 81.93, 0.0)]
-factorial 718 scn 1351 67 [('bit', 55.76, 26.42)]
-factorial 718 full_rms 2832 148 [('bit', 85.4, 24.05)]
-factorial 718 triple_static_rms 1391 60 [('joint', 61.82, 0.0)]
-factorial 718 full_adam 2832 138 [('bit', 82.96, 68.21)]
-factorial 718 pair_input_rms 1367 52 [('joint', 63.18, 0.0)]
-factorial 718 dense_rms 1295 89 [('bit', 78.03, 29.93), ('pair', 78.03, 27.73), ('triple', 77.54, 7.47)]
-factorial 719 dense_rms 1295 101 [('bit', 73.14, 56.74), ('pair', 73.14, 0.0), ('triple', 74.17, 7.71)]
-factorial 719 triple_static_rms 1391 55 [('joint', 50.98, 7.42)]
-factorial 719 dense_ada 1295 87 [('bit', 48.97, 31.91)]
-factorial 719 scn 1351 75 [('bit', 61.67, 41.6)]
-factorial 719 densewide_rms 1404 106 [('bit', 76.22, 38.65), ('pair', 76.22, 23.88), ('triple', 76.81, 27.54)]
-factorial 719 full_rms 2832 148 [('bit', 84.91, 52.69)]
-factorial 719 pair_input_rms 1367 50 [('joint', 52.44, 0.0)]
-factorial 719 full_adam 2832 150 [('bit', 80.57, 71.12)]
-factorial 720 full_rms 2832 154 [('bit', 89.45, 59.35)]
-factorial 720 densewide_rms 1404 104 [('bit', 83.35, 75.17), ('pair', 83.35, 25.07), ('triple', 83.59, 30.13)]
-factorial 720 triple_static_rms 1391 77 [('joint', 70.8, 13.65)]
-factorial 720 dense_ada 1295 85 [('bit', 63.28, 54.47)]
-factorial 720 full_adam 2832 203 [('bit', 91.11, 62.08)]
-factorial 720 dense_rms 1295 119 [('bit', 79.49, 60.89), ('pair', 79.49, 63.01), ('triple', 79.83, 0.0)]
-factorial 720 scn 1351 91 [('bit', 80.03, 57.18)]
-factorial 720 pair_input_rms 1367 83 [('joint', 68.51, 16.11)]
+factorial 401 fused7 stratified 474 80.05 57.62
+factorial 401 fused7 structured 474 95.75 75.63
+factorial 401 fused7 iid 474 79.52 52.25
+factorial 401 fused7 stream 474 95.75 76.71
+factorial 401 dense_matched stratified 660 75.99 46.58
+factorial 401 dense_matched structured 660 95.85 73.54
+factorial 401 dense_matched iid 660 76.86 42.04
+factorial 401 dense_matched stream 660 95.85 72.95
+factorial 401 fused_orthinit stratified 513 81.4 57.52
+factorial 401 fused_orthinit structured 513 96.63 78.32
+factorial 401 fused_orthinit iid 513 86.87 52.69
+factorial 401 fused_orthinit stream 513 96.63 78.08
+factorial 401 compact_dense stratified 675 46.31 16.16
+factorial 401 compact_dense structured 675 80.32 39.4
+factorial 401 compact_dense iid 675 46.24 16.26
+factorial 401 compact_dense stream 675 80.32 39.99
+factorial 401 compact_orthinit stratified 514 62.6 34.67
+factorial 401 compact_orthinit structured 514 87.84 52.59
+factorial 401 compact_orthinit iid 514 62.35 32.32
+factorial 401 compact_orthinit stream 514 87.84 51.76
+factorial 401 learned7 stratified 538 81.71 57.76
+factorial 401 learned7 structured 538 96.24 76.37
+factorial 401 learned7 iid 538 80.47 53.08
+factorial 401 learned7 stream 538 96.24 76.61
+factorial 401 compact7 stratified 516 70.38 39.55
+factorial 401 compact7 structured 516 92.87 64.55
+factorial 401 compact7 iid 516 69.56 37.16
+factorial 401 compact7 stream 516 92.87 62.99
+factorial 401 dense_same stratified 666 76.92 45.9
+factorial 401 dense_same structured 666 94.29 72.85
+factorial 401 dense_same iid 666 76.2 42.38
+factorial 401 dense_same stream 666 94.29 70.95
+factorial 401 orth_reg stratified 420 79.35 55.71
+factorial 401 orth_reg structured 420 95.21 74.02
+factorial 401 orth_reg iid 420 79.09 50.34
+factorial 401 orth_reg stream 420 95.21 74.17
+factorial 402 learned7 iid 532 73.24 49.71
+factorial 402 learned7 structured 532 94.19 66.41
+factorial 402 learned7 stratified 532 74.79 53.37
+factorial 402 learned7 stream 532 94.19 66.31
+factorial 402 compact7 iid 557 64.94 39.75
+factorial 402 compact7 structured 557 88.53 56.3
+factorial 402 compact7 stratified 557 64.96 40.67
+factorial 402 compact7 stream 557 88.53 56.88
+factorial 402 fused7 iid 526 73.57 50.05
+factorial 402 fused7 structured 526 94.24 65.23
+factorial 402 fused7 stratified 526 74.38 52.78
+factorial 402 fused7 stream 526 94.24 66.75
+factorial 402 dense_same iid 709 75.54 38.53
+factorial 402 dense_same structured 709 90.97 60.79
+factorial 402 dense_same stratified 709 70.38 39.99
+factorial 402 dense_same stream 709 90.97 60.4
+factorial 402 compact_dense iid 670 64.83 32.28
+factorial 402 compact_dense structured 670 90.04 62.3
+factorial 402 compact_dense stratified 670 65.22 36.13
+factorial 402 compact_dense stream 670 90.04 61.43
+factorial 402 fused_orthinit iid 501 83.98 58.11
+factorial 402 fused_orthinit structured 501 97.85 83.98
+factorial 402 fused_orthinit stratified 501 84.83 59.72
+factorial 402 fused_orthinit stream 501 97.85 80.52
+factorial 402 orth_reg iid 418 70.61 46.34
+factorial 402 orth_reg structured 418 93.65 63.13
+factorial 402 orth_reg stratified 418 70.78 46.92
+factorial 402 orth_reg stream 418 93.65 62.65
+factorial 402 dense_matched iid 647 75.31 45.02
+factorial 402 dense_matched structured 647 95.02 71.24
+factorial 402 dense_matched stratified 647 76.86 44.58
+factorial 402 dense_matched stream 647 95.02 68.7
+factorial 402 compact_orthinit iid 420 61.31 34.91
+factorial 402 compact_orthinit structured 420 87.89 54.83
+factorial 402 compact_orthinit stratified 420 61.28 37.3
+factorial 402 compact_orthinit stream 420 87.89 54.83
+factorial 403 compact_dense stream 612 71.92 36.13
+factorial 403 compact_dense iid 612 39.63 12.79
+factorial 403 compact_dense structured 612 71.92 36.23
+factorial 403 compact_dense stratified 612 40.59 14.79
+factorial 403 compact7 stream 474 86.57 66.16
+factorial 403 compact7 iid 474 74.51 41.41
+factorial 403 compact7 structured 474 95.75 67.09
+factorial 403 compact7 stratified 474 73.65 44.87
+factorial 403 fused7 stream 430 91.31 60.35
+factorial 403 fused7 iid 430 66.28 43.26
+factorial 403 fused7 structured 430 91.31 61.57
+factorial 403 fused7 stratified 430 68.29 46.44
+factorial 403 fused_orthinit stream 482 97.61 77.0
+factorial 403 fused_orthinit iid 482 80.6 54.25
+factorial 403 fused_orthinit structured 482 97.61 77.88
+factorial 403 fused_orthinit stratified 482 80.75 56.01
+factorial 403 compact_orthinit stream 514 93.26 61.33
+factorial 403 compact_orthinit iid 514 70.1 39.16
+factorial 403 compact_orthinit structured 514 93.26 63.96
+factorial 403 compact_orthinit stratified 514 69.34 39.84
+factorial 403 dense_same stream 668 94.87 72.27
+factorial 403 dense_same iid 668 76.63 43.55
+factorial 403 dense_same structured 668 94.87 73.44
+factorial 403 dense_same stratified 668 76.61 45.8
+factorial 403 dense_matched stream 542 91.65 63.57
+factorial 403 dense_matched iid 542 69.24 31.88
+factorial 403 dense_matched structured 542 91.65 64.75
+factorial 403 dense_matched stratified 542 66.78 34.38
+factorial 403 orth_reg stream 397 96.48 73.14
+factorial 403 orth_reg iid 397 78.81 51.17
+factorial 403 orth_reg structured 397 96.48 73.78
+factorial 403 orth_reg stratified 397 78.17 53.81
+factorial 403 learned7 stream 528 90.97 60.4
+factorial 403 learned7 iid 528 68.98 44.58
+factorial 403 learned7 structured 528 90.97 61.33
+factorial 403 learned7 stratified 528 69.21 47.36
+factorial 404 orth_reg iid 402 69.97 42.68
+factorial 404 orth_reg structured 402 92.04 59.86
+factorial 404 orth_reg stream 402 92.04 59.81
+factorial 404 orth_reg stratified 402 70.28 44.43
+factorial 404 compact7 iid 529 59.08 29.44
+factorial 404 compact7 structured 529 88.04 48.0
+factorial 404 compact7 stream 529 88.04 46.83
+factorial 404 compact7 stratified 529 58.41 31.25
+factorial 404 dense_same iid 668 64.78 34.18
+factorial 404 dense_same structured 668 91.06 56.93
+factorial 404 dense_same stream 668 91.06 56.93
+factorial 404 dense_same stratified 668 64.32 35.25
+factorial 404 learned7 iid 523 68.67 46.78
+factorial 404 learned7 structured 523 93.46 61.23
+factorial 404 learned7 stream 523 93.46 62.21
+factorial 404 learned7 stratified 523 72.15 48.05
+factorial 404 dense_matched iid 655 72.87 39.65
+factorial 404 dense_matched structured 655 91.99 71.0
+factorial 404 dense_matched stream 655 91.99 67.58
+factorial 404 dense_matched stratified 655 72.17 42.14
+factorial 404 compact_orthinit iid 502 68.02 37.45
+factorial 404 compact_orthinit structured 502 90.43 62.35
+factorial 404 compact_orthinit stream 502 90.43 60.55
+factorial 404 compact_orthinit stratified 502 68.57 38.92
+factorial 404 fused_orthinit iid 528 79.05 53.08
+factorial 404 fused_orthinit structured 528 97.51 76.37
+factorial 404 fused_orthinit stream 528 97.51 76.81
+factorial 404 fused_orthinit stratified 528 79.82 55.18
+factorial 404 compact_dense iid 617 48.03 17.92
+factorial 404 compact_dense structured 617 79.05 46.44
+factorial 404 compact_dense stream 617 79.05 46.48
+factorial 404 compact_dense stratified 617 51.58 19.73
+factorial 404 fused7 iid 492 70.98 45.95
+factorial 404 fused7 structured 492 92.48 61.77
+factorial 404 fused7 stream 492 92.48 62.16
+factorial 404 fused7 stratified 492 70.65 45.75
+factorial 405 fused_orthinit iid 537 81.66 54.79
+factorial 405 fused_orthinit structured 537 97.61 80.86
+factorial 405 fused_orthinit stream 537 96.96 79.49
+factorial 405 fused_orthinit stratified 537 82.24 59.96
+factorial 405 fused7 iid 524 81.2 54.69
+factorial 405 fused7 structured 524 97.56 78.61
+factorial 405 fused7 stream 524 97.56 77.98
+factorial 405 fused7 stratified 524 81.74 58.06
+factorial 405 learned7 iid 561 81.05 54.69
+factorial 405 learned7 structured 561 98.68 77.83
+factorial 405 learned7 stream 561 98.68 77.98
+factorial 405 learned7 stratified 561 81.01 59.33
+factorial 405 dense_matched iid 695 74.51 39.84
+factorial 405 dense_matched structured 695 94.34 71.0
+factorial 405 dense_matched stream 695 94.34 70.02
+factorial 405 dense_matched stratified 695 76.09 44.14
+factorial 405 compact_dense iid 676 36.47 13.43
+factorial 405 compact_dense structured 676 72.36 33.89
+factorial 405 compact_dense stream 676 72.36 32.96
+factorial 405 compact_dense stratified 676 39.18 13.57
+factorial 405 orth_reg iid 431 79.67 50.63
+factorial 405 orth_reg structured 431 97.46 75.24
+factorial 405 orth_reg stream 431 97.46 75.34
+factorial 405 orth_reg stratified 431 80.03 54.64
+factorial 405 compact_orthinit iid 534 56.04 23.14
+factorial 405 compact_orthinit structured 534 85.99 40.97
+factorial 405 compact_orthinit stream 534 85.99 38.87
+factorial 405 compact_orthinit stratified 534 55.83 25.34
+factorial 405 compact7 iid 548 68.77 38.53
+factorial 405 compact7 structured 548 92.29 62.11
+factorial 405 compact7 stream 548 92.29 61.47
+factorial 405 compact7 stratified 548 69.12 41.16
+factorial 405 dense_same iid 665 55.63 26.71
+factorial 405 dense_same structured 665 87.79 46.29
+factorial 405 dense_same stream 665 87.79 46.39
+factorial 405 dense_same stratified 665 55.27 29.15
+factorial 406 compact_orthinit stratified 531 74.12 48.73
+factorial 406 compact_orthinit stream 531 92.82 69.68
+factorial 406 compact_orthinit iid 531 73.39 46.09
+factorial 406 compact_orthinit structured 531 92.82 71.04
+factorial 406 dense_same stratified 673 70.74 40.28
+factorial 406 dense_same stream 673 91.55 66.89
+factorial 406 dense_same iid 673 71.27 37.16
+factorial 406 dense_same structured 673 91.55 67.97
+factorial 406 compact7 stratified 544 73.42 47.8
+factorial 406 compact7 stream 544 94.73 69.09
+factorial 406 compact7 iid 544 73.5 43.02
+factorial 406 compact7 structured 544 94.73 71.09
+factorial 406 dense_matched stratified 697 73.71 41.7
+factorial 406 dense_matched stream 697 92.58 69.63
+factorial 406 dense_matched iid 697 73.7 41.55
+factorial 406 dense_matched structured 697 92.58 70.07
+factorial 406 fused_orthinit stratified 565 78.87 57.32
+factorial 406 fused_orthinit stream 565 96.53 74.46
+factorial 406 fused_orthinit iid 565 79.96 53.52
+factorial 406 fused_orthinit structured 565 96.53 74.66
+factorial 406 fused7 stratified 560 58.11 35.74
+factorial 406 fused7 stream 560 85.5 43.95
+factorial 406 fused7 iid 560 58.97 33.5
+factorial 406 fused7 structured 560 85.5 44.14
+factorial 406 compact_dense stratified 695 41.36 13.09
+factorial 406 compact_dense stream 695 71.58 30.52
+factorial 406 compact_dense iid 695 37.19 13.09
+factorial 406 compact_dense structured 695 71.58 30.37
+factorial 406 orth_reg stratified 437 65.06 42.68
+factorial 406 orth_reg stream 437 89.36 57.86
+factorial 406 orth_reg iid 437 65.41 39.5
+factorial 406 orth_reg structured 437 89.36 57.96
+factorial 406 learned7 stratified 540 57.8 35.89
+factorial 406 learned7 stream 540 84.47 43.07
+factorial 406 learned7 iid 540 59.24 32.71
+factorial 406 learned7 structured 540 84.47 44.53
+factorial 407 learned7 stratified 543 67.99 43.8
+factorial 407 learned7 iid 543 67.45 42.82
+factorial 407 learned7 structured 543 92.04 60.06
+factorial 407 learned7 stream 543 92.04 59.67
+factorial 407 fused7 stratified 524 68.02 43.46
+factorial 407 fused7 iid 524 68.05 42.29
+factorial 407 fused7 structured 524 92.04 60.45
+factorial 407 fused7 stream 524 92.04 60.64
+factorial 407 dense_same stratified 685 74.27 44.82
+factorial 407 dense_same iid 685 74.01 42.82
+factorial 407 dense_same structured 685 93.7 72.02
+factorial 407 dense_same stream 685 93.7 72.61
+factorial 407 orth_reg stratified 435 75.99 49.9
+factorial 407 orth_reg iid 435 75.86 48.0
+factorial 407 orth_reg structured 435 92.97 72.8
+factorial 407 orth_reg stream 435 92.97 71.78
+factorial 407 fused_orthinit stratified 526 77.49 54.44
+factorial 407 fused_orthinit iid 526 78.32 50.15
+factorial 407 fused_orthinit structured 526 95.36 75.49
+factorial 407 fused_orthinit stream 526 95.36 72.71
+factorial 407 compact7 stratified 555 70.72 41.46
+factorial 407 compact7 iid 555 71.6 39.4
+factorial 407 compact7 structured 555 92.58 65.38
+factorial 407 compact7 stream 555 92.58 66.36
+factorial 407 compact_orthinit stratified 587 71.03 42.77
+factorial 407 compact_orthinit iid 587 71.94 40.82
+factorial 407 compact_orthinit structured 587 93.7 65.97
+factorial 407 compact_orthinit stream 587 93.7 66.75
+factorial 407 dense_matched stratified 684 72.54 42.68
+factorial 407 dense_matched iid 684 72.18 41.99
+factorial 407 dense_matched structured 684 29.64 70.41
+factorial 407 dense_matched stream 684 93.16 69.09
+factorial 407 compact_dense stratified 441 38.2 14.7
+factorial 407 compact_dense iid 441 25.05 14.5
+factorial 407 compact_dense structured 441 73.29 35.16
+factorial 407 compact_dense stream 441 73.29 34.28
+factorial 408 compact_dense iid 429 32.28 9.13
+factorial 408 compact_dense stream 429 70.95 31.54
+factorial 408 compact_dense structured 429 67.33 33.11
+factorial 408 compact_dense stratified 429 29.43 10.35
+factorial 408 dense_matched iid 688 72.22 37.5
+factorial 408 dense_matched stream 688 92.48 66.85
+factorial 408 dense_matched structured 688 92.48 67.29
+factorial 408 dense_matched stratified 688 72.04 41.75
+factorial 408 fused7 iid 515 78.87 50.59
+factorial 408 fused7 stream 515 94.14 72.75
+factorial 408 fused7 structured 515 94.14 74.32
+factorial 408 fused7 stratified 515 78.37 54.59
+factorial 408 dense_same iid 681 59.86 30.52
+factorial 408 dense_same stream 681 87.21 51.61
+factorial 408 dense_same structured 681 87.21 52.15
+factorial 408 dense_same stratified 681 59.6 33.2
+factorial 408 orth_reg iid 411 65.45 37.5
+factorial 408 orth_reg stream 411 89.75 57.32
+factorial 408 orth_reg structured 411 89.75 58.74
+factorial 408 orth_reg stratified 411 64.06 41.16
+factorial 408 compact_orthinit iid 536 68.39 36.18
+factorial 408 compact_orthinit stream 536 91.55 61.28
+factorial 408 compact_orthinit structured 536 91.55 62.21
+factorial 408 compact_orthinit stratified 536 68.15 39.45
+factorial 408 compact7 iid 523 68.68 38.23
+factorial 408 compact7 stream 523 90.62 62.6
+factorial 408 compact7 structured 523 90.62 64.4
+factorial 408 compact7 stratified 523 68.26 40.23
+factorial 408 fused_orthinit iid 526 79.48 50.49
+factorial 408 fused_orthinit stream 526 95.46 74.27
+factorial 408 fused_orthinit structured 526 95.46 75.73
+factorial 408 fused_orthinit stratified 526 79.41 54.98
+factorial 408 learned7 iid 570 78.4 50.0
+factorial 408 learned7 stream 570 94.38 75.05
+factorial 408 learned7 structured 570 94.38 74.07
+factorial 408 learned7 stratified 570 77.51 54.54
+factorial 409 dense_matched iid 691 61.13 31.69
+factorial 409 dense_matched stratified 691 60.73 31.98
+factorial 409 dense_matched structured 691 85.4 55.57
+factorial 409 dense_matched stream 691 85.4 55.13
+factorial 409 compact_dense iid 674 56.38 24.46
+factorial 409 compact_dense stratified 674 56.36 25.54
+factorial 409 compact_dense structured 674 85.21 54.64
+factorial 409 compact_dense stream 674 85.21 54.88
+factorial 409 compact7 iid 559 73.91 36.23
+factorial 409 compact7 stratified 559 74.53 39.31
+factorial 409 compact7 structured 559 91.16 61.67
+factorial 409 compact7 stream 559 91.16 60.84
+factorial 409 fused7 iid 527 71.88 50.1
+factorial 409 fused7 stratified 527 77.72 53.66
+factorial 409 fused7 structured 527 94.38 73.44
+factorial 409 fused7 stream 527 94.38 72.27
+factorial 409 fused_orthinit iid 545 67.82 41.41
+factorial 409 fused_orthinit stratified 545 67.46 45.61
+factorial 409 fused_orthinit structured 545 88.28 58.2
+factorial 409 fused_orthinit stream 545 88.28 58.59
+factorial 409 compact_orthinit iid 536 68.23 38.13
+factorial 409 compact_orthinit stratified 536 68.03 41.06
+factorial 409 compact_orthinit structured 536 89.84 61.82
+factorial 409 compact_orthinit stream 536 89.84 62.5
+factorial 409 dense_same iid 700 61.36 31.3
+factorial 409 dense_same stratified 700 60.82 32.32
+factorial 409 dense_same structured 700 86.57 54.25
+factorial 409 dense_same stream 700 86.57 55.22
+factorial 409 learned7 iid 556 71.81 49.9
+factorial 409 learned7 stratified 556 75.86 53.27
+factorial 409 learned7 structured 556 93.85 73.49
+factorial 409 learned7 stream 556 93.85 71.88
+factorial 409 orth_reg iid 431 75.81 46.88
+factorial 409 orth_reg stratified 431 76.74 50.73
+factorial 409 orth_reg structured 431 94.04 72.8
+factorial 409 orth_reg stream 431 94.04 72.41
+factorial 410 dense_matched structured 715 92.29 63.18
+factorial 410 dense_matched iid 715 69.4 37.55
+factorial 410 dense_matched stream 715 92.29 63.23
+factorial 410 dense_matched stratified 715 68.55 41.16
+factorial 410 dense_same structured 672 91.46 61.62
+factorial 410 dense_same iid 672 67.3 36.57
+factorial 410 dense_same stream 672 91.46 61.13
+factorial 410 dense_same stratified 672 68.72 36.43
+factorial 410 compact7 structured 529 87.7 40.87
+factorial 410 compact7 iid 529 56.18 24.61
+factorial 410 compact7 stream 529 87.7 40.53
+factorial 410 compact7 stratified 529 56.88 27.2
+factorial 410 orth_reg structured 444 93.75 65.09
+factorial 410 orth_reg iid 444 71.92 43.46
+factorial 410 orth_reg stream 444 93.75 63.72
+factorial 410 orth_reg stratified 444 72.27 47.07
+factorial 410 compact_orthinit structured 532 75.98 38.67
+factorial 410 compact_orthinit iid 532 47.84 21.63
+factorial 410 compact_orthinit stream 532 75.98 37.79
+factorial 410 compact_orthinit stratified 532 47.01 22.66
+factorial 410 fused_orthinit structured 517 98.44 82.96
+factorial 410 fused_orthinit iid 517 82.42 56.98
+factorial 410 fused_orthinit stream 517 98.44 81.54
+factorial 410 fused_orthinit stratified 517 85.12 61.04
+factorial 410 compact_dense structured 652 79.0 35.06
+factorial 410 compact_dense iid 652 47.18 14.4
+factorial 410 compact_dense stream 652 79.0 33.64
+factorial 410 compact_dense stratified 652 41.24 14.99
+factorial 410 learned7 structured 553 89.39 66.36
+factorial 410 learned7 iid 553 71.81 46.63
+factorial 410 learned7 stream 553 93.65 66.02
+factorial 410 learned7 stratified 553 74.15 49.41
+factorial 410 fused7 structured 538 91.65 64.94
+factorial 410 fused7 iid 538 72.79 46.04
+factorial 410 fused7 stream 538 92.97 65.48
+factorial 410 fused7 stratified 538 72.84 48.14

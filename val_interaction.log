@@ -1,82 +1,362 @@
 /opt/pyvenv/lib/python3.13/site-packages/torch/profiler/profiler.py:217: UserWarning: Warning: Profiler clears events at the end of each cycle.Only events from the current cycle will be reported.To keep events across cycles, set acc_events=True.
   _warn_once(
-interaction 711 dense_ada 1295 57 [('bit', 37.5, 4.96)]
-interaction 711 densewide_rms 1404 67 [('bit', 57.42, 27.76), ('pair', 57.42, 0.0), ('triple', 58.2, 0.0)]
-interaction 711 pair_input_rms 1367 39 [('joint', 41.41, 0.0)]
-interaction 711 full_adam 2832 107 [('bit', 66.94, 0.0)]
-interaction 711 scn 1351 46 [('bit', 40.58, 10.38)]
-interaction 711 dense_rms 1295 60 [('bit', 48.05, 14.09), ('pair', 48.05, 0.0), ('triple', 48.29, 0.0)]
-interaction 711 full_rms 2832 94 [('bit', 77.25, 13.82)]
-interaction 711 triple_static_rms 1391 47 [('joint', 46.88, 0.0)]
-interaction 712 full_adam 2832 111 [('bit', 68.8, 16.58)]
-interaction 712 pair_input_rms 1367 46 [('joint', 43.75, 0.0)]
-interaction 712 full_rms 2832 99 [('bit', 71.53, 26.0)]
-interaction 712 scn 1351 47 [('bit', 37.4, 0.0)]
-interaction 712 densewide_rms 1404 65 [('bit', 49.46, 5.2), ('pair', 49.46, 0.0), ('triple', 49.27, 0.0)]
-interaction 712 triple_static_rms 1391 48 [('joint', 46.44, 0.0)]
-interaction 712 dense_ada 1295 54 [('bit', 33.5, 13.72)]
-interaction 712 dense_rms 1295 68 [('bit', 50.1, 15.8), ('pair', 50.1, 0.0), ('triple', 50.44, 0.0)]
-interaction 713 scn 1351 22 [('bit', 19.63, 7.91)]
-interaction 713 densewide_rms 1404 67 [('bit', 54.49, 0.0), ('pair', 54.49, 0.0), ('triple', 54.69, 0.0)]
-interaction 713 pair_input_rms 1367 39 [('joint', 42.33, 0.0)]
-interaction 713 triple_static_rms 1391 41 [('joint', 43.31, 0.0)]
-interaction 713 dense_rms 1295 69 [('bit', 49.46, 14.33), ('pair', 49.46, 0.0), ('triple', 49.46, 4.05)]
-interaction 713 full_adam 2832 110 [('bit', 59.96, 15.82)]
-interaction 713 dense_ada 1295 55 [('bit', 35.79, 4.17)]
-interaction 713 full_rms 2832 119 [('bit', 74.02, 31.01)]
-interaction 714 dense_rms 1295 70 [('bit', 50.54, 12.35), ('pair', 50.54, 0.0), ('triple', 50.63, 0.0)]
-interaction 714 densewide_rms 1404 66 [('bit', 61.33, 9.03), ('pair', 61.33, 0.0), ('triple', 61.28, 0.0)]
-interaction 714 triple_static_rms 1391 42 [('joint', 43.8, 0.0)]
-interaction 714 full_adam 2832 121 [('bit', 69.24, 25.51)]
-interaction 714 scn 1351 48 [('bit', 39.31, 18.41)]
-interaction 714 pair_input_rms 1367 47 [('joint', 46.29, 7.98)]
-interaction 714 full_rms 2832 101 [('bit', 71.88, 0.0)]
-interaction 714 dense_ada 1295 39 [('bit', 25.63, 1.39)]
-interaction 715 full_rms 2832 130 [('bit', 80.91, 18.97)]
-interaction 715 dense_rms 1295 68 [('bit', 53.37, 26.42), ('pair', 53.37, 0.0), ('triple', 53.52, 0.0)]
-interaction 715 triple_static_rms 1391 47 [('joint', 49.51, 0.0)]
-interaction 715 full_adam 2832 122 [('bit', 72.56, 7.15)]
-interaction 715 dense_ada 1295 48 [('bit', 36.23, 8.59)]
-interaction 715 densewide_rms 1404 75 [('bit', 56.25, 17.82), ('pair', 56.25, 0.0), ('triple', 56.59, 3.93)]
-interaction 715 pair_input_rms 1367 44 [('joint', 46.92, 0.0)]
-interaction 715 scn 1351 51 [('bit', 44.82, 24.12)]
-interaction 716 densewide_rms 1404 71 [('bit', 59.33, 18.8), ('pair', 59.33, 0.0), ('triple', 59.08, 0.0)]
-interaction 716 full_rms 2832 117 [('bit', 74.27, 28.64)]
-interaction 716 triple_static_rms 1391 42 [('joint', 45.17, 4.22)]
-interaction 716 dense_rms 1295 73 [('bit', 48.83, 19.95), ('pair', 48.83, 0.0), ('triple', 49.07, 0.0)]
-interaction 716 full_adam 2832 109 [('bit', 69.82, 28.0)]
-interaction 716 scn 1351 55 [('bit', 39.36, 4.15)]
-interaction 716 dense_ada 1295 47 [('bit', 32.13, 20.0)]
-interaction 716 pair_input_rms 1367 47 [('joint', 44.19, 0.0)]
-interaction 717 triple_static_rms 1391 41 [('joint', 48.68, 0.0)]
-interaction 717 scn 1351 51 [('bit', 43.46, 22.12)]
-interaction 717 pair_input_rms 1367 46 [('joint', 49.12, 0.0)]
-interaction 717 full_rms 2832 87 [('bit', 71.78, 14.82)]
-interaction 717 densewide_rms 1404 71 [('bit', 58.74, 13.16), ('pair', 58.74, 0.0), ('triple', 58.98, 10.89)]
-interaction 717 full_adam 2832 117 [('bit', 68.95, 20.0)]
-interaction 717 dense_ada 1295 37 [('bit', 31.88, 5.35)]
-interaction 717 dense_rms 1295 74 [('bit', 60.01, 10.08), ('pair', 60.01, 12.4), ('triple', 60.01, 0.0)]
-interaction 718 dense_ada 1295 59 [('bit', 36.33, 7.91)]
-interaction 718 densewide_rms 1404 69 [('bit', 53.47, 16.33), ('pair', 53.47, 0.0), ('triple', 54.0, 0.0)]
-interaction 718 scn 1351 37 [('bit', 29.64, 0.0)]
-interaction 718 full_rms 2832 134 [('bit', 71.68, 20.56)]
-interaction 718 triple_static_rms 1391 44 [('joint', 46.04, 0.0)]
-interaction 718 full_adam 2832 120 [('bit', 66.02, 24.07)]
-interaction 718 pair_input_rms 1367 32 [('joint', 38.77, 0.0)]
-interaction 718 dense_rms 1295 60 [('bit', 48.73, 14.45), ('pair', 48.73, 0.0), ('triple', 49.71, 0.0)]
-interaction 719 dense_rms 1295 68 [('bit', 51.95, 14.4), ('pair', 51.95, 0.0), ('triple', 52.29, 0.0)]
-interaction 719 triple_static_rms 1391 47 [('joint', 48.29, 0.0)]
-interaction 719 dense_ada 1295 58 [('bit', 35.06, 6.74)]
-interaction 719 scn 1351 52 [('bit', 39.45, 8.37)]
-interaction 719 densewide_rms 1404 71 [('bit', 49.41, 15.04), ('pair', 49.41, 0.0), ('triple', 50.0, 0.0)]
-interaction 719 full_rms 2832 115 [('bit', 69.78, 17.68)]
-interaction 719 pair_input_rms 1367 50 [('joint', 49.22, 0.0)]
-interaction 719 full_adam 2832 124 [('bit', 75.49, 12.43)]
-interaction 720 full_rms 2832 137 [('bit', 76.95, 48.46)]
-interaction 720 densewide_rms 1404 75 [('bit', 61.43, 36.91), ('pair', 61.43, 5.22), ('triple', 61.47, 0.0)]
-interaction 720 triple_static_rms 1391 45 [('joint', 53.66, 0.0)]
-interaction 720 dense_ada 1295 55 [('bit', 48.19, 10.79)]
-interaction 720 full_adam 2832 118 [('bit', 67.48, 25.44)]
-interaction 720 dense_rms 1295 57 [('bit', 59.91, 0.0), ('pair', 59.91, 0.0), ('triple', 59.33, 0.0)]
-interaction 720 scn 1351 52 [('bit', 49.41, 11.08)]
-interaction 720 pair_input_rms 1367 48 [('joint', 56.3, 0.0)]
+interaction 401 fused7 stratified 475 56.53 26.66
+interaction 401 fused7 structured 475 81.93 50.44
+interaction 401 fused7 iid 475 56.87 27.59
+interaction 401 fused7 stream 475 81.93 49.95
+interaction 401 dense_matched stratified 668 53.74 23.58
+interaction 401 dense_matched structured 668 85.64 51.86
+interaction 401 dense_matched iid 668 53.94 21.14
+interaction 401 dense_matched stream 668 85.64 51.22
+interaction 401 fused_orthinit stratified 505 67.11 36.47
+interaction 401 fused_orthinit structured 505 90.92 60.5
+interaction 401 fused_orthinit iid 505 71.35 34.81
+interaction 401 fused_orthinit stream 505 90.92 59.28
+interaction 401 compact_dense stratified 645 31.58 9.62
+interaction 401 compact_dense structured 645 61.77 28.66
+interaction 401 compact_dense iid 645 30.58 9.77
+interaction 401 compact_dense stream 645 61.77 26.9
+interaction 401 compact_orthinit stratified 514 48.58 22.61
+interaction 401 compact_orthinit structured 514 78.76 42.58
+interaction 401 compact_orthinit iid 514 48.29 20.7
+interaction 401 compact_orthinit stream 514 78.76 41.7
+interaction 401 learned7 stratified 536 58.25 29.69
+interaction 401 learned7 structured 536 82.57 52.1
+interaction 401 learned7 iid 536 58.4 30.08
+interaction 401 learned7 stream 536 82.57 51.07
+interaction 401 compact7 stratified 516 38.26 15.53
+interaction 401 compact7 structured 516 70.12 33.89
+interaction 401 compact7 iid 516 39.84 14.65
+interaction 401 compact7 stream 516 70.12 33.3
+interaction 401 dense_same stratified 668 49.74 20.56
+interaction 401 dense_same structured 668 79.2 46.39
+interaction 401 dense_same iid 668 48.7 20.75
+interaction 401 dense_same stream 668 79.2 45.31
+interaction 401 orth_reg stratified 420 57.24 27.69
+interaction 401 orth_reg structured 420 82.23 50.2
+interaction 401 orth_reg iid 420 56.09 26.95
+interaction 401 orth_reg stream 420 82.23 49.32
+interaction 402 learned7 iid 532 58.01 29.93
+interaction 402 learned7 structured 532 83.25 52.25
+interaction 402 learned7 stratified 532 58.19 30.22
+interaction 402 learned7 stream 532 83.25 51.56
+interaction 402 compact7 iid 579 48.06 18.07
+interaction 402 compact7 structured 579 76.51 42.09
+interaction 402 compact7 stratified 579 45.9 21.92
+interaction 402 compact7 stream 579 76.51 40.43
+interaction 402 fused7 iid 525 57.67 29.64
+interaction 402 fused7 structured 525 82.96 52.05
+interaction 402 fused7 stratified 525 57.47 29.79
+interaction 402 fused7 stream 525 82.96 51.22
+interaction 402 dense_same iid 611 56.01 23.73
+interaction 402 dense_same structured 611 85.79 53.52
+interaction 402 dense_same stratified 611 55.19 23.39
+interaction 402 dense_same stream 611 85.79 53.17
+interaction 402 compact_dense iid 668 33.63 11.18
+interaction 402 compact_dense structured 668 67.04 31.88
+interaction 402 compact_dense stratified 668 32.44 12.26
+interaction 402 compact_dense stream 668 67.04 30.91
+interaction 402 fused_orthinit iid 509 69.42 36.23
+interaction 402 fused_orthinit structured 509 91.99 62.65
+interaction 402 fused_orthinit stratified 509 68.15 38.67
+interaction 402 fused_orthinit stream 509 91.99 61.38
+interaction 402 orth_reg iid 409 49.74 22.85
+interaction 402 orth_reg structured 409 76.71 43.8
+interaction 402 orth_reg stratified 409 48.55 23.97
+interaction 402 orth_reg stream 409 76.71 43.6
+interaction 402 dense_matched iid 650 49.64 19.34
+interaction 402 dense_matched structured 650 79.39 46.0
+interaction 402 dense_matched stratified 650 49.12 21.0
+interaction 402 dense_matched stream 650 79.39 45.75
+interaction 402 compact_orthinit iid 410 45.17 18.26
+interaction 402 compact_orthinit structured 410 75.34 39.4
+interaction 402 compact_orthinit stratified 410 44.87 17.53
+interaction 402 compact_orthinit stream 410 75.34 38.48
+interaction 403 compact_dense stream 615 65.14 29.44
+interaction 403 compact_dense iid 615 30.19 10.84
+interaction 403 compact_dense structured 615 65.14 29.69
+interaction 403 compact_dense stratified 615 27.8 10.35
+interaction 403 compact7 stream 468 68.8 34.13
+interaction 403 compact7 iid 468 39.47 15.09
+interaction 403 compact7 structured 468 68.8 33.98
+interaction 403 compact7 stratified 468 38.54 16.26
+interaction 403 fused7 stream 399 85.64 52.29
+interaction 403 fused7 iid 399 54.61 29.44
+interaction 403 fused7 structured 399 78.84 52.83
+interaction 403 fused7 stratified 399 41.65 30.08
+interaction 403 fused_orthinit stream 346 86.56 58.25
+interaction 403 fused_orthinit iid 346 60.6 33.69
+interaction 403 fused_orthinit structured 346 87.26 58.74
+interaction 403 fused_orthinit stratified 346 62.11 34.13
+interaction 403 compact_orthinit stream 476 77.88 42.14
+interaction 403 compact_orthinit iid 476 44.47 19.14
+interaction 403 compact_orthinit structured 476 77.88 43.7
+interaction 403 compact_orthinit stratified 476 45.93 20.9
+interaction 403 dense_same stream 630 88.13 55.37
+interaction 403 dense_same iid 630 57.57 27.34
+interaction 403 dense_same structured 630 88.13 55.91
+interaction 403 dense_same stratified 630 56.92 28.66
+interaction 403 dense_matched stream 639 87.6 54.0
+interaction 403 dense_matched iid 639 56.82 24.32
+interaction 403 dense_matched structured 639 87.6 55.27
+interaction 403 dense_matched stratified 639 55.58 24.61
+interaction 403 orth_reg stream 424 88.38 57.08
+interaction 403 orth_reg iid 424 60.99 32.08
+interaction 403 orth_reg structured 424 88.38 57.42
+interaction 403 orth_reg stratified 424 60.22 32.86
+interaction 403 learned7 stream 500 89.01 57.32
+interaction 403 learned7 iid 500 63.46 33.5
+interaction 403 learned7 structured 500 89.01 57.86
+interaction 403 learned7 stratified 500 63.13 34.13
+interaction 404 orth_reg iid 454 64.57 32.96
+interaction 404 orth_reg structured 454 88.92 60.21
+interaction 404 orth_reg stream 454 88.92 58.3
+interaction 404 orth_reg stratified 454 64.13 36.62
+interaction 404 compact7 iid 549 40.27 16.75
+interaction 404 compact7 structured 549 66.6 34.33
+interaction 404 compact7 stream 549 66.6 33.89
+interaction 404 compact7 stratified 549 39.24 16.55
+interaction 404 dense_same iid 688 49.74 25.44
+interaction 404 dense_same structured 688 80.57 49.27
+interaction 404 dense_same stream 688 80.57 48.78
+interaction 404 dense_same stratified 688 51.95 24.95
+interaction 404 learned7 iid 543 65.48 34.57
+interaction 404 learned7 structured 543 89.31 60.16
+interaction 404 learned7 stream 543 89.31 59.13
+interaction 404 learned7 stratified 543 66.21 38.48
+interaction 404 dense_matched iid 645 56.07 23.34
+interaction 404 dense_matched structured 645 86.52 52.73
+interaction 404 dense_matched stream 645 86.52 52.0
+interaction 404 dense_matched stratified 645 56.12 26.27
+interaction 404 compact_orthinit iid 507 52.25 22.61
+interaction 404 compact_orthinit structured 507 83.25 47.56
+interaction 404 compact_orthinit stream 507 83.25 46.48
+interaction 404 compact_orthinit stratified 507 52.56 24.85
+interaction 404 fused_orthinit iid 527 69.61 37.7
+interaction 404 fused_orthinit structured 527 91.75 64.79
+interaction 404 fused_orthinit stream 527 91.75 63.13
+interaction 404 fused_orthinit stratified 527 68.62 41.02
+interaction 404 compact_dense iid 611 33.63 11.38
+interaction 404 compact_dense structured 611 66.8 31.05
+interaction 404 compact_dense stream 611 66.8 31.15
+interaction 404 compact_dense stratified 611 33.12 10.94
+interaction 404 fused7 iid 538 65.97 34.42
+interaction 404 fused7 structured 538 89.26 60.01
+interaction 404 fused7 stream 538 89.26 58.69
+interaction 404 fused7 stratified 538 66.28 38.18
+interaction 405 fused_orthinit iid 525 60.55 32.28
+interaction 405 fused_orthinit structured 525 89.47 56.93
+interaction 405 fused_orthinit stream 525 89.55 56.15
+interaction 405 fused_orthinit stratified 525 60.87 34.57
+interaction 405 fused7 iid 514 59.1 28.08
+interaction 405 fused7 structured 514 84.77 51.86
+interaction 405 fused7 stream 514 84.77 51.27
+interaction 405 fused7 stratified 514 58.76 29.98
+interaction 405 learned7 iid 554 61.12 28.91
+interaction 405 learned7 structured 554 85.74 54.1
+interaction 405 learned7 stream 554 85.74 53.12
+interaction 405 learned7 stratified 554 59.31 31.15
+interaction 405 dense_matched iid 691 54.54 21.68
+interaction 405 dense_matched structured 691 85.16 51.27
+interaction 405 dense_matched stream 691 85.16 50.63
+interaction 405 dense_matched stratified 691 52.95 23.0
+interaction 405 compact_dense iid 668 19.11 9.91
+interaction 405 compact_dense structured 668 62.79 29.64
+interaction 405 compact_dense stream 668 62.79 28.86
+interaction 405 compact_dense stratified 668 29.75 10.25
+interaction 405 orth_reg iid 432 57.31 27.05
+interaction 405 orth_reg structured 432 84.03 51.22
+interaction 405 orth_reg stream 432 84.03 49.8
+interaction 405 orth_reg stratified 432 57.32 28.22
+interaction 405 compact_orthinit iid 525 49.48 19.87
+interaction 405 compact_orthinit structured 525 79.15 43.02
+interaction 405 compact_orthinit stream 525 79.15 42.04
+interaction 405 compact_orthinit stratified 525 47.56 19.97
+interaction 405 compact7 iid 547 43.05 16.31
+interaction 405 compact7 structured 547 71.92 35.6
+interaction 405 compact7 stream 547 71.92 35.16
+interaction 405 compact7 stratified 547 38.57 17.14
+interaction 405 dense_same iid 669 49.48 20.7
+interaction 405 dense_same structured 669 79.59 45.85
+interaction 405 dense_same stream 669 79.59 45.85
+interaction 405 dense_same stratified 669 48.13 21.92
+interaction 406 compact_orthinit stratified 521 52.34 24.02
+interaction 406 compact_orthinit stream 521 80.47 46.68
+interaction 406 compact_orthinit iid 521 51.89 23.05
+interaction 406 compact_orthinit structured 521 80.47 45.46
+interaction 406 dense_same stratified 663 57.24 27.1
+interaction 406 dense_same stream 663 86.18 52.29
+interaction 406 dense_same iid 663 58.66 24.46
+interaction 406 dense_same structured 663 86.18 53.91
+interaction 406 compact7 stratified 544 42.81 16.75
+interaction 406 compact7 stream 544 72.41 36.77
+interaction 406 compact7 iid 544 44.22 15.87
+interaction 406 compact7 structured 544 72.41 37.11
+interaction 406 dense_matched stratified 679 54.28 23.68
+interaction 406 dense_matched stream 679 85.79 49.61
+interaction 406 dense_matched iid 679 55.29 21.92
+interaction 406 dense_matched structured 679 85.79 51.03
+interaction 406 fused_orthinit stratified 546 65.87 38.33
+interaction 406 fused_orthinit stream 546 89.89 58.79
+interaction 406 fused_orthinit iid 546 66.1 35.06
+interaction 406 fused_orthinit structured 546 89.89 59.72
+interaction 406 fused7 stratified 597 56.98 31.4
+interaction 406 fused7 stream 597 82.47 50.73
+interaction 406 fused7 iid 597 58.61 29.44
+interaction 406 fused7 structured 597 82.47 52.2
+interaction 406 compact_dense stratified 714 31.82 11.47
+interaction 406 compact_dense stream 714 65.72 29.64
+interaction 406 compact_dense iid 714 33.4 12.4
+interaction 406 compact_dense structured 714 65.72 29.74
+interaction 406 orth_reg stratified 429 58.87 31.45
+interaction 406 orth_reg stream 429 84.28 52.25
+interaction 406 orth_reg iid 429 58.97 27.93
+interaction 406 orth_reg structured 429 84.28 51.9
+interaction 406 learned7 stratified 537 55.84 30.66
+interaction 406 learned7 stream 537 81.01 50.2
+interaction 406 learned7 iid 537 56.61 28.61
+interaction 406 learned7 structured 537 81.01 50.73
+interaction 407 learned7 stratified 540 62.81 35.64
+interaction 407 learned7 iid 540 64.1 34.18
+interaction 407 learned7 structured 540 87.35 58.15
+interaction 407 learned7 stream 540 87.35 56.79
+interaction 407 fused7 stratified 521 63.04 35.11
+interaction 407 fused7 iid 521 63.44 33.45
+interaction 407 fused7 structured 521 86.91 57.37
+interaction 407 fused7 stream 521 86.91 56.15
+interaction 407 dense_same stratified 677 57.16 25.34
+interaction 407 dense_same iid 677 58.64 25.63
+interaction 407 dense_same structured 677 87.16 54.93
+interaction 407 dense_same stream 677 87.16 54.15
+interaction 407 orth_reg stratified 434 59.86 32.42
+interaction 407 orth_reg iid 434 60.69 30.81
+interaction 407 orth_reg structured 434 86.23 53.76
+interaction 407 orth_reg stream 434 86.23 53.71
+interaction 407 fused_orthinit stratified 526 67.42 39.75
+interaction 407 fused_orthinit iid 526 68.31 37.01
+interaction 407 fused_orthinit structured 526 90.82 61.77
+interaction 407 fused_orthinit stream 526 90.82 60.84
+interaction 407 compact7 stratified 555 46.26 21.73
+interaction 407 compact7 iid 555 47.25 19.24
+interaction 407 compact7 structured 555 75.15 41.75
+interaction 407 compact7 stream 555 75.15 40.82
+interaction 407 compact_orthinit stratified 531 52.56 25.78
+interaction 407 compact_orthinit iid 531 52.6 21.97
+interaction 407 compact_orthinit structured 531 81.35 46.24
+interaction 407 compact_orthinit stream 531 81.35 46.04
+interaction 407 dense_matched stratified 637 50.54 23.54
+interaction 407 dense_matched iid 637 50.24 22.95
+interaction 407 dense_matched structured 637 86.44 53.32
+interaction 407 dense_matched stream 637 87.06 52.88
+interaction 407 compact_dense stratified 462 23.44 9.03
+interaction 407 compact_dense iid 462 25.15 7.32
+interaction 407 compact_dense structured 462 56.49 23.88
+interaction 407 compact_dense stream 462 56.49 24.12
+interaction 408 compact_dense iid 573 32.7 11.04
+interaction 408 compact_dense stream 573 68.75 32.57
+interaction 408 compact_dense structured 573 68.75 33.35
+interaction 408 compact_dense stratified 573 33.64 11.47
+interaction 408 dense_matched iid 679 60.58 28.76
+interaction 408 dense_matched stream 679 89.79 57.28
+interaction 408 dense_matched structured 679 89.79 58.64
+interaction 408 dense_matched stratified 679 60.86 27.54
+interaction 408 fused7 iid 488 66.19 32.47
+interaction 408 fused7 stream 488 88.38 59.47
+interaction 408 fused7 structured 488 88.38 60.74
+interaction 408 fused7 stratified 488 65.53 35.21
+interaction 408 dense_same iid 681 62.6 28.96
+interaction 408 dense_same stream 681 89.75 57.91
+interaction 408 dense_same structured 681 89.75 58.94
+interaction 408 dense_same stratified 681 61.43 29.69
+interaction 408 orth_reg iid 430 61.82 29.3
+interaction 408 orth_reg stream 430 85.79 54.98
+interaction 408 orth_reg structured 430 85.79 55.86
+interaction 408 orth_reg stratified 430 61.34 30.37
+interaction 408 compact_orthinit iid 533 49.33 22.07
+interaction 408 compact_orthinit stream 533 76.22 45.26
+interaction 408 compact_orthinit structured 533 76.22 45.8
+interaction 408 compact_orthinit stratified 533 48.78 24.12
+interaction 408 compact7 iid 613 50.18 20.65
+interaction 408 compact7 stream 613 78.27 42.19
+interaction 408 compact7 structured 613 78.27 42.68
+interaction 408 compact7 stratified 613 49.35 22.46
+interaction 408 fused_orthinit iid 586 77.49 40.04
+interaction 408 fused_orthinit stream 586 92.87 64.75
+interaction 408 fused_orthinit structured 586 92.87 65.53
+interaction 408 fused_orthinit stratified 586 70.64 42.38
+interaction 408 learned7 iid 551 74.59 35.11
+interaction 408 learned7 stream 551 87.19 60.25
+interaction 408 learned7 structured 551 89.89 62.26
+interaction 408 learned7 stratified 551 66.94 37.7
+interaction 409 dense_matched iid 713 56.66 25.93
+interaction 409 dense_matched stratified 713 57.73 27.25
+interaction 409 dense_matched structured 713 85.99 53.81
+interaction 409 dense_matched stream 713 85.99 52.25
+interaction 409 compact_dense iid 801 41.32 15.38
+interaction 409 compact_dense stratified 801 44.27 16.06
+interaction 409 compact_dense structured 801 76.03 40.62
+interaction 409 compact_dense stream 801 76.03 39.65
+interaction 409 compact7 iid 529 50.57 16.5
+interaction 409 compact7 stratified 529 45.87 16.21
+interaction 409 compact7 structured 529 63.67 34.52
+interaction 409 compact7 stream 529 66.02 33.2
+interaction 409 fused7 iid 516 63.56 31.69
+interaction 409 fused7 stratified 516 62.87 34.96
+interaction 409 fused7 structured 516 87.26 57.37
+interaction 409 fused7 stream 516 87.26 56.1
+interaction 409 fused_orthinit iid 523 67.58 35.45
+interaction 409 fused_orthinit stratified 523 66.7 37.6
+interaction 409 fused_orthinit structured 523 89.5 60.64
+interaction 409 fused_orthinit stream 523 89.5 60.35
+interaction 409 compact_orthinit iid 529 53.81 24.02
+interaction 409 compact_orthinit stratified 529 53.01 26.07
+interaction 409 compact_orthinit structured 529 82.13 47.66
+interaction 409 compact_orthinit stream 529 82.13 47.41
+interaction 409 dense_same iid 692 59.02 26.9
+interaction 409 dense_same stratified 692 58.45 29.3
+interaction 409 dense_same structured 692 86.87 54.79
+interaction 409 dense_same stream 692 86.87 54.69
+interaction 409 learned7 iid 528 64.11 32.91
+interaction 409 learned7 stratified 528 64.4 35.06
+interaction 409 learned7 structured 528 87.89 58.54
+interaction 409 learned7 stream 528 87.89 57.47
+interaction 409 orth_reg iid 436 62.73 30.96
+interaction 409 orth_reg stratified 436 63.4 33.4
+interaction 409 orth_reg structured 436 88.48 57.32
+interaction 409 orth_reg stream 436 88.48 56.35
+interaction 410 dense_matched structured 696 85.11 50.24
+interaction 410 dense_matched iid 696 50.9 22.02
+interaction 410 dense_matched stream 696 85.11 49.71
+interaction 410 dense_matched stratified 696 53.29 22.17
+interaction 410 dense_same structured 692 85.89 53.17
+interaction 410 dense_same iid 692 54.95 24.32
+interaction 410 dense_same stream 692 85.89 51.9
+interaction 410 dense_same stratified 692 56.25 24.32
+interaction 410 compact7 structured 533 65.48 31.4
+interaction 410 compact7 iid 533 38.28 15.53
+interaction 410 compact7 stream 533 65.48 31.1
+interaction 410 compact7 stratified 533 37.71 14.36
+interaction 410 orth_reg structured 443 85.3 54.39
+interaction 410 orth_reg iid 443 59.72 28.47
+interaction 410 orth_reg stream 443 85.3 53.86
+interaction 410 orth_reg stratified 443 59.36 29.44
+interaction 410 compact_orthinit structured 530 76.42 42.04
+interaction 410 compact_orthinit iid 530 45.43 18.55
+interaction 410 compact_orthinit stream 530 76.42 41.31
+interaction 410 compact_orthinit stratified 530 45.61 19.24
+interaction 410 fused_orthinit structured 517 89.75 57.96
+interaction 410 fused_orthinit iid 517 65.07 34.03
+interaction 410 fused_orthinit stream 517 89.75 58.15
+interaction 410 fused_orthinit stratified 517 66.15 36.18
+interaction 410 compact_dense structured 681 60.74 27.0
+interaction 410 compact_dense iid 681 33.07 9.03
+interaction 410 compact_dense stream 681 60.74 26.76
+interaction 410 compact_dense stratified 681 28.19 10.6
+interaction 410 learned7 structured 504 80.96 49.22
+interaction 410 learned7 iid 504 55.75 26.81
+interaction 410 learned7 stream 504 80.96 47.8
+interaction 410 learned7 stratified 504 55.55 26.03
+interaction 410 fused7 structured 531 80.57 49.66
+interaction 410 fused7 iid 531 55.37 27.05
+interaction 410 fused7 stream 531 80.57 49.12
+interaction 410 fused7 stratified 531 55.7 26.9

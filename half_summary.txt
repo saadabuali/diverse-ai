@@ -1,12 +1,15 @@
-task           entangled  factorial  interaction
-model                                           
-compact7          11.187     33.087       16.878
-compact_dense      9.459     19.193       12.093
-               budget4_coverage  train_ms  budget4_cpu_ms  budget4_attempts  deploy_bytes
-model                                                                                    
-compact7                 20.384   400.887           4.529            75.093        5220.0
-compact_dense            13.582   400.683           4.534            72.747        5388.0
-compact_dense_half 6.802083333333333 5.2266682757538545 8.37749839091281 10
-direct_full -23.318033854166664 -27.62870703681341 -19.00736067151992 0
-dense_matched_full -46.03059895833333 -49.92166828749446 -42.139529629172195 0
-max train 402.616561 max avg inference 5.589219399999999
+                    train_ms  train_steps  fixed_cov  fixed_ms     b4_cov     b4_ms     b8_cov     b8_ms
+model                                                                                                   
+compact_dense     400.715002      340.375  22.983398  1.345618  48.872477  4.227718  55.915120  4.860949
+compact_orthinit  400.807788      252.775  32.229004  1.258427  61.637777  4.042131  68.406982  4.970303
+       task                     a                  b    a_mean    b_mean      delta         lo         hi  wins
+    overall compact_orthinit_half compact_dense_half 61.637777 48.872477  12.765299   8.819568  16.711031    10
+    overall compact_orthinit_half dense_matched_full 61.637777 86.772461 -25.134684 -27.750710 -22.518659     0
+  factorial compact_orthinit_half compact_dense_half 69.947917 55.175781  14.772135   6.867437  22.676834     8
+  factorial compact_orthinit_half dense_matched_full 69.947917 92.475586 -22.527669 -30.326022 -14.729317     1
+  entangled compact_orthinit_half compact_dense_half 60.379232 37.991536  22.387695  13.703904  31.071487    10
+  entangled compact_orthinit_half dense_matched_full 60.379232 92.324219 -31.944987 -38.793875 -25.096099     0
+interaction compact_orthinit_half compact_dense_half 53.505859 42.740885  10.764974   5.986590  15.543358    10
+interaction compact_orthinit_half dense_matched_full 53.505859 85.805664 -32.299805 -37.016665 -27.582945     0
+     routes compact_orthinit_half compact_dense_half 62.718099 59.581706   3.136393  -1.562947   7.835733     6
+     routes compact_orthinit_half dense_matched_full 62.718099 76.484375 -13.766276 -16.222651 -11.309901     0

@@ -1,82 +1,372 @@
 /opt/pyvenv/lib/python3.13/site-packages/torch/profiler/profiler.py:217: UserWarning: Warning: Profiler clears events at the end of each cycle.Only events from the current cycle will be reported.To keep events across cycles, set acc_events=True.
   _warn_once(
-routes 711 dense_ada 1295 41 [('bit', 46.09, 4.05)]
-routes 711 densewide_rms 1404 53 [('bit', 64.7, 24.63), ('pair', 64.7, 0.0), ('triple', 64.79, 0.0)]
-routes 711 pair_input_rms 1367 38 [('joint', 59.72, 0.0)]
-routes 711 full_adam 2832 102 [('bit', 72.02, 5.71)]
-routes 711 scn 1351 38 [('bit', 46.34, 0.0)]
-routes 711 dense_rms 1295 56 [('bit', 63.48, 32.89), ('pair', 63.48, 0.0), ('triple', 63.38, 0.0)]
-routes 711 full_rms 2832 104 [('bit', 73.49, 0.0)]
-routes 711 triple_static_rms 1391 30 [('joint', 57.03, 0.0)]
-routes 712 full_adam 2832 97 [('bit', 69.92, 42.63)]
-routes 712 pair_input_rms 1367 39 [('joint', 60.4, 0.0)]
-routes 712 full_rms 2832 92 [('bit', 73.0, 11.35)]
-routes 712 scn 1351 43 [('bit', 51.66, 16.16)]
-routes 712 densewide_rms 1404 50 [('bit', 64.01, 5.52), ('pair', 64.01, 0.0), ('triple', 64.7, 0.0)]
-routes 712 triple_static_rms 1391 40 [('joint', 61.33, 0.0)]
-routes 712 dense_ada 1295 34 [('bit', 41.85, 10.5)]
-routes 712 dense_rms 1295 61 [('bit', 63.04, 5.18), ('pair', 63.04, 0.0), ('triple', 62.84, 0.0)]
-routes 713 scn 1351 30 [('bit', 44.82, 3.98)]
-routes 713 densewide_rms 1404 56 [('bit', 63.43, 9.01), ('pair', 63.43, 0.0), ('triple', 63.28, 0.0)]
-routes 713 pair_input_rms 1367 39 [('joint', 56.05, 0.0)]
-routes 713 triple_static_rms 1391 42 [('joint', 59.67, 0.0)]
-routes 713 dense_rms 1295 63 [('bit', 61.47, 13.01), ('pair', 61.47, 0.0), ('triple', 61.57, 0.0)]
-routes 713 full_adam 2832 96 [('bit', 71.09, 26.86)]
-routes 713 dense_ada 1295 49 [('bit', 52.29, 3.39)]
-routes 713 full_rms 2832 111 [('bit', 74.07, 36.72)]
-routes 714 dense_rms 1295 62 [('bit', 59.86, 0.0), ('pair', 59.86, 0.0), ('triple', 59.81, 0.0)]
-routes 714 densewide_rms 1404 44 [('bit', 59.33, 16.94), ('pair', 59.33, 0.0), ('triple', 59.81, 0.0)]
-routes 714 triple_static_rms 1391 40 [('joint', 59.57, 0.0)]
-routes 714 full_adam 2832 105 [('bit', 70.17, 37.26)]
-routes 714 scn 1351 30 [('bit', 40.48, 8.4)]
-routes 714 pair_input_rms 1367 41 [('joint', 55.76, 0.0)]
-routes 714 full_rms 2832 114 [('bit', 71.97, 19.78)]
-routes 714 dense_ada 1295 50 [('bit', 51.03, 11.82)]
-routes 715 full_rms 2832 109 [('bit', 71.29, 26.71)]
-routes 715 dense_rms 1295 65 [('bit', 62.5, 12.6), ('pair', 62.5, 0.0), ('triple', 63.13, 0.0)]
-routes 715 triple_static_rms 1391 31 [('joint', 60.11, 0.0)]
-routes 715 full_adam 2832 101 [('bit', 67.68, 13.06)]
-routes 715 dense_ada 1295 50 [('bit', 54.25, 10.57)]
-routes 715 densewide_rms 1404 60 [('bit', 63.67, 0.0), ('pair', 63.67, 0.0), ('triple', 64.5, 0.0)]
-routes 715 pair_input_rms 1367 38 [('joint', 61.28, 0.0)]
-routes 715 scn 1351 31 [('bit', 41.55, 6.59)]
-routes 716 densewide_rms 1404 61 [('bit', 62.26, 26.83), ('pair', 62.26, 0.0), ('triple', 62.7, 0.0)]
-routes 716 full_rms 2832 98 [('bit', 71.88, 20.58)]
-routes 716 triple_static_rms 1391 34 [('joint', 55.96, 0.0)]
-routes 716 dense_rms 1295 63 [('bit', 59.38, 0.0), ('pair', 59.38, 0.0), ('triple', 58.89, 8.13)]
-routes 716 full_adam 2832 114 [('bit', 72.27, 37.77)]
-routes 716 scn 1351 53 [('bit', 53.42, 0.0)]
-routes 716 dense_ada 1295 69 [('bit', 55.22, 53.08)]
-routes 716 pair_input_rms 1367 111 [('joint', 70.31, 59.3)]
-routes 717 triple_static_rms 1391 125 [('joint', 71.92, 44.09)]
-routes 717 scn 1351 148 [('bit', 75.83, 75.83)]
-routes 717 pair_input_rms 1367 136 [('joint', 72.61, 12.16)]
-routes 717 full_rms 2832 378 [('bit', 80.62, 77.25)]
-routes 717 densewide_rms 1404 110 [('bit', 70.46, 16.04), ('pair', 70.46, 55.71), ('triple', 70.26, 43.02)]
-routes 717 full_adam 2832 340 [('bit', 80.37, 80.37)]
-routes 717 dense_ada 1295 170 [('bit', 76.17, 76.17)]
-routes 717 dense_rms 1295 212 [('bit', 72.27, 72.27), ('pair', 72.27, 57.3), ('triple', 73.1, 50.61)]
-routes 718 dense_ada 1295 185 [('bit', 77.39, 75.68)]
-routes 718 densewide_rms 1404 189 [('bit', 73.44, 72.71), ('pair', 73.44, 49.51), ('triple', 73.78, 47.12)]
-routes 718 scn 1351 155 [('bit', 75.1, 68.99)]
-routes 718 full_rms 2832 355 [('bit', 80.37, 70.63)]
-routes 718 triple_static_rms 1391 146 [('joint', 75.88, 33.79)]
-routes 718 full_adam 2832 316 [('bit', 80.96, 80.96)]
-routes 718 pair_input_rms 1367 118 [('joint', 74.66, 65.99)]
-routes 718 dense_rms 1295 216 [('bit', 76.12, 76.12), ('pair', 76.12, 60.47), ('triple', 75.88, 40.16)]
-routes 719 dense_rms 1295 213 [('bit', 74.76, 73.24), ('pair', 74.76, 62.08), ('triple', 74.27, 45.0)]
-routes 719 triple_static_rms 1391 123 [('joint', 72.12, 35.13)]
-routes 719 dense_ada 1295 163 [('bit', 75.88, 71.7)]
-routes 719 scn 1351 143 [('bit', 75.68, 73.9)]
-routes 719 densewide_rms 1404 181 [('bit', 71.73, 71.73), ('pair', 71.73, 56.71), ('triple', 71.73, 45.61)]
-routes 719 full_rms 2832 367 [('bit', 80.37, 78.08)]
-routes 719 pair_input_rms 1367 110 [('joint', 72.22, 62.89)]
-routes 719 full_adam 2832 350 [('bit', 79.49, 75.39)]
-routes 720 full_rms 2832 367 [('bit', 78.56, 77.93)]
-routes 720 densewide_rms 1404 209 [('bit', 72.61, 72.61), ('pair', 72.61, 63.09), ('triple', 72.41, 46.92)]
-routes 720 triple_static_rms 1391 126 [('joint', 69.48, 39.75)]
-routes 720 dense_ada 1295 173 [('bit', 75.44, 75.44)]
-routes 720 full_adam 2832 353 [('bit', 77.88, 77.88)]
-routes 720 dense_rms 1295 213 [('bit', 70.65, 70.65), ('pair', 70.65, 57.76), ('triple', 70.36, 20.12)]
-routes 720 scn 1351 155 [('bit', 72.75, 46.0)]
-routes 720 pair_input_rms 1367 122 [('joint', 68.6, 60.84)]
+routes 401 fused7 stratified 494 50.33 22.85
+routes 401 fused7 structured 494 79.0 35.69
+routes 401 fused7 iid 494 51.74 22.36
+routes 401 fused7 stream 494 79.0 35.6
+routes 401 dense_matched stratified 683 46.86 21.04
+routes 401 dense_matched structured 683 74.76 36.18
+routes 401 dense_matched iid 683 48.54 19.82
+routes 401 dense_matched stream 683 74.76 36.72
+routes 401 fused_orthinit stratified 534 52.99 24.56
+routes 401 fused_orthinit structured 534 81.15 40.62
+routes 401 fused_orthinit iid 534 53.87 24.32
+routes 401 fused_orthinit stream 534 81.15 40.14
+routes 401 compact_dense stratified 679 24.71 16.46
+routes 401 compact_dense structured 679 66.6 30.81
+routes 401 compact_dense iid 679 41.55 14.7
+routes 401 compact_dense stream 679 66.6 30.96
+routes 401 compact_orthinit stratified 516 49.1 20.41
+routes 401 compact_orthinit structured 516 74.12 36.28
+routes 401 compact_orthinit iid 516 48.94 19.19
+routes 401 compact_orthinit stream 516 74.12 36.04
+routes 401 learned7 stratified 535 52.51 23.19
+routes 401 learned7 structured 535 80.62 37.11
+routes 401 learned7 iid 535 51.68 22.8
+routes 401 learned7 stream 535 80.62 37.01
+routes 401 compact7 stratified 529 43.59 16.85
+routes 401 compact7 structured 529 66.16 26.71
+routes 401 compact7 iid 529 43.96 17.68
+routes 401 compact7 stream 529 66.16 27.2
+routes 401 dense_same stratified 667 50.75 21.88
+routes 401 dense_same structured 667 77.34 35.89
+routes 401 dense_same iid 667 50.85 21.04
+routes 401 dense_same stream 667 77.54 36.43
+routes 401 orth_reg stratified 429 51.38 23.05
+routes 401 orth_reg structured 429 78.42 35.01
+routes 401 orth_reg iid 429 50.93 22.12
+routes 401 orth_reg stream 429 78.42 34.91
+CLASSICAL 401 [{"cov": 100.0, "ms": 1.409251, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.360218, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.352035, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.323213, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.343854, "accuracy": 1.0, "attempts": 8}]
+routes 402 learned7 iid 539 51.4 23.29
+routes 402 learned7 structured 539 76.22 36.23
+routes 402 learned7 stratified 539 50.55 23.73
+routes 402 learned7 stream 539 76.22 35.89
+routes 402 compact7 iid 552 46.31 19.24
+routes 402 compact7 structured 552 70.56 30.27
+routes 402 compact7 stratified 552 44.53 19.58
+routes 402 compact7 stream 552 70.56 30.76
+routes 402 fused7 iid 521 51.24 22.12
+routes 402 fused7 structured 521 75.93 35.69
+routes 402 fused7 stratified 521 51.56 22.56
+routes 402 fused7 stream 521 75.93 35.55
+routes 402 dense_same iid 654 62.01 22.61
+routes 402 dense_same structured 654 79.44 38.18
+routes 402 dense_same stratified 654 62.73 22.02
+routes 402 dense_same stream 654 79.44 38.13
+routes 402 compact_dense iid 680 40.07 14.36
+routes 402 compact_dense structured 680 70.95 32.76
+routes 402 compact_dense stratified 680 41.78 15.28
+routes 402 compact_dense stream 680 70.95 33.25
+routes 402 fused_orthinit iid 500 53.58 23.83
+routes 402 fused_orthinit structured 500 80.18 39.75
+routes 402 fused_orthinit stratified 500 58.76 24.61
+routes 402 fused_orthinit stream 500 80.18 39.26
+routes 402 orth_reg iid 420 49.53 22.31
+routes 402 orth_reg structured 420 75.15 34.33
+routes 402 orth_reg stratified 420 49.15 20.51
+routes 402 orth_reg stream 420 75.15 33.69
+routes 402 dense_matched iid 678 49.48 22.27
+routes 402 dense_matched structured 678 78.52 38.43
+routes 402 dense_matched stratified 678 49.02 21.04
+routes 402 dense_matched stream 678 78.52 38.48
+routes 402 compact_orthinit iid 509 31.07 21.0
+routes 402 compact_orthinit structured 509 62.03 36.18
+routes 402 compact_orthinit stratified 509 42.12 21.53
+routes 402 compact_orthinit stream 509 76.81 36.33
+CLASSICAL 402 [{"cov": 100.0, "ms": 1.363112, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.409041, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.419345, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.329312, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.331906, "accuracy": 1.0, "attempts": 8}]
+routes 403 compact_dense stream 666 71.88 34.62
+routes 403 compact_dense iid 666 45.17 15.48
+routes 403 compact_dense structured 666 71.88 34.52
+routes 403 compact_dense stratified 666 44.3 16.46
+routes 403 compact7 stream 518 72.46 33.45
+routes 403 compact7 iid 518 48.49 19.78
+routes 403 compact7 structured 518 72.46 33.98
+routes 403 compact7 stratified 518 46.29 20.02
+routes 403 fused7 stream 423 74.9 35.79
+routes 403 fused7 iid 423 40.93 21.19
+routes 403 fused7 structured 423 74.9 35.3
+routes 403 fused7 stratified 423 38.2 21.58
+routes 403 fused_orthinit stream 499 82.47 41.31
+routes 403 fused_orthinit iid 499 53.97 25.59
+routes 403 fused_orthinit structured 499 82.47 41.41
+routes 403 fused_orthinit stratified 499 53.32 25.39
+routes 403 compact_orthinit stream 516 75.1 37.21
+routes 403 compact_orthinit iid 516 49.58 21.09
+routes 403 compact_orthinit structured 516 75.1 37.11
+routes 403 compact_orthinit stratified 516 48.47 21.29
+routes 403 dense_same stream 669 78.22 37.89
+routes 403 dense_same iid 669 50.72 20.65
+routes 403 dense_same structured 669 66.16 38.48
+routes 403 dense_same stratified 669 58.38 22.36
+routes 403 dense_matched stream 630 74.27 37.7
+routes 403 dense_matched iid 630 51.45 21.14
+routes 403 dense_matched structured 630 77.73 37.84
+routes 403 dense_matched stratified 630 49.95 20.9
+routes 403 orth_reg stream 417 76.03 36.77
+routes 403 orth_reg iid 417 51.2 22.56
+routes 403 orth_reg structured 417 76.03 37.6
+routes 403 orth_reg stratified 417 50.75 23.49
+routes 403 learned7 stream 525 76.61 35.94
+routes 403 learned7 iid 525 51.04 22.36
+routes 403 learned7 structured 525 76.61 36.57
+routes 403 learned7 stratified 525 50.85 22.31
+CLASSICAL 403 [{"cov": 100.0, "ms": 1.358195, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.394759, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.393517, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.387328, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.344514, "accuracy": 1.0, "attempts": 8}]
+routes 404 orth_reg iid 399 52.62 22.75
+routes 404 orth_reg structured 399 78.22 37.99
+routes 404 orth_reg stream 399 78.22 37.5
+routes 404 orth_reg stratified 399 51.92 23.78
+routes 404 compact7 iid 528 48.11 18.85
+routes 404 compact7 structured 528 72.41 32.32
+routes 404 compact7 stream 528 72.41 32.28
+routes 404 compact7 stratified 528 46.52 20.65
+routes 404 dense_same iid 669 52.85 22.12
+routes 404 dense_same structured 669 80.08 39.94
+routes 404 dense_same stream 669 80.08 40.09
+routes 404 dense_same stratified 669 52.2 23.29
+routes 404 learned7 iid 513 53.19 22.8
+routes 404 learned7 structured 513 77.59 37.45
+routes 404 learned7 stream 513 77.59 37.06
+routes 404 learned7 stratified 513 52.0 23.49
+routes 404 dense_matched iid 635 51.61 21.04
+routes 404 dense_matched structured 635 79.64 38.87
+routes 404 dense_matched stream 635 79.64 38.28
+routes 404 dense_matched stratified 635 49.51 22.31
+routes 404 compact_orthinit iid 531 50.49 21.09
+routes 404 compact_orthinit structured 531 77.98 37.06
+routes 404 compact_orthinit stream 531 77.98 36.91
+routes 404 compact_orthinit stratified 531 30.52 21.44
+routes 404 fused_orthinit iid 523 54.31 25.54
+routes 404 fused_orthinit structured 523 81.49 42.63
+routes 404 fused_orthinit stream 523 81.49 43.12
+routes 404 fused_orthinit stratified 523 54.61 25.93
+routes 404 compact_dense iid 650 44.12 18.02
+routes 404 compact_dense structured 650 74.02 34.23
+routes 404 compact_dense stream 650 74.02 35.01
+routes 404 compact_dense stratified 650 43.02 18.51
+routes 404 fused7 iid 533 54.13 22.51
+routes 404 fused7 structured 533 77.98 38.23
+routes 404 fused7 stream 533 77.98 37.65
+routes 404 fused7 stratified 533 52.56 25.1
+CLASSICAL 404 [{"cov": 100.0, "ms": 1.346828, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.370323, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.381559, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.336572, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.413407, "accuracy": 1.0, "attempts": 8}]
+routes 405 fused_orthinit iid 505 53.22 24.46
+routes 405 fused_orthinit structured 505 80.86 41.26
+routes 405 fused_orthinit stream 505 80.86 40.72
+routes 405 fused_orthinit stratified 505 50.0 26.37
+routes 405 fused7 iid 533 52.86 22.9
+routes 405 fused7 structured 533 78.66 37.4
+routes 405 fused7 stream 533 78.66 37.55
+routes 405 fused7 stratified 533 52.05 23.88
+routes 405 learned7 iid 554 51.38 23.73
+routes 405 learned7 structured 554 78.61 37.55
+routes 405 learned7 stream 554 78.61 37.99
+routes 405 learned7 stratified 554 52.73 24.76
+routes 405 dense_matched iid 704 50.54 21.73
+routes 405 dense_matched structured 704 77.0 38.77
+routes 405 dense_matched stream 704 77.0 38.53
+routes 405 dense_matched stratified 704 49.46 20.61
+routes 405 compact_dense iid 646 42.94 17.48
+routes 405 compact_dense structured 646 70.31 33.2
+routes 405 compact_dense stream 646 70.31 32.37
+routes 405 compact_dense stratified 646 41.91 16.5
+routes 405 orth_reg iid 450 51.87 23.29
+routes 405 orth_reg structured 450 77.93 37.89
+routes 405 orth_reg stream 450 77.93 37.89
+routes 405 orth_reg stratified 450 40.87 23.05
+routes 405 compact_orthinit iid 532 46.71 20.41
+routes 405 compact_orthinit structured 532 75.88 35.84
+routes 405 compact_orthinit stream 532 75.88 37.06
+routes 405 compact_orthinit stratified 532 48.36 22.02
+routes 405 compact7 iid 546 47.31 19.34
+routes 405 compact7 structured 546 73.58 33.74
+routes 405 compact7 stream 546 73.58 33.45
+routes 405 compact7 stratified 546 43.86 19.63
+routes 405 dense_same iid 686 51.87 23.73
+routes 405 dense_same structured 686 76.46 38.23
+routes 405 dense_same stream 686 76.46 38.53
+routes 405 dense_same stratified 686 50.63 21.92
+CLASSICAL 405 [{"cov": 100.0, "ms": 1.32808, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.36116, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.342722, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.373277, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.323143, "accuracy": 1.0, "attempts": 8}]
+routes 406 compact_orthinit stratified 536 48.88 22.02
+routes 406 compact_orthinit stream 536 74.56 38.09
+routes 406 compact_orthinit iid 536 48.7 21.88
+routes 406 compact_orthinit structured 536 74.56 37.26
+routes 406 dense_same stratified 705 50.78 23.39
+routes 406 dense_same stream 705 78.76 39.36
+routes 406 dense_same iid 705 50.73 22.22
+routes 406 dense_same structured 705 78.76 39.89
+routes 406 compact7 stratified 544 45.04 19.14
+routes 406 compact7 stream 544 70.65 32.62
+routes 406 compact7 iid 544 46.27 19.04
+routes 406 compact7 structured 544 70.65 32.91
+routes 406 dense_matched stratified 692 49.4 20.46
+routes 406 dense_matched stream 692 76.12 37.16
+routes 406 dense_matched iid 692 49.2 21.24
+routes 406 dense_matched structured 692 76.12 38.13
+routes 406 fused_orthinit stratified 477 52.85 23.63
+routes 406 fused_orthinit stream 477 80.96 41.46
+routes 406 fused_orthinit iid 477 49.72 23.14
+routes 406 fused_orthinit structured 477 80.96 41.6
+routes 406 fused7 stratified 523 51.14 23.14
+routes 406 fused7 stream 523 75.98 36.67
+routes 406 fused7 iid 523 51.77 23.0
+routes 406 fused7 structured 523 75.98 37.21
+routes 406 compact_dense stratified 685 43.85 18.02
+routes 406 compact_dense stream 685 72.85 35.64
+routes 406 compact_dense iid 685 44.68 18.75
+routes 406 compact_dense structured 685 72.85 35.69
+routes 406 orth_reg stratified 417 50.24 23.14
+routes 406 orth_reg stream 417 75.73 37.3
+routes 406 orth_reg iid 417 50.29 22.22
+routes 406 orth_reg structured 417 75.73 37.26
+routes 406 learned7 stratified 541 50.9 22.71
+routes 406 learned7 stream 541 75.54 36.72
+routes 406 learned7 iid 541 51.92 23.49
+routes 406 learned7 structured 541 75.54 37.06
+CLASSICAL 406 [{"cov": 100.0, "ms": 1.360829, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.39551, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.397553, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.342151, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.386898, "accuracy": 1.0, "attempts": 8}]
+routes 407 learned7 stratified 540 51.3 21.78
+routes 407 learned7 iid 540 52.65 22.95
+routes 407 learned7 structured 540 78.32 37.94
+routes 407 learned7 stream 540 78.32 36.52
+routes 407 fused7 stratified 527 51.06 21.97
+routes 407 fused7 iid 527 52.96 23.24
+routes 407 fused7 structured 527 76.76 37.6
+routes 407 fused7 stream 527 75.93 37.4
+routes 407 dense_same stratified 686 54.09 25.29
+routes 407 dense_same iid 686 54.05 24.37
+routes 407 dense_same structured 686 79.79 42.72
+routes 407 dense_same stream 686 79.79 42.72
+routes 407 orth_reg stratified 441 50.85 22.61
+routes 407 orth_reg iid 441 50.29 22.22
+routes 407 orth_reg structured 441 77.44 35.94
+routes 407 orth_reg stream 441 77.44 35.99
+routes 407 fused_orthinit stratified 530 54.56 26.42
+routes 407 fused_orthinit iid 530 54.1 24.66
+routes 407 fused_orthinit structured 530 81.45 43.07
+routes 407 fused_orthinit stream 530 81.45 42.97
+routes 407 compact7 stratified 572 55.05 19.19
+routes 407 compact7 iid 572 49.89 17.92
+routes 407 compact7 structured 572 70.51 29.93
+routes 407 compact7 stream 572 70.51 28.71
+routes 407 compact_orthinit stratified 538 49.15 23.54
+routes 407 compact_orthinit iid 538 50.1 21.04
+routes 407 compact_orthinit structured 538 77.05 37.84
+routes 407 compact_orthinit stream 538 77.05 37.06
+routes 407 dense_matched stratified 532 32.06 20.51
+routes 407 dense_matched iid 532 23.26 18.65
+routes 407 dense_matched structured 532 46.89 36.96
+routes 407 dense_matched stream 532 70.7 36.28
+routes 407 compact_dense stratified 519 40.62 17.77
+routes 407 compact_dense iid 519 42.27 14.45
+routes 407 compact_dense structured 519 67.12 34.86
+routes 407 compact_dense stream 519 69.38 34.13
+CLASSICAL 407 [{"cov": 100.0, "ms": 1.624991, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.404503, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.561697, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.390764, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.552733, "accuracy": 1.0, "attempts": 8}]
+routes 408 compact_dense iid 675 44.65 16.11
+routes 408 compact_dense stream 675 70.36 34.28
+routes 408 compact_dense structured 675 70.36 34.91
+routes 408 compact_dense stratified 675 41.7 17.87
+routes 408 dense_matched iid 691 51.82 22.02
+routes 408 dense_matched stream 691 77.34 39.11
+routes 408 dense_matched structured 691 77.34 39.4
+routes 408 dense_matched stratified 691 32.73 22.02
+routes 408 fused7 iid 498 50.75 21.58
+routes 408 fused7 stream 498 77.93 33.69
+routes 408 fused7 structured 498 77.93 34.57
+routes 408 fused7 stratified 498 50.94 20.95
+routes 408 dense_same iid 684 51.6 23.29
+routes 408 dense_same stream 684 77.69 39.45
+routes 408 dense_same structured 684 77.69 39.99
+routes 408 dense_same stratified 684 49.87 20.85
+routes 408 orth_reg iid 439 52.16 22.51
+routes 408 orth_reg stream 439 78.22 38.48
+routes 408 orth_reg structured 439 78.22 38.13
+routes 408 orth_reg stratified 439 51.86 22.66
+routes 408 compact_orthinit iid 536 48.75 21.39
+routes 408 compact_orthinit stream 536 77.0 35.94
+routes 408 compact_orthinit structured 536 77.0 36.38
+routes 408 compact_orthinit stratified 536 49.19 21.58
+routes 408 compact7 iid 646 47.72 21.44
+routes 408 compact7 stream 646 74.71 33.45
+routes 408 compact7 structured 646 74.71 34.03
+routes 408 compact7 stratified 646 47.93 21.29
+routes 408 fused_orthinit iid 628 57.15 27.2
+routes 408 fused_orthinit stream 628 82.28 43.55
+routes 408 fused_orthinit structured 628 82.28 43.51
+routes 408 fused_orthinit stratified 628 55.7 26.46
+routes 408 learned7 iid 542 51.33 22.31
+routes 408 learned7 stream 542 77.98 35.6
+routes 408 learned7 structured 542 77.98 35.79
+routes 408 learned7 stratified 542 50.98 21.0
+CLASSICAL 408 [{"cov": 100.0, "ms": 1.388149, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.534096, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.367499, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.36846, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.405655, "accuracy": 1.0, "attempts": 8}]
+routes 409 dense_matched iid 779 63.38 22.9
+routes 409 dense_matched stratified 779 58.79 22.95
+routes 409 dense_matched structured 779 78.12 40.23
+routes 409 dense_matched stream 779 78.12 39.75
+routes 409 compact_dense iid 740 45.93 18.99
+routes 409 compact_dense stratified 740 45.3 18.16
+routes 409 compact_dense structured 740 73.88 36.91
+routes 409 compact_dense stream 740 73.88 36.43
+routes 409 compact7 iid 551 46.5 19.24
+routes 409 compact7 stratified 551 44.76 20.21
+routes 409 compact7 structured 551 70.21 30.47
+routes 409 compact7 stream 551 70.21 30.22
+routes 409 fused7 iid 512 54.38 25.39
+routes 409 fused7 stratified 512 53.42 25.2
+routes 409 fused7 structured 512 79.59 39.36
+routes 409 fused7 stream 512 79.59 39.89
+routes 409 fused_orthinit iid 527 56.15 26.71
+routes 409 fused_orthinit stratified 527 54.69 26.76
+routes 409 fused_orthinit structured 527 82.47 42.87
+routes 409 fused_orthinit stream 527 82.47 42.29
+routes 409 compact_orthinit iid 531 49.48 21.19
+routes 409 compact_orthinit stratified 531 49.38 20.9
+routes 409 compact_orthinit structured 531 75.78 37.06
+routes 409 compact_orthinit stream 531 75.78 37.21
+routes 409 dense_same iid 695 54.13 23.19
+routes 409 dense_same stratified 695 53.45 25.24
+routes 409 dense_same structured 695 79.88 42.29
+routes 409 dense_same stream 695 79.88 42.58
+routes 409 learned7 iid 536 54.12 25.68
+routes 409 learned7 stratified 536 53.71 24.76
+routes 409 learned7 structured 536 79.79 38.48
+routes 409 learned7 stream 536 79.79 38.67
+routes 409 orth_reg iid 435 50.05 24.22
+routes 409 orth_reg stratified 435 51.09 24.56
+routes 409 orth_reg structured 435 77.98 37.94
+routes 409 orth_reg stream 435 77.98 37.11
+CLASSICAL 409 [{"cov": 100.0, "ms": 1.364164, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.352686, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.459175, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.365025, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.448388, "accuracy": 1.0, "attempts": 8}]
+routes 410 dense_matched structured 686 78.37 42.19
+routes 410 dense_matched iid 686 53.27 24.07
+routes 410 dense_matched stream 686 78.37 42.43
+routes 410 dense_matched stratified 686 53.24 25.05
+routes 410 dense_same structured 685 79.0 39.79
+routes 410 dense_same iid 685 52.85 22.8
+routes 410 dense_same stream 685 79.0 39.75
+routes 410 dense_same stratified 685 49.15 23.14
+routes 410 compact7 structured 540 72.71 31.35
+routes 410 compact7 iid 540 46.7 20.02
+routes 410 compact7 stream 540 72.71 31.4
+routes 410 compact7 stratified 540 45.83 19.73
+routes 410 orth_reg structured 444 77.73 37.89
+routes 410 orth_reg iid 444 51.92 22.17
+routes 410 orth_reg stream 444 77.73 37.89
+routes 410 orth_reg stratified 444 51.55 24.41
+routes 410 compact_orthinit structured 527 77.1 38.72
+routes 410 compact_orthinit iid 527 49.71 21.29
+routes 410 compact_orthinit stream 527 77.1 38.48
+routes 410 compact_orthinit stratified 527 48.58 22.56
+routes 410 fused_orthinit structured 488 83.98 42.43
+routes 410 fused_orthinit iid 488 54.48 24.51
+routes 410 fused_orthinit stream 488 83.98 41.89
+routes 410 fused_orthinit stratified 488 55.79 26.86
+routes 410 compact_dense structured 701 72.8 35.01
+routes 410 compact_dense iid 701 45.96 17.97
+routes 410 compact_dense stream 701 72.8 34.33
+routes 410 compact_dense stratified 701 45.07 17.33
+routes 410 learned7 structured 528 77.83 36.47
+routes 410 learned7 iid 528 50.94 21.39
+routes 410 learned7 stream 528 77.83 36.96
+routes 410 learned7 stratified 528 51.48 24.8
+routes 410 fused7 structured 602 79.54 38.62
+routes 410 fused7 iid 602 58.32 22.95
+routes 410 fused7 stream 602 79.54 38.28
+routes 410 fused7 stratified 602 57.7 25.78
+CLASSICAL 410 [{"cov": 100.0, "ms": 1.305626, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.332426, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.228823, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.230436, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.217556, "accuracy": 1.0, "attempts": 8}]

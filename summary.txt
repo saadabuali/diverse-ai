@@ -1,93 +1,69 @@
-rows 560 training runs 280
-entangled steps
-                  budget8_coverage  budget2_coverage  fixed_coverage  fixed_accuracy  det_coverage  test_nll  train_steps  train_ms  cache_ms  fixed_cpu_ms  peak_tensor_bytes  budget8_attempts  budget8_cpu_ms
-model                                                                                                                                                                                                           
-direct                      19.940             5.006           5.132           0.014         6.411     7.128        300.0   376.004     0.170         1.641                NaN           166.857           8.680
-elastic_adaptive            48.269             0.000          21.040           0.076        20.542     5.847        300.0   729.910     0.622         2.172                NaN           153.600           8.984
-elastic_high                48.994             6.649          21.040           0.076        20.542     5.847        300.0   729.910     0.466         1.935                NaN           159.086           8.994
-elastic_low                 20.541             5.285           5.820           0.017         4.409     7.457        300.0   729.910     0.289         1.771                NaN           173.257           8.757
-fixed1                      14.830             3.675           4.263           0.013         3.066     7.523        300.0   424.707     0.274         1.867                NaN           160.457           8.752
-fixed7_r1                   11.932             2.870           3.242           0.009         1.533     7.932        300.0   457.410     0.244         1.778                NaN           158.171           8.690
-fixed7_r3                   19.700             5.579           6.133           0.018         4.575     7.437        300.0   457.410     0.291         1.781                NaN           164.114           8.738
-fixed7_r7                   48.071            16.527          20.703           0.079        19.712     5.868        300.0   457.410     0.353         1.833                NaN           162.286           8.810
-latent                      12.057             0.698           2.793           0.007         2.573     7.592        300.0   450.306     0.512         2.021                NaN           160.914           8.947
-progressive_r1              13.996             3.491           3.804           0.010         2.441     7.625        300.0   862.971     0.234         1.640                NaN           159.086           8.902
-progressive_r3              25.250             7.734           8.394           0.026         7.944     6.984        300.0   862.971     0.289         1.828                NaN           159.543           8.801
-progressive_r7              43.675            14.157          17.451           0.062        18.008     6.076        300.0   862.971     0.331         1.704                NaN           166.400           8.810
-scn_expanded                27.148             9.203           9.727           0.035         9.155     6.909        300.0   452.996     0.216         1.738                NaN           164.114           8.811
-scn_factored                28.627             9.326           9.727           0.035         9.155     6.909        300.0   452.996     0.298         1.960                NaN           179.200           8.724
-entangled time
-                  budget8_coverage  budget2_coverage  fixed_coverage  fixed_accuracy  det_coverage  test_nll  train_steps  train_ms  cache_ms  fixed_cpu_ms  peak_tensor_bytes  budget8_attempts  budget8_cpu_ms
-model                                                                                                                                                                                                           
-direct                      42.488            15.449          14.458           0.045        17.417     6.009        660.6   800.644     0.173         1.635          1159168.0           160.000           8.730
-elastic_adaptive            50.133             4.681          22.588           0.084        21.460     5.751        320.4   801.863     0.577         2.194          1159183.2           160.457           8.901
-elastic_high                50.364             9.565          22.588           0.084        21.460     5.751        320.4   801.863     0.460         2.066          1159177.6           166.857           9.000
-elastic_low                 19.715             5.464           6.138           0.019         4.370     7.452        320.4   801.863     0.280         2.215          1159168.0           158.171           8.824
-fixed1                      16.221             5.386           5.610           0.023         3.667     7.460        557.5   800.688     0.271         1.805          1159168.0           159.543           8.808
-fixed7_r1                   14.857             4.427           4.316           0.014         1.860     8.392        548.5   800.743     0.217         1.562          1159172.8           189.257           8.723
-fixed7_r3                   23.226             7.255           8.618           0.031         4.932     7.766        548.5   800.743     0.288         1.707          1159168.0           172.800           8.836
-fixed7_r7                   68.929            30.253          38.467           0.175        32.314     4.857        548.5   800.743     0.346         1.827          1159172.8           172.800           8.795
-latent                      14.759             0.954           3.369           0.009         3.647     7.476        512.9   800.899     0.542         2.018          1159168.0           169.143           8.913
-progressive_r1              13.452             3.267           3.730           0.010         2.329     7.638        278.4   801.432     0.234         1.748          1159168.0           158.171           8.780
-progressive_r3              23.472             7.068           7.759           0.024         7.324     7.047        278.4   801.432     0.297         1.819          1159168.0           157.257           8.811
-progressive_r7              40.596            14.208          16.235           0.057        16.450     6.205        278.4   801.432     0.346         1.818          1159168.0           159.086           8.882
-scn_expanded                35.607            15.859          17.158           0.074        14.126     6.563        521.0   800.833     0.220         1.761          1159168.0           166.400           8.860
-scn_factored                35.898            14.709          17.158           0.074        14.126     6.563        521.0   800.833     0.319         1.847          1159168.0           171.429           8.780
-factorial steps
-                  budget8_coverage  budget2_coverage  fixed_coverage  fixed_accuracy  det_coverage  test_nll  train_steps  train_ms  cache_ms  fixed_cpu_ms  peak_tensor_bytes  budget8_attempts  budget8_cpu_ms
-model                                                                                                                                                                                                           
-direct                      28.754             8.361           8.335           0.024         9.141     6.567        300.0   369.664     0.174         1.660                NaN           161.829           8.704
-elastic_adaptive            71.945             3.569          39.995           0.177        32.192     4.654        300.0   736.073     0.606         2.111                NaN           168.686           8.948
-elastic_high                71.961            11.530          40.029           0.177        32.192     4.653        300.0   736.073     0.461         1.937                NaN           167.314           8.986
-elastic_low                 40.633            13.285          14.155           0.045        17.983     6.241        300.0   736.073     0.285         1.765                NaN           176.000           8.754
-fixed1                      18.946             3.911           4.102           0.010         0.557     6.881        300.0   434.044     0.256         1.744                NaN           161.371           8.942
-fixed7_r1                   16.231             4.968           4.990           0.015         7.549     7.960        300.0   440.666     0.250         1.782                NaN           160.457           8.698
-fixed7_r3                   36.876            13.643          13.247           0.044        16.641     6.491        300.0   440.666     0.293         1.823                NaN           162.286           8.790
-fixed7_r7                   66.279            29.381          34.609           0.153        26.450     4.887        300.0   440.666     0.345         1.840                NaN           159.086           8.906
-latent                      16.385             0.402           4.287           0.012         3.794     7.254        300.0   457.264     0.532         2.049                NaN           149.943           8.897
-progressive_r1              18.311             4.512           4.219           0.011         3.926     7.195        300.0   864.368     0.239         1.699                NaN           165.029           8.757
-progressive_r3              55.272            18.165          22.583           0.081        22.612     5.408        300.0   864.368     0.305         1.864                NaN           159.086           8.924
-progressive_r7              66.080            29.438          34.707           0.153        26.748     4.929        300.0   864.368     0.361         1.912                NaN           161.371           8.904
-scn_expanded                63.968            28.752          29.834           0.123        22.764     5.052        300.0   443.060     0.226         1.764                NaN           167.314           8.883
-scn_factored                64.977            27.813          29.834           0.123        22.764     5.052        300.0   443.060     0.300         1.720                NaN           176.914           8.774
-factorial time
-                  budget8_coverage  budget2_coverage  fixed_coverage  fixed_accuracy  det_coverage  test_nll  train_steps  train_ms  cache_ms  fixed_cpu_ms  peak_tensor_bytes  budget8_attempts  budget8_cpu_ms
-model                                                                                                                                                                                                           
-direct                      51.905            19.368          20.771           0.070        19.829     5.575        636.5   800.821     0.171         1.701          1159172.8           158.629           8.751
-elastic_adaptive            72.141             5.564          41.372           0.187        33.750     4.590        314.7   801.091     0.587         2.161          1159169.6           155.886           9.075
-elastic_high                73.092            16.110          41.426           0.187        33.765     4.591        314.7   801.091     0.482         1.992          1159168.0           165.943           8.938
-elastic_low                 40.007            13.742          15.000           0.048        19.102     6.193        314.7   801.091     0.301         1.828          1159168.0           156.343           8.907
-fixed1                      20.619             4.233           4.336           0.011         0.425     6.817        561.8   800.708     0.278         1.775          1159168.0           166.857           8.877
-fixed7_r1                   20.635             7.034           8.052           0.028         9.937     8.020        526.7   800.640     0.240         1.758          1159172.8           160.914           8.759
-fixed7_r3                   45.287            18.638          19.941           0.077        21.504     6.221        526.7   800.640     0.299         1.844          1159168.0           158.629           8.839
-fixed7_r7                   72.465            34.909          44.116           0.232        32.798     4.493        526.7   800.640     0.351         1.858          1159168.0           158.171           8.824
-latent                      28.802             3.321           8.491           0.026         7.012     6.647        524.5   800.859     0.504         1.926          1198494.4           162.743           8.895
-progressive_r1              19.297             4.339           4.194           0.011         3.950     7.224        275.2   801.002     0.212         1.594          1159168.0           184.686           8.686
-progressive_r3              54.372            19.618          21.040           0.074        21.035     5.530        275.2   801.002     0.306         1.843          1159168.0           178.743           8.723
-progressive_r7              64.201            26.977          32.412           0.141        25.596     5.071        275.2   801.002     0.348         1.829          1159168.0           175.543           8.816
-scn_expanded                74.547            38.345          44.971           0.231        34.082     4.456        531.8   800.894     0.221         1.626          1159168.0           169.600           8.860
-scn_factored                74.508            40.810          44.971           0.231        34.082     4.456        531.8   800.894     0.310         1.765          1159168.0           169.600           8.864
-paired primary
-     task regime              a                b           metric  difference  ci_low  ci_high  wins  ties
-entangled   time progressive_r1        fixed7_r1 budget8_coverage      -1.405  -3.016    0.207     2     0
-entangled   time progressive_r3        fixed7_r3 budget8_coverage       0.246  -2.800    3.293     4     0
-entangled   time progressive_r7        fixed7_r7 budget8_coverage     -28.334 -34.856  -21.812     0     0
-entangled   time progressive_r1           fixed1 budget8_coverage      -2.769  -4.272   -1.267     1     0
-entangled   time progressive_r3     scn_expanded budget8_coverage     -12.134 -15.071   -9.198     0     0
-entangled   time progressive_r7 elastic_adaptive budget8_coverage      -9.538 -18.462   -0.613     2     0
-entangled   time progressive_r7     scn_expanded budget8_coverage       4.989  -0.911   10.888     6     0
-entangled   time progressive_r7           direct budget8_coverage      -1.892  -6.502    2.717     3     0
-entangled   time      fixed7_r7           direct budget8_coverage      26.441  21.077   31.806    10     0
-entangled   time      fixed7_r7     scn_expanded budget8_coverage      33.322  27.534   39.110    10     0
-entangled   time      fixed7_r7 elastic_adaptive budget8_coverage      18.796  12.120   25.472     9     0
-factorial   time progressive_r1        fixed7_r1 budget8_coverage      -1.338  -6.237    3.561     3     0
-factorial   time progressive_r3        fixed7_r3 budget8_coverage       9.085  -2.895   21.065     7     0
-factorial   time progressive_r7        fixed7_r7 budget8_coverage      -8.264 -19.936    3.409     3     0
-factorial   time progressive_r1           fixed1 budget8_coverage      -1.323  -6.612    3.966     3     0
-factorial   time progressive_r3     scn_expanded budget8_coverage     -20.176 -31.198   -9.154     1     0
-factorial   time progressive_r7 elastic_adaptive budget8_coverage      -7.940 -19.633    3.753     4     0
-factorial   time progressive_r7     scn_expanded budget8_coverage     -10.346 -18.804   -1.888     1     0
-factorial   time progressive_r7           direct budget8_coverage      12.296  -0.404   24.997     9     0
-factorial   time      fixed7_r7           direct budget8_coverage      20.560   7.903   33.218     9     0
-factorial   time      fixed7_r7     scn_expanded budget8_coverage      -2.082  -9.292    5.127     3     0
-factorial   time      fixed7_r7 elastic_adaptive budget8_coverage       0.324  -6.720    7.367     5     0
+PRIMARY: stream
+                  params  deploy_bytes  train_ms  train_steps  fixed_cov  fixed_unique  fixed_accuracy  fixed_ms  b4_cov  b4_ms  b4_attempts  b8_cov  b8_unique  b8_accuracy  b8_ms  b8_attempts  peak_tensor_bytes  legacy_peak_tensor_bytes
+model                                                                                                                                                                                                                                        
+compact7          1361.0        5220.0   800.924      541.950     41.934         3.355           0.117     1.272  70.686  4.146      198.800  76.436      6.115        0.034  4.975      254.200           405506.0                 1159168.0
+compact_dense     1347.0        5388.0   800.704      642.850     35.001         2.800           0.095     1.504  63.500  4.204      194.467  70.864      5.669        0.029  5.072      255.133           405508.0                 1159168.0
+compact_orthinit  1361.0        5220.0   800.688      519.275     47.966         3.837           0.127     1.341  75.906  4.134      191.867  82.506      6.600        0.033  5.127      253.867           405504.0                 1159168.0
+dense_matched     2832.0       11328.0   800.850      670.025     54.990         4.399           0.145     1.308  81.140  4.142      189.867  86.772      6.942        0.035  5.157      254.067           405504.0                 1159168.0
+dense_same        2776.0       11104.0   800.534      676.500     54.220         4.338           0.145     1.284  80.916  4.113      194.800  86.669      6.933        0.035  4.951      256.000           405506.0                 1159168.0
+fused7            2832.0       11104.0   800.798      511.450     55.337         4.427           0.154     1.309  81.179  4.142      195.667  86.406      6.912        0.036  5.030      255.867           405506.0                 1159168.0
+fused_orthinit    2832.0       11104.0   800.763      515.175     62.672         5.014           0.164     1.404  84.824  4.165      189.600  90.893      7.271        0.035  5.091      255.067           405508.0                 1159168.0
+learned7          2832.0       11104.0   800.890      537.775     56.024         4.482           0.155     1.279  82.214  4.100      200.267  86.949      6.956        0.037  5.013      255.067           405508.0                 1159180.0
+orth_reg          2832.0       11104.0   800.922      427.675     55.228         4.418           0.150     1.305  80.815  4.122      191.533  86.405      6.912        0.036  5.060      256.000           405505.0                 1159168.0
+
+PER TASK COVERAGE
+task              entangled  factorial  interaction  routes
+model                                                      
+compact7              72.71      90.51        71.13   71.40
+compact_dense         69.65      77.37        65.13   71.30
+compact_orthinit      85.86      88.93        79.10   76.14
+dense_matched         92.32      92.48        85.81   76.48
+dense_same            92.13      90.95        84.91   78.69
+fused7                90.03      93.04        85.01   77.54
+fused_orthinit        95.42      96.06        90.36   81.73
+learned7              91.26      93.19        85.43   77.91
+orth_reg              89.83      93.47        85.03   77.29
+
+DECODERS
+                             b8_cov  b4_cov  fixed_cov  fixed_ms  b8_ms  b8_attempts  peak_tensor_bytes  legacy_peak_tensor_bytes
+model            decoder                                                                                                         
+fused_orthinit   iid         69.902  55.522     40.256     1.925  8.322      145.933           487424.0                 1159168.0
+                 stratified  69.765  55.853     42.639     2.027  8.260      139.067           487424.0                 1159168.0
+                 stream      90.893  84.824     62.672     1.404  5.091      255.067           405508.0                 1159168.0
+                 structured  90.450  86.140     63.370     2.321  6.241      252.733          2355202.0                 1159168.0
+dense_same       iid         60.692  43.748     28.800     1.934  8.300      146.267           487424.0                 1159168.0
+                 stratified  60.473  44.078     29.810     2.045  8.268      139.867           487434.0                 1159168.0
+                 stream      86.669  80.916     54.220     1.284  4.951      256.000           405506.0                 1159168.0
+                 structured  86.354  79.087     54.745     2.313  6.197      252.000          2355200.0                 1159168.0
+compact_orthinit iid         55.405  39.611     26.508     2.029  8.332      139.467           487424.0                 1159168.0
+                 stratified  54.857  39.328     27.955     2.112  8.381      133.733           487432.0                 1159168.0
+                 stream      82.506  75.906     47.966     1.341  5.127      253.867           405504.0                 1159168.0
+                 structured  82.273  73.270     48.492     2.363  6.112      251.600          2355200.0                 1159168.0
+compact_dense    iid         38.351  24.671     14.180     1.898  8.314      140.733           487424.0                 1159168.0
+                 stratified  38.259  24.043     14.626     2.139  8.284      136.933           487434.0                 1159168.0
+                 stream      70.864  63.500     35.001     1.504  5.072      255.133           405508.0                 1159168.0
+                 structured  70.728  62.144     35.413     2.357  6.163      252.800          2355200.0                 1159168.0
+
+PAIRED OVERALL STREAM b8_cov
+   task                a decoder_a                b  decoder_b metric  a_mean  b_mean  delta     lo     hi  wins  n
+overall   fused_orthinit    stream       dense_same     stream b8_cov  90.893  86.669  4.224  3.056  5.392    10 10
+overall   fused_orthinit    stream    dense_matched     stream b8_cov  90.893  86.772  4.120  3.332  4.909    10 10
+overall   fused_orthinit    stream           fused7     stream b8_cov  90.893  86.406  4.486  3.048  5.925    10 10
+overall   fused_orthinit    stream         orth_reg     stream b8_cov  90.893  86.405  4.488  2.723  6.252    10 10
+overall compact_orthinit    stream    compact_dense     stream b8_cov  82.506  70.864 11.642  8.651 14.632    10 10
+overall compact_orthinit    stream         compact7     stream b8_cov  82.506  76.436  6.071  4.296  7.845    10 10
+overall           fused7    stream         learned7     stream b8_cov  86.406  86.949 -0.543 -0.996 -0.089     1 10
+overall   fused_orthinit    stream   fused_orthinit        iid b8_cov  90.893  69.902 20.991 19.581 22.400    10 10
+overall   fused_orthinit    stream   fused_orthinit stratified b8_cov  90.893  69.765 21.128 19.964 22.291    10 10
+overall   fused_orthinit    stream   fused_orthinit structured b8_cov  90.893  90.450  0.442 -0.635  1.519     1 10
+overall       dense_same    stream       dense_same        iid b8_cov  86.669  60.692 25.977 24.820 27.133    10 10
+overall       dense_same    stream       dense_same stratified b8_cov  86.669  60.473 26.196 25.097 27.294    10 10
+overall       dense_same    stream       dense_same structured b8_cov  86.669  86.354  0.315 -0.364  0.994     3 10
+overall compact_orthinit    stream compact_orthinit        iid b8_cov  82.506  55.405 27.101 25.929 28.272    10 10
+overall compact_orthinit    stream compact_orthinit stratified b8_cov  82.506  54.857 27.649 25.936 29.362    10 10
+overall compact_orthinit    stream compact_orthinit structured b8_cov  82.506  82.273  0.234 -0.291  0.758     2 10
+overall    compact_dense    stream    compact_dense        iid b8_cov  70.864  38.351 32.513 30.893 34.133    10 10
+overall    compact_dense    stream    compact_dense stratified b8_cov  70.864  38.259 32.605 31.409 33.801    10 10
+overall    compact_dense    stream    compact_dense structured b8_cov  70.864  70.728  0.136 -0.116  0.389     3 10
+
+CLASSICAL {'seed': 405.5, 'cov': 100.0, 'ms': 1.37764928, 'accuracy': 1.0, 'attempts': 8.0}

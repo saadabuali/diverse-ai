@@ -1,20 +1,20 @@
-interaction 100 compact_dense 9.8046875
-interaction 100 compact7 12.451171875
-interaction 101 compact_dense 7.28515625
-interaction 101 compact7 13.759765625
-interaction 102 compact_dense 12.05078125
-interaction 102 compact7 13.4375
-interaction 103 compact7 21.09375
-interaction 103 compact_dense 13.720703125
-interaction 104 compact7 16.591796875
-interaction 104 compact_dense 14.912109375
-interaction 105 compact_dense 17.529296875
-interaction 105 compact7 23.740234375
-interaction 106 compact7 15.546875
-interaction 106 compact_dense 9.560546875
-interaction 107 compact7 16.552734375
-interaction 107 compact_dense 10.986328125
-interaction 108 compact_dense 9.619140625
-interaction 108 compact7 13.955078125
-interaction 109 compact7 21.650390625
-interaction 109 compact_dense 15.458984375
+interaction 401 compact_dense stream 314 46.29 14.75
+interaction 401 compact_orthinit stream 250 62.06 28.66
+interaction 402 compact_dense stream 338 47.95 17.58
+interaction 402 compact_orthinit stream 249 57.23 24.37
+interaction 403 compact_dense stream 317 46.34 16.99
+interaction 403 compact_orthinit stream 233 55.62 22.46
+interaction 404 compact_orthinit stream 230 57.91 25.39
+interaction 404 compact_dense stream 326 48.34 17.14
+interaction 405 compact_dense stream 334 44.63 15.33
+interaction 405 compact_orthinit stream 260 56.59 21.68
+interaction 406 compact_dense stream 334 50.15 16.94
+interaction 406 compact_orthinit stream 250 63.04 29.49
+interaction 407 compact_orthinit stream 257 59.81 26.07
+interaction 407 compact_dense stream 337 49.71 17.82
+interaction 408 compact_dense stream 356 53.37 21.04
+interaction 408 compact_orthinit stream 261 59.91 26.76
+interaction 409 compact_dense stream 341 53.86 22.56
+interaction 409 compact_orthinit stream 258 73.63 38.04
+interaction 410 compact_orthinit stream 260 56.25 22.66
+interaction 410 compact_dense stream 369 48.0 17.63

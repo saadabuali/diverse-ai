@@ -1,0 +1,30 @@
+routes 401 compact_dense stream 279 55.13 22.61
+routes 401 compact_orthinit stream 263 69.38 32.23
+CLASSICAL 401 [{"cov": 100.0, "ms": 1.403261, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.425054, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.353027, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.325807, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.399446, "accuracy": 1.0, "attempts": 8}]
+routes 402 compact_dense stream 328 61.36 26.56
+routes 402 compact_orthinit stream 247 72.56 31.1
+CLASSICAL 402 [{"cov": 100.0, "ms": 1.422169, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.406256, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.377043, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.456711, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.376522, "accuracy": 1.0, "attempts": 8}]
+routes 403 compact_dense stream 321 62.6 28.71
+routes 403 compact_orthinit stream 256 69.58 33.45
+CLASSICAL 403 [{"cov": 100.0, "ms": 1.363863, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.361379, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.326358, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.399756, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.346958, "accuracy": 1.0, "attempts": 8}]
+routes 404 compact_orthinit stream 253 75.1 32.71
+routes 404 compact_dense stream 336 66.31 28.08
+CLASSICAL 404 [{"cov": 100.0, "ms": 1.451273, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.370343, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.340398, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.420788, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.342942, "accuracy": 1.0, "attempts": 8}]
+routes 405 compact_dense stream 338 62.89 26.76
+routes 405 compact_orthinit stream 257 71.63 31.2
+CLASSICAL 405 [{"cov": 100.0, "ms": 1.386597, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.378275, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.323934, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.297925, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.36845, "accuracy": 1.0, "attempts": 8}]
+routes 406 compact_dense stream 338 65.77 29.3
+routes 406 compact_orthinit stream 257 70.21 31.59
+CLASSICAL 406 [{"cov": 100.0, "ms": 1.373798, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.311656, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.34191, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.343472, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.428459, "accuracy": 1.0, "attempts": 8}]
+routes 407 compact_orthinit stream 259 70.41 32.32
+routes 407 compact_dense stream 371 66.41 30.57
+CLASSICAL 407 [{"cov": 100.0, "ms": 1.035577, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.194341, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.094393, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.163325, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.227982, "accuracy": 1.0, "attempts": 8}]
+routes 408 compact_dense stream 345 64.84 31.1
+routes 408 compact_orthinit stream 261 68.57 29.64
+CLASSICAL 408 [{"cov": 100.0, "ms": 3.2025, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.412816, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.259889, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.15945, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.72631, "accuracy": 1.0, "attempts": 8}]
+routes 409 compact_dense stream 343 63.92 30.91
+routes 409 compact_orthinit stream 214 68.07 27.15
+CLASSICAL 409 [{"cov": 100.0, "ms": 1.499334, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.332076, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.373427, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.491973, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.32148, "accuracy": 1.0, "attempts": 8}]
+routes 410 compact_orthinit stream 260 72.27 34.08
+routes 410 compact_dense stream 407 69.24 30.76
+CLASSICAL 410 [{"cov": 100.0, "ms": 1.140903, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.137778, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.174853, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.172329, "accuracy": 1.0, "attempts": 8}, {"cov": 100.0, "ms": 1.149455, "accuracy": 1.0, "attempts": 8}]

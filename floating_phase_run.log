@@ -1,0 +1,20 @@
+/opt/pyvenv/lib/python3.13/site-packages/torch/profiler/profiler.py:217: UserWarning: Warning: Profiler clears events at the end of each cycle.Only events from the current cycle will be reported.To keep events across cycles, set acc_events=True.
+  _warn_once(
+/mnt/data/floating_phase_experiment.py:121: FutureWarning: `export_memory_timeline` is deprecated and will be removed in a future version. Please use `torch.cuda.memory._record_memory_history` and `torch.cuda.memory._export_memory_snapshot` instead.
+  path=td+'/mem.raw.json.gz'; p.export_memory_timeline(path,device='cpu')
+seed 0 plain: 0.243 (0.0) noise: 0.246 (0.0) phase: 0.248 (0.0) latent: 0.238 (0.0)
+seed 1 plain: 0.254 (0.0) noise: 0.264 (0.0) phase: 0.263 (0.0) latent: 0.263 (0.25)
+seed 2 plain: 0.259 (0.0) noise: 0.255 (0.0) phase: 0.249 (0.25) latent: 0.259 (0.5)
+seed 3 plain: 0.250 (0.0) noise: 0.250 (0.0) phase: 0.252 (0.25) latent: 0.257 (0.25)
+seed 4 plain: 0.278 (0.0) noise: 0.280 (0.25) phase: 0.273 (0.5) latent: 0.279 (0.5)
+seed 5 plain: 0.252 (0.0) noise: 0.255 (0.0) phase: 0.251 (0.5) latent: 0.254 (2.0)
+seed 6 plain: 0.268 (0.0) noise: 0.266 (0.0) phase: 0.268 (0.0) latent: 0.270 (0.0)
+seed 7 plain: 0.261 (0.0) noise: 0.254 (0.0) phase: 0.257 (0.25) latent: 0.266 (0.25)
+seed 8 plain: 0.261 (0.0) noise: 0.266 (0.0) phase: 0.256 (0.5) latent: 0.264 (0.0)
+seed 9 plain: 0.249 (0.0) noise: 0.241 (0.5) phase: 0.248 (0.5) latent: 0.246 (0.25)
+plain {'coverage': 0.25746, 'unique': 2.4793, 'valid': 0.09503, 'solved': 0.93984, 'threshold_coverage': 0.00017, 'zero_scale_coverage': 0.25746, 'train_cpu_s': 0.36527, 'inference_cpu_s': 0.00179, 'budget_coverage': 0.58186, 'budget_attempts': 128.26667}
+noise {'coverage': 0.25765, 'unique': 2.47344, 'valid': 0.09346, 'solved': 0.94531, 'threshold_coverage': 0.00056, 'zero_scale_coverage': 0.25839, 'train_cpu_s': 0.40986, 'inference_cpu_s': 0.00201, 'budget_coverage': 0.57926, 'budget_attempts': 115.46667}
+phase {'coverage': 0.25646, 'unique': 2.47578, 'valid': 0.09489, 'solved': 0.93789, 'threshold_coverage': 0.00098, 'zero_scale_coverage': 0.25753, 'train_cpu_s': 0.41001, 'inference_cpu_s': 0.00278, 'budget_coverage': 0.49455, 'budget_attempts': 90.13333}
+latent {'coverage': 0.25943, 'unique': 2.49688, 'valid': 0.09506, 'solved': 0.94375, 'threshold_coverage': 0.0005, 'zero_scale_coverage': 0.25866, 'train_cpu_s': 0.39848, 'inference_cpu_s': 0.00187, 'budget_coverage': 0.57053, 'budget_attempts': 117.33333}
+uniform {'coverage': 0.11761, 'unique': 1.53633, 'valid': 0.05137, 'solved': 0.73281}
+memory {'plain': {'preexisting_bytes': 100608, 'peak_bytes': 1067264, 'peak_extra_bytes': 966656}, 'noise': {'preexisting_bytes': 100608, 'peak_bytes': 1067264, 'peak_extra_bytes': 966656}, 'phase': {'preexisting_bytes': 100608, 'peak_bytes': 1067264, 'peak_extra_bytes': 966656}, 'latent': {'preexisting_bytes': 100608, 'peak_bytes': 1067264, 'peak_extra_bytes': 966656}}

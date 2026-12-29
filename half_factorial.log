@@ -1,20 +1,20 @@
-factorial 100 compact_dense 4.5703125
-factorial 100 compact7 25.341796875
-factorial 101 compact_dense 14.658203125
-factorial 101 compact7 26.728515625
-factorial 102 compact_dense 14.267578125
-factorial 102 compact7 23.076171875
-factorial 103 compact7 28.662109375
-factorial 103 compact_dense 16.240234375
-factorial 104 compact7 30.3125
-factorial 104 compact_dense 17.978515625
-factorial 105 compact_dense 27.919921875
-factorial 105 compact7 33.65234375
-factorial 106 compact7 47.626953125
-factorial 106 compact_dense 25.732421875
-factorial 107 compact7 45.576171875
-factorial 107 compact_dense 21.416015625
-factorial 108 compact_dense 28.271484375
-factorial 108 compact7 37.83203125
-factorial 109 compact7 32.060546875
-factorial 109 compact_dense 20.87890625
+factorial 401 compact_dense stream 317 62.89 25.73
+factorial 401 compact_orthinit stream 238 83.64 39.65
+factorial 402 compact_dense stream 322 81.1 45.31
+factorial 402 compact_orthinit stream 251 78.37 40.58
+factorial 403 compact_dense stream 335 53.27 17.53
+factorial 403 compact_orthinit stream 248 72.36 30.32
+factorial 404 compact_orthinit stream 240 72.66 32.96
+factorial 404 compact_dense stream 363 65.62 31.49
+factorial 405 compact_dense stream 340 53.32 19.38
+factorial 405 compact_orthinit stream 257 78.03 31.64
+factorial 406 compact_dense stream 343 55.13 20.17
+factorial 406 compact_orthinit stream 258 80.91 48.88
+factorial 407 compact_orthinit stream 261 65.92 25.39
+factorial 407 compact_dense stream 345 66.26 28.42
+factorial 408 compact_dense stream 356 59.67 20.02
+factorial 408 compact_orthinit stream 281 82.08 43.51
+factorial 409 compact_dense stream 370 77.73 46.0
+factorial 409 compact_orthinit stream 270 85.74 54.59
+factorial 410 compact_orthinit stream 226 63.43 24.27
+factorial 410 compact_dense stream 342 58.98 19.38

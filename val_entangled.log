@@ -1,82 +1,362 @@
 /opt/pyvenv/lib/python3.13/site-packages/torch/profiler/profiler.py:217: UserWarning: Warning: Profiler clears events at the end of each cycle.Only events from the current cycle will be reported.To keep events across cycles, set acc_events=True.
   _warn_once(
-entangled 711 dense_ada 1295 182 [('bit', 89.84, 87.55)]
-entangled 711 densewide_rms 1404 197 [('bit', 77.34, 72.0), ('pair', 77.34, 70.75), ('triple', 77.88, 60.6)]
-entangled 711 pair_input_rms 1367 124 [('joint', 65.14, 60.28)]
-entangled 711 full_adam 2832 316 [('bit', 93.99, 93.99)]
-entangled 711 scn 1351 148 [('bit', 79.2, 70.24)]
-entangled 711 dense_rms 1295 218 [('bit', 71.24, 71.24), ('pair', 71.24, 52.51), ('triple', 71.92, 33.47)]
-entangled 711 full_rms 2832 343 [('bit', 93.7, 93.16)]
-entangled 711 triple_static_rms 1391 113 [('joint', 64.21, 24.24)]
-entangled 712 full_adam 2832 291 [('bit', 95.46, 93.95)]
-entangled 712 pair_input_rms 1367 141 [('joint', 69.92, 50.88)]
-entangled 712 full_rms 2832 373 [('bit', 95.41, 93.43)]
-entangled 712 scn 1351 127 [('bit', 71.44, 67.19)]
-entangled 712 densewide_rms 1404 194 [('bit', 73.0, 73.0), ('pair', 73.0, 65.53), ('triple', 73.49, 52.54)]
-entangled 712 triple_static_rms 1391 135 [('joint', 60.69, 39.97)]
-entangled 712 dense_ada 1295 164 [('bit', 81.35, 74.88)]
-entangled 712 dense_rms 1295 226 [('bit', 77.39, 37.65), ('pair', 77.39, 24.88), ('triple', 77.93, 52.34)]
-entangled 713 scn 1351 129 [('bit', 79.88, 75.85)]
-entangled 713 densewide_rms 1404 187 [('bit', 83.3, 77.17), ('pair', 83.3, 79.86), ('triple', 83.69, 48.02)]
-entangled 713 pair_input_rms 1367 117 [('joint', 69.43, 57.37)]
-entangled 713 triple_static_rms 1391 132 [('joint', 72.07, 47.9)]
-entangled 713 dense_rms 1295 196 [('bit', 82.62, 78.86), ('pair', 82.62, 53.91), ('triple', 82.86, 27.59)]
-entangled 713 full_adam 2832 334 [('bit', 95.17, 93.58)]
-entangled 713 dense_ada 1295 155 [('bit', 84.72, 78.03)]
-entangled 713 full_rms 2832 375 [('bit', 94.19, 83.42)]
-entangled 714 dense_rms 1295 189 [('bit', 74.61, 73.66), ('pair', 74.61, 67.87), ('triple', 74.61, 49.78)]
-entangled 714 densewide_rms 1404 204 [('bit', 83.98, 79.69), ('pair', 83.98, 58.94), ('triple', 83.94, 57.54)]
-entangled 714 triple_static_rms 1391 131 [('joint', 70.21, 46.97)]
-entangled 714 full_adam 2832 350 [('bit', 94.97, 92.7)]
-entangled 714 scn 1351 146 [('bit', 76.42, 75.49)]
-entangled 714 pair_input_rms 1367 127 [('joint', 72.17, 54.2)]
-entangled 714 full_rms 2832 373 [('bit', 94.48, 91.94)]
-entangled 714 dense_ada 1295 175 [('bit', 86.28, 81.45)]
-entangled 715 full_rms 2832 374 [('bit', 92.82, 90.6)]
-entangled 715 dense_rms 1295 204 [('bit', 74.9, 74.9), ('pair', 74.9, 67.55), ('triple', 75.39, 47.68)]
-entangled 715 triple_static_rms 1391 137 [('joint', 71.58, 36.18)]
-entangled 715 full_adam 2832 350 [('bit', 94.29, 92.8)]
-entangled 715 dense_ada 1295 128 [('bit', 62.26, 61.35)]
-entangled 715 densewide_rms 1404 213 [('bit', 80.62, 79.37), ('pair', 80.62, 75.02), ('triple', 81.1, 48.49)]
-entangled 715 pair_input_rms 1367 119 [('joint', 65.19, 56.3)]
-entangled 715 scn 1351 146 [('bit', 64.94, 63.16)]
-entangled 716 densewide_rms 1404 186 [('bit', 79.98, 79.98), ('pair', 79.98, 69.09), ('triple', 80.22, 49.66)]
-entangled 716 full_rms 2832 377 [('bit', 94.92, 92.04)]
-entangled 716 triple_static_rms 1391 147 [('joint', 78.27, 59.81)]
-entangled 716 dense_rms 1295 212 [('bit', 85.01, 76.61), ('pair', 85.01, 69.17), ('triple', 85.3, 56.57)]
-entangled 716 full_adam 2832 337 [('bit', 94.24, 90.77)]
-entangled 716 scn 1351 159 [('bit', 86.96, 86.96)]
-entangled 716 dense_ada 1295 189 [('bit', 89.26, 85.77)]
-entangled 716 pair_input_rms 1367 120 [('joint', 74.9, 59.47)]
-entangled 717 triple_static_rms 1391 154 [('joint', 66.85, 37.06)]
-entangled 717 scn 1351 161 [('bit', 72.61, 58.2)]
-entangled 717 pair_input_rms 1367 119 [('joint', 56.54, 18.92)]
-entangled 717 full_rms 2832 375 [('bit', 94.73, 92.63)]
-entangled 717 densewide_rms 1404 181 [('bit', 78.08, 71.78), ('pair', 78.08, 72.66), ('triple', 78.47, 48.93)]
-entangled 717 full_adam 2832 358 [('bit', 95.8, 94.58)]
-entangled 717 dense_ada 1295 198 [('bit', 81.25, 78.64)]
-entangled 717 dense_rms 1295 214 [('bit', 75.2, 75.2), ('pair', 75.2, 65.33), ('triple', 75.49, 50.54)]
-entangled 718 dense_ada 1295 185 [('bit', 88.09, 84.72)]
-entangled 718 densewide_rms 1404 228 [('bit', 82.37, 82.37), ('pair', 82.37, 48.19), ('triple', 82.76, 55.44)]
-entangled 718 scn 1351 157 [('bit', 81.3, 68.95)]
-entangled 718 full_rms 2832 383 [('bit', 94.09, 92.04)]
-entangled 718 triple_static_rms 1391 128 [('joint', 66.85, 33.2)]
-entangled 718 full_adam 2832 287 [('bit', 93.75, 92.31)]
-entangled 718 pair_input_rms 1367 115 [('joint', 66.6, 52.05)]
-entangled 718 dense_rms 1295 218 [('bit', 73.1, 62.89), ('pair', 73.1, 26.68), ('triple', 73.44, 54.2)]
-entangled 719 dense_rms 1295 202 [('bit', 71.97, 69.92), ('pair', 71.97, 57.57), ('triple', 72.02, 46.85)]
-entangled 719 triple_static_rms 1391 136 [('joint', 72.8, 39.23)]
-entangled 719 dense_ada 1295 174 [('bit', 83.74, 78.86)]
-entangled 719 scn 1351 153 [('bit', 86.52, 86.52)]
-entangled 719 densewide_rms 1404 218 [('bit', 74.85, 70.8), ('pair', 74.85, 57.35), ('triple', 74.95, 48.68)]
-entangled 719 full_rms 2832 392 [('bit', 93.8, 93.8)]
-entangled 719 pair_input_rms 1367 119 [('joint', 71.53, 53.86)]
-entangled 719 full_adam 2832 362 [('bit', 94.29, 94.29)]
-entangled 720 full_rms 2832 409 [('bit', 93.26, 93.26)]
-entangled 720 densewide_rms 1404 212 [('bit', 86.96, 84.94), ('pair', 86.96, 78.56), ('triple', 86.87, 30.74)]
-entangled 720 triple_static_rms 1391 143 [('joint', 73.44, 54.54)]
-entangled 720 dense_ada 1295 179 [('bit', 88.43, 78.81)]
-entangled 720 full_adam 2832 348 [('bit', 94.68, 93.36)]
-entangled 720 dense_rms 1295 233 [('bit', 85.35, 77.08), ('pair', 85.35, 77.37), ('triple', 85.5, 0.0)]
-entangled 720 scn 1351 140 [('bit', 82.67, 81.01)]
-entangled 720 pair_input_rms 1367 141 [('joint', 74.76, 61.13)]
+entangled 401 fused7 stratified 498 66.23 39.7
+entangled 401 fused7 structured 498 83.84 60.25
+entangled 401 fused7 iid 498 65.79 37.84
+entangled 401 fused7 stream 498 83.84 59.72
+entangled 401 dense_matched stratified 676 64.32 29.1
+entangled 401 dense_matched structured 676 92.09 62.35
+entangled 401 dense_matched iid 676 66.41 26.27
+entangled 401 dense_matched stream 676 92.09 61.67
+entangled 401 fused_orthinit stratified 568 84.72 52.69
+entangled 401 fused_orthinit structured 568 96.63 75.93
+entangled 401 fused_orthinit iid 568 80.57 48.34
+entangled 401 fused_orthinit stream 568 96.63 74.46
+entangled 401 compact_dense stratified 678 37.09 12.21
+entangled 401 compact_dense structured 678 74.61 38.72
+entangled 401 compact_dense iid 678 37.91 13.04
+entangled 401 compact_dense stream 678 74.61 38.04
+entangled 401 compact_orthinit stratified 520 62.42 31.4
+entangled 401 compact_orthinit structured 520 87.84 55.42
+entangled 401 compact_orthinit iid 520 61.59 28.56
+entangled 401 compact_orthinit stream 520 87.84 54.93
+entangled 401 learned7 stratified 534 65.76 40.48
+entangled 401 learned7 structured 534 84.03 60.6
+entangled 401 learned7 iid 534 66.29 38.72
+entangled 401 learned7 stream 534 84.03 59.38
+entangled 401 compact7 stratified 532 46.68 19.38
+entangled 401 compact7 structured 532 72.51 41.21
+entangled 401 compact7 iid 532 46.91 20.12
+entangled 401 compact7 stream 532 72.51 40.87
+entangled 401 dense_same stratified 675 69.25 32.18
+entangled 401 dense_same structured 675 93.41 66.26
+entangled 401 dense_same iid 675 67.37 32.96
+entangled 401 dense_same stream 675 93.41 65.82
+entangled 401 orth_reg stratified 428 64.03 35.35
+entangled 401 orth_reg structured 428 86.04 60.21
+entangled 401 orth_reg iid 428 64.03 34.67
+entangled 401 orth_reg stream 428 86.04 59.03
+entangled 402 learned7 iid 542 78.74 46.63
+entangled 402 learned7 structured 542 96.14 75.49
+entangled 402 learned7 stratified 542 79.74 50.24
+entangled 402 learned7 stream 542 96.14 74.17
+entangled 402 compact7 iid 564 43.47 19.19
+entangled 402 compact7 structured 564 68.46 37.26
+entangled 402 compact7 stratified 564 42.35 19.38
+entangled 402 compact7 stream 564 68.46 37.4
+entangled 402 fused7 iid 526 78.08 45.9
+entangled 402 fused7 structured 526 96.39 74.12
+entangled 402 fused7 stratified 526 78.96 50.44
+entangled 402 fused7 stream 526 96.39 73.63
+entangled 402 dense_same iid 663 65.85 32.42
+entangled 402 dense_same structured 663 93.7 66.5
+entangled 402 dense_same stratified 663 62.14 33.4
+entangled 402 dense_same stream 663 93.7 65.28
+entangled 402 compact_dense iid 658 34.08 11.72
+entangled 402 compact_dense structured 658 68.98 34.18
+entangled 402 compact_dense stratified 658 34.33 11.28
+entangled 402 compact_dense stream 658 69.92 34.18
+entangled 402 fused_orthinit iid 492 79.38 49.17
+entangled 402 fused_orthinit structured 492 97.02 75.93
+entangled 402 fused_orthinit stratified 492 80.4 51.95
+entangled 402 fused_orthinit stream 492 97.02 75.93
+entangled 402 orth_reg iid 407 72.9 39.26
+entangled 402 orth_reg structured 407 93.8 70.26
+entangled 402 orth_reg stratified 407 74.22 44.29
+entangled 402 orth_reg stream 407 93.8 69.97
+entangled 402 dense_matched iid 673 63.49 27.88
+entangled 402 dense_matched structured 673 91.89 63.92
+entangled 402 dense_matched stratified 673 65.06 30.52
+entangled 402 dense_matched stream 673 91.89 62.74
+entangled 402 compact_orthinit iid 513 59.85 28.27
+entangled 402 compact_orthinit structured 513 85.29 55.13
+entangled 402 compact_orthinit stratified 513 47.01 30.81
+entangled 402 compact_orthinit stream 513 79.79 54.79
+entangled 403 compact_dense stream 641 73.29 39.21
+entangled 403 compact_dense iid 641 37.89 12.11
+entangled 403 compact_dense structured 641 73.29 38.96
+entangled 403 compact_dense stratified 641 38.07 12.99
+entangled 403 compact7 stream 518 75.39 40.67
+entangled 403 compact7 iid 518 47.64 21.09
+entangled 403 compact7 structured 518 75.39 40.92
+entangled 403 compact7 stratified 518 47.02 20.36
+entangled 403 fused7 stream 413 84.38 54.93
+entangled 403 fused7 iid 413 54.82 32.32
+entangled 403 fused7 structured 413 84.36 56.1
+entangled 403 fused7 stratified 413 48.24 33.84
+entangled 403 fused_orthinit stream 354 94.63 68.65
+entangled 403 fused_orthinit iid 354 69.58 39.7
+entangled 403 fused_orthinit structured 354 94.56 68.65
+entangled 403 fused_orthinit stratified 354 68.82 43.85
+entangled 403 compact_orthinit stream 473 77.34 45.36
+entangled 403 compact_orthinit iid 473 49.12 23.88
+entangled 403 compact_orthinit structured 473 77.28 46.24
+entangled 403 compact_orthinit stratified 473 48.6 23.1
+entangled 403 dense_same stream 633 91.75 61.28
+entangled 403 dense_same iid 633 60.94 29.39
+entangled 403 dense_same structured 633 91.75 61.87
+entangled 403 dense_same stratified 633 63.66 30.18
+entangled 403 dense_matched stream 634 90.58 58.98
+entangled 403 dense_matched iid 634 61.56 27.29
+entangled 403 dense_matched structured 634 90.58 59.52
+entangled 403 dense_matched stratified 634 61.85 28.42
+entangled 403 orth_reg stream 424 93.36 65.58
+entangled 403 orth_reg iid 424 68.77 40.67
+entangled 403 orth_reg structured 424 93.36 66.99
+entangled 403 orth_reg stratified 424 70.1 41.55
+entangled 403 learned7 stream 496 87.65 60.99
+entangled 403 learned7 iid 496 66.31 36.43
+entangled 403 learned7 structured 496 87.65 61.82
+entangled 403 learned7 stratified 496 65.8 38.77
+entangled 404 orth_reg iid 450 74.63 40.09
+entangled 404 orth_reg structured 450 93.6 69.09
+entangled 404 orth_reg stream 450 93.6 68.12
+entangled 404 orth_reg stratified 450 72.09 41.21
+entangled 404 compact7 iid 550 47.12 20.36
+entangled 404 compact7 structured 550 76.07 44.58
+entangled 404 compact7 stream 550 76.07 43.12
+entangled 404 compact7 stratified 550 48.6 21.78
+entangled 404 dense_same iid 695 66.32 30.62
+entangled 404 dense_same structured 695 91.7 65.09
+entangled 404 dense_same stream 695 92.04 64.45
+entangled 404 dense_same stratified 695 67.33 34.42
+entangled 404 learned7 iid 550 76.3 44.09
+entangled 404 learned7 structured 550 95.07 72.41
+entangled 404 learned7 stream 550 95.07 71.97
+entangled 404 learned7 stratified 550 76.38 46.88
+entangled 404 dense_matched iid 621 59.55 28.66
+entangled 404 dense_matched structured 621 91.75 62.84
+entangled 404 dense_matched stream 621 91.75 61.77
+entangled 404 dense_matched stratified 621 61.91 28.76
+entangled 404 compact_orthinit iid 526 58.09 27.93
+entangled 404 compact_orthinit structured 526 84.77 51.32
+entangled 404 compact_orthinit stream 526 84.77 50.98
+entangled 404 compact_orthinit stratified 526 57.19 28.96
+entangled 404 fused_orthinit iid 509 76.51 47.22
+entangled 404 fused_orthinit structured 509 76.9 73.29
+entangled 404 fused_orthinit stream 509 95.8 72.46
+entangled 404 fused_orthinit stratified 509 76.73 51.17
+entangled 404 compact_dense iid 622 31.62 10.35
+entangled 404 compact_dense structured 622 62.79 30.22
+entangled 404 compact_dense stream 622 61.43 30.76
+entangled 404 compact_dense stratified 622 29.93 9.81
+entangled 404 fused7 iid 540 75.76 43.21
+entangled 404 fused7 structured 540 94.78 71.68
+entangled 404 fused7 stream 540 94.78 71.0
+entangled 404 fused7 stratified 540 74.98 46.73
+entangled 405 fused_orthinit iid 531 80.31 50.44
+entangled 405 fused_orthinit structured 531 96.63 76.46
+entangled 405 fused_orthinit stream 531 96.63 75.98
+entangled 405 fused_orthinit stratified 531 80.73 52.93
+entangled 405 fused7 iid 516 63.61 33.01
+entangled 405 fused7 structured 516 84.33 59.62
+entangled 405 fused7 stream 516 84.33 57.62
+entangled 405 fused7 stratified 516 62.94 35.35
+entangled 405 learned7 iid 561 66.03 36.18
+entangled 405 learned7 structured 561 86.96 62.01
+entangled 405 learned7 stream 561 86.96 60.79
+entangled 405 learned7 stratified 561 65.27 38.87
+entangled 405 dense_matched iid 693 66.91 31.4
+entangled 405 dense_matched structured 693 93.12 67.19
+entangled 405 dense_matched stream 693 93.12 65.43
+entangled 405 dense_matched stratified 693 66.32 31.49
+entangled 405 compact_dense iid 670 34.94 14.31
+entangled 405 compact_dense structured 670 73.34 40.77
+entangled 405 compact_dense stream 670 73.34 40.14
+entangled 405 compact_dense stratified 670 38.17 14.75
+entangled 405 orth_reg iid 449 63.3 38.09
+entangled 405 orth_reg structured 449 81.3 59.67
+entangled 405 orth_reg stream 449 81.3 58.84
+entangled 405 orth_reg stratified 449 63.1 40.48
+entangled 405 compact_orthinit iid 515 62.35 30.22
+entangled 405 compact_orthinit structured 515 88.33 56.69
+entangled 405 compact_orthinit stream 515 88.33 56.4
+entangled 405 compact_orthinit stratified 515 62.32 31.69
+entangled 405 compact7 iid 550 50.78 22.27
+entangled 405 compact7 structured 550 78.52 45.17
+entangled 405 compact7 stream 550 78.52 44.92
+entangled 405 compact7 stratified 550 49.61 22.8
+entangled 405 dense_same iid 678 67.2 33.35
+entangled 405 dense_same structured 678 93.16 66.65
+entangled 405 dense_same stream 678 93.16 66.02
+entangled 405 dense_same stratified 678 67.46 32.42
+entangled 406 compact_orthinit stratified 538 58.9 29.98
+entangled 406 compact_orthinit stream 538 87.01 53.86
+entangled 406 compact_orthinit iid 538 59.24 28.91
+entangled 406 compact_orthinit structured 538 87.01 54.98
+entangled 406 dense_same stratified 701 61.41 31.1
+entangled 406 dense_same stream 701 86.08 58.74
+entangled 406 dense_same iid 701 62.08 31.84
+entangled 406 dense_same structured 701 86.08 59.67
+entangled 406 compact7 stratified 546 45.33 22.31
+entangled 406 compact7 stream 546 70.12 40.23
+entangled 406 compact7 iid 546 46.01 20.9
+entangled 406 compact7 structured 546 70.12 41.11
+entangled 406 dense_matched stratified 690 65.77 32.47
+entangled 406 dense_matched stream 690 92.33 64.36
+entangled 406 dense_matched iid 690 65.36 29.05
+entangled 406 dense_matched structured 690 92.33 65.62
+entangled 406 fused_orthinit stratified 481 67.24 43.6
+entangled 406 fused_orthinit stream 481 85.79 62.89
+entangled 406 fused_orthinit iid 481 66.76 41.65
+entangled 406 fused_orthinit structured 481 85.79 62.89
+entangled 406 fused7 stratified 517 67.76 41.02
+entangled 406 fused7 stream 517 90.58 64.99
+entangled 406 fused7 iid 517 68.18 39.06
+entangled 406 fused7 structured 517 90.58 66.02
+entangled 406 compact_dense stratified 683 35.94 13.48
+entangled 406 compact_dense stream 683 69.34 36.38
+entangled 406 compact_dense iid 683 36.23 14.99
+entangled 406 compact_dense structured 683 69.34 36.33
+entangled 406 orth_reg stratified 420 67.58 37.84
+entangled 406 orth_reg stream 420 91.75 64.55
+entangled 406 orth_reg iid 420 67.43 38.13
+entangled 406 orth_reg structured 420 91.75 65.14
+entangled 406 learned7 stratified 542 72.14 43.26
+entangled 406 learned7 stream 542 94.58 69.34
+entangled 406 learned7 iid 542 70.8 41.36
+entangled 406 learned7 structured 542 94.58 70.31
+entangled 407 learned7 stratified 542 62.99 40.14
+entangled 407 learned7 iid 542 64.11 37.74
+entangled 407 learned7 structured 542 81.93 58.54
+entangled 407 learned7 stream 542 81.93 58.45
+entangled 407 fused7 stratified 529 63.33 40.19
+entangled 407 fused7 iid 529 63.59 37.4
+entangled 407 fused7 structured 529 82.13 59.28
+entangled 407 fused7 stream 529 82.13 58.74
+entangled 407 dense_same stratified 687 67.37 33.59
+entangled 407 dense_same iid 687 67.85 32.28
+entangled 407 dense_same structured 687 93.55 66.89
+entangled 407 dense_same stream 687 93.55 65.53
+entangled 407 orth_reg stratified 440 73.21 42.72
+entangled 407 orth_reg iid 440 73.91 40.87
+entangled 407 orth_reg structured 440 95.21 70.75
+entangled 407 orth_reg stream 440 95.21 70.26
+entangled 407 fused_orthinit stratified 538 81.92 53.81
+entangled 407 fused_orthinit iid 538 81.71 51.86
+entangled 407 fused_orthinit structured 538 97.41 78.91
+entangled 407 fused_orthinit stream 538 97.41 78.12
+entangled 407 compact7 stratified 546 39.62 17.63
+entangled 407 compact7 iid 546 38.57 17.14
+entangled 407 compact7 structured 546 63.28 35.3
+entangled 407 compact7 stream 546 63.28 35.21
+entangled 407 compact_orthinit stratified 528 65.9 33.79
+entangled 407 compact_orthinit iid 528 65.15 32.96
+entangled 407 compact_orthinit structured 528 88.87 59.57
+entangled 407 compact_orthinit stream 528 88.87 58.94
+entangled 407 dense_matched stratified 666 52.49 33.59
+entangled 407 dense_matched iid 666 39.97 31.01
+entangled 407 dense_matched structured 666 94.34 67.58
+entangled 407 dense_matched stream 666 94.34 66.46
+entangled 407 compact_dense stratified 567 31.98 10.3
+entangled 407 compact_dense iid 567 27.25 10.69
+entangled 407 compact_dense structured 567 66.55 32.86
+entangled 407 compact_dense stream 567 66.55 32.08
+entangled 408 compact_dense iid 624 28.79 9.38
+entangled 408 compact_dense stream 624 60.4 27.59
+entangled 408 compact_dense structured 624 60.4 28.27
+entangled 408 compact_dense stratified 624 26.82 9.47
+entangled 408 dense_matched iid 689 66.26 29.93
+entangled 408 dense_matched stream 689 92.72 63.13
+entangled 408 dense_matched structured 689 92.72 64.6
+entangled 408 dense_matched stratified 689 65.12 31.64
+entangled 408 fused7 iid 501 68.25 37.21
+entangled 408 fused7 stream 501 93.36 66.02
+entangled 408 fused7 structured 501 93.36 66.65
+entangled 408 fused7 stratified 501 67.69 38.77
+entangled 408 dense_same iid 682 63.79 28.96
+entangled 408 dense_same stream 682 91.99 62.11
+entangled 408 dense_same structured 682 91.99 63.33
+entangled 408 dense_same stratified 682 63.8 30.22
+entangled 408 orth_reg iid 384 60.12 32.08
+entangled 408 orth_reg stream 384 82.52 56.01
+entangled 408 orth_reg structured 384 82.52 56.49
+entangled 408 orth_reg stratified 384 59.91 31.74
+entangled 408 compact_orthinit iid 522 62.35 29.83
+entangled 408 compact_orthinit stream 522 88.23 56.3
+entangled 408 compact_orthinit structured 522 88.23 57.42
+entangled 408 compact_orthinit stratified 522 66.03 32.62
+entangled 408 compact7 iid 520 47.9 22.56
+entangled 408 compact7 stream 520 75.54 43.26
+entangled 408 compact7 structured 520 75.54 44.19
+entangled 408 compact7 stratified 520 48.06 23.83
+entangled 408 fused_orthinit iid 544 82.45 48.24
+entangled 408 fused_orthinit stream 544 96.48 73.83
+entangled 408 fused_orthinit structured 544 96.48 74.85
+entangled 408 fused_orthinit stratified 544 78.32 51.07
+entangled 408 learned7 iid 523 70.04 38.92
+entangled 408 learned7 stream 523 93.95 67.53
+entangled 408 learned7 structured 523 93.95 68.26
+entangled 408 learned7 stratified 523 70.3 40.82
+entangled 409 dense_matched iid 683 66.13 29.15
+entangled 409 dense_matched stratified 683 64.83 31.59
+entangled 409 dense_matched structured 683 92.19 65.87
+entangled 409 dense_matched stream 683 92.19 64.84
+entangled 409 compact_dense iid 674 33.2 11.04
+entangled 409 compact_dense stratified 674 33.69 10.99
+entangled 409 compact_dense structured 674 67.63 35.5
+entangled 409 compact_dense stream 674 67.63 34.23
+entangled 409 compact7 iid 547 43.0 17.09
+entangled 409 compact7 stratified 547 42.37 18.9
+entangled 409 compact7 structured 547 71.04 39.5
+entangled 409 compact7 stream 547 71.04 38.57
+entangled 409 fused7 iid 501 75.94 43.31
+entangled 409 fused7 stratified 501 76.89 48.54
+entangled 409 fused7 structured 501 95.9 74.22
+entangled 409 fused7 stream 501 95.9 73.63
+entangled 409 fused_orthinit iid 530 81.9 51.51
+entangled 409 fused_orthinit stratified 530 82.18 54.79
+entangled 409 fused_orthinit structured 530 97.07 78.17
+entangled 409 fused_orthinit stream 530 97.07 77.2
+entangled 409 compact_orthinit iid 534 60.47 27.49
+entangled 409 compact_orthinit stratified 534 60.25 29.15
+entangled 409 compact_orthinit structured 534 87.94 56.01
+entangled 409 compact_orthinit stream 534 87.94 54.88
+entangled 409 dense_same iid 694 69.71 31.25
+entangled 409 dense_same stratified 694 69.11 35.45
+entangled 409 dense_same structured 694 94.19 69.29
+entangled 409 dense_same stream 694 94.19 68.02
+entangled 409 learned7 iid 540 78.04 45.85
+entangled 409 learned7 stratified 540 78.55 51.07
+entangled 409 learned7 structured 540 96.53 75.98
+entangled 409 learned7 stream 540 96.53 74.85
+entangled 409 orth_reg iid 433 75.59 41.94
+entangled 409 orth_reg stratified 433 75.93 46.63
+entangled 409 orth_reg structured 433 95.61 73.24
+entangled 409 orth_reg stream 433 95.61 72.85
+entangled 410 dense_matched structured 695 92.24 65.23
+entangled 410 dense_matched iid 695 61.9 30.81
+entangled 410 dense_matched stream 695 92.24 63.72
+entangled 410 dense_matched stratified 695 63.61 31.45
+entangled 410 dense_same structured 694 91.41 63.87
+entangled 410 dense_same iid 694 66.98 30.96
+entangled 410 dense_same stream 694 91.41 62.79
+entangled 410 dense_same stratified 694 65.23 31.64
+entangled 410 compact7 structured 512 76.17 45.56
+entangled 410 compact7 iid 512 48.8 22.51
+entangled 410 compact7 stream 512 76.17 44.82
+entangled 410 compact7 stratified 512 48.23 22.51
+entangled 410 orth_reg structured 444 85.11 59.13
+entangled 410 orth_reg iid 444 63.66 34.38
+entangled 410 orth_reg stream 444 85.11 58.94
+entangled 410 orth_reg stratified 444 63.87 34.81
+entangled 410 compact_orthinit structured 548 88.48 59.33
+entangled 410 compact_orthinit iid 548 64.16 32.57
+entangled 410 compact_orthinit stream 548 88.48 59.03
+entangled 410 compact_orthinit stratified 548 64.16 33.59
+entangled 410 fused_orthinit structured 499 96.73 76.9
+entangled 410 fused_orthinit iid 499 80.11 50.44
+entangled 410 fused_orthinit stream 499 96.73 76.12
+entangled 410 fused_orthinit stratified 499 85.29 51.86
+entangled 410 compact_dense structured 677 80.03 45.65
+entangled 410 compact_dense iid 677 48.73 16.75
+entangled 410 compact_dense stream 677 80.03 44.58
+entangled 410 compact_dense stratified 677 46.58 16.31
+entangled 410 learned7 structured 559 95.8 72.02
+entangled 410 learned7 iid 559 76.58 44.38
+entangled 410 learned7 stream 559 95.8 71.24
+entangled 410 learned7 stratified 559 82.67 46.24
+entangled 410 fused7 structured 537 94.63 71.14
+entangled 410 fused7 iid 537 75.02 43.7
+entangled 410 fused7 stream 537 94.63 71.09
+entangled 410 fused7 stratified 537 77.98 43.8

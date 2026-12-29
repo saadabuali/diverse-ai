@@ -1,0 +1,222 @@
+{
+  "equivalence": [
+    {
+      "seed": 301,
+      "original": "learned7",
+      "variant": "fused7",
+      "logit_max": 2.384185791015625e-07,
+      "loss_abs": 0.0,
+      "gradient_max": 1.4901161193847656e-08
+    },
+    {
+      "seed": 301,
+      "original": "compact7",
+      "variant": "fusedcompact",
+      "logit_max": 1.4901161193847656e-07,
+      "loss_abs": 0.0,
+      "gradient_max": 1.4901161193847656e-08
+    },
+    {
+      "seed": 301,
+      "original": "learned7",
+      "variant": "fused_orthinit",
+      "logit_max": 2.682209014892578e-07,
+      "loss_abs": 0.0,
+      "gradient_max": null
+    },
+    {
+      "seed": 301,
+      "original": "compact7",
+      "variant": "compact_orthinit",
+      "logit_max": 2.384185791015625e-07,
+      "loss_abs": 0.0,
+      "gradient_max": null
+    },
+    {
+      "seed": 302,
+      "original": "learned7",
+      "variant": "fused7",
+      "logit_max": 1.7881393432617188e-07,
+      "loss_abs": 0.0,
+      "gradient_max": 1.4901161193847656e-08
+    },
+    {
+      "seed": 302,
+      "original": "compact7",
+      "variant": "fusedcompact",
+      "logit_max": 2.384185791015625e-07,
+      "loss_abs": 0.0,
+      "gradient_max": 1.862645149230957e-08
+    },
+    {
+      "seed": 302,
+      "original": "learned7",
+      "variant": "fused_orthinit",
+      "logit_max": 2.980232238769531e-07,
+      "loss_abs": 9.5367431640625e-07,
+      "gradient_max": null
+    },
+    {
+      "seed": 302,
+      "original": "compact7",
+      "variant": "compact_orthinit",
+      "logit_max": 2.384185791015625e-07,
+      "loss_abs": 0.0,
+      "gradient_max": null
+    },
+    {
+      "seed": 303,
+      "original": "learned7",
+      "variant": "fused7",
+      "logit_max": 2.384185791015625e-07,
+      "loss_abs": 0.0,
+      "gradient_max": 1.30385160446167e-08
+    },
+    {
+      "seed": 303,
+      "original": "compact7",
+      "variant": "fusedcompact",
+      "logit_max": 2.384185791015625e-07,
+      "loss_abs": 0.0,
+      "gradient_max": 1.4901161193847656e-08
+    },
+    {
+      "seed": 303,
+      "original": "learned7",
+      "variant": "fused_orthinit",
+      "logit_max": 2.980232238769531e-07,
+      "loss_abs": 0.0,
+      "gradient_max": null
+    },
+    {
+      "seed": 303,
+      "original": "compact7",
+      "variant": "compact_orthinit",
+      "logit_max": 2.384185791015625e-07,
+      "loss_abs": 0.0,
+      "gradient_max": null
+    }
+  ],
+  "route_reference_checks": [
+    {
+      "seed": 301,
+      "index": 0,
+      "passed": true
+    },
+    {
+      "seed": 301,
+      "index": 17,
+      "passed": true
+    },
+    {
+      "seed": 301,
+      "index": 127,
+      "passed": true
+    },
+    {
+      "seed": 301,
+      "index": 255,
+      "passed": true
+    },
+    {
+      "seed": 302,
+      "index": 0,
+      "passed": true
+    },
+    {
+      "seed": 302,
+      "index": 17,
+      "passed": true
+    },
+    {
+      "seed": 302,
+      "index": 127,
+      "passed": true
+    },
+    {
+      "seed": 302,
+      "index": 255,
+      "passed": true
+    },
+    {
+      "seed": 303,
+      "index": 0,
+      "passed": true
+    },
+    {
+      "seed": 303,
+      "index": 17,
+      "passed": true
+    },
+    {
+      "seed": 303,
+      "index": 127,
+      "passed": true
+    },
+    {
+      "seed": 303,
+      "index": 255,
+      "passed": true
+    },
+    {
+      "seed": 401,
+      "index": 0,
+      "passed": true
+    },
+    {
+      "seed": 401,
+      "index": 17,
+      "passed": true
+    },
+    {
+      "seed": 401,
+      "index": 127,
+      "passed": true
+    },
+    {
+      "seed": 401,
+      "index": 255,
+      "passed": true
+    },
+    {
+      "seed": 402,
+      "index": 0,
+      "passed": true
+    },
+    {
+      "seed": 402,
+      "index": 17,
+      "passed": true
+    },
+    {
+      "seed": 402,
+      "index": 127,
+      "passed": true
+    },
+    {
+      "seed": 402,
+      "index": 255,
+      "passed": true
+    },
+    {
+      "seed": 403,
+      "index": 0,
+      "passed": true
+    },
+    {
+      "seed": 403,
+      "index": 17,
+      "passed": true
+    },
+    {
+      "seed": 403,
+      "index": 127,
+      "passed": true
+    },
+    {
+      "seed": 403,
+      "index": 255,
+      "passed": true
+    }
+  ]
+}
