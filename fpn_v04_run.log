@@ -1,0 +1,33 @@
+DATA {'d': 16, 'maxw': 1365, 'prep_cpu_s': 0.070905375, 'mean_test_truth': 12.75, 'min_test_truth': 1, 'max_test_truth': 28, 'cap_bytes': 1058525184}
+SEED 16 0 {'plain': 3.938, 'noise': 1.312, 'latent': 2.062, 'phase': 2.438, 'uniform': 9.5, 'mitm': 14.562, 'branch_bound': 14.562}
+SEED 16 1 {'plain': 2.75, 'noise': 2.875, 'latent': 2.312, 'phase': 1.5, 'uniform': 5.688, 'mitm': 9.062, 'branch_bound': 9.062}
+SEED 16 2 {'plain': 3.75, 'noise': 3.562, 'latent': 2.312, 'phase': 1.875, 'uniform': 6.875, 'mitm': 11.875, 'branch_bound': 11.875}
+SEED 16 3 {'plain': 3.5, 'noise': 3.5, 'latent': 3.625, 'phase': 1.438, 'uniform': 7.25, 'mitm': 12.812, 'branch_bound': 12.812}
+SEED 16 4 {'plain': 4.312, 'noise': 1.812, 'latent': 2.938, 'phase': 2.25, 'uniform': 9.125, 'mitm': 13.75, 'branch_bound': 13.75}
+SEED 16 5 {'plain': 3.5, 'noise': 3.312, 'latent': 2.312, 'phase': 2.25, 'uniform': 8.438, 'mitm': 13.875, 'branch_bound': 13.875}
+SEED 16 6 {'plain': 3.625, 'noise': 0.875, 'latent': 3.25, 'phase': 1.125, 'uniform': 8.562, 'mitm': 12.625, 'branch_bound': 12.625}
+SEED 16 7 {'plain': 3.562, 'noise': 1.125, 'latent': 2.062, 'phase': 3.5, 'uniform': 7.25, 'mitm': 11.0, 'branch_bound': 11.0}
+SEED 16 8 {'plain': 3.625, 'noise': 1.375, 'latent': 3.562, 'phase': 2.125, 'uniform': 9.5, 'mitm': 13.812, 'branch_bound': 13.812}
+SEED 16 9 {'plain': 4.562, 'noise': 4.0, 'latent': 2.125, 'phase': 3.688, 'uniform': 9.5, 'mitm': 14.125, 'branch_bound': 14.125}
+DATA {'d': 24, 'maxw': 285386, 'prep_cpu_s': 0.320697237, 'mean_test_truth': 12.6625, 'min_test_truth': 1, 'max_test_truth': 29, 'cap_bytes': 1060851712}
+SEED 24 0 {'plain': 0.0, 'noise': 0.0, 'latent': 0.0, 'phase': 0.0, 'uniform': 0.062, 'mitm': 14.312, 'branch_bound': 0.938}
+SEED 24 1 {'plain': 0.0, 'noise': 0.0, 'latent': 0.0, 'phase': 0.0, 'uniform': 0.062, 'mitm': 11.125, 'branch_bound': 0.812}
+SEED 24 2 {'plain': 0.062, 'noise': 0.0, 'latent': 0.0, 'phase': 0.0, 'uniform': 0.0, 'mitm': 11.688, 'branch_bound': 1.062}
+SEED 24 3 {'plain': 0.0, 'noise': 0.125, 'latent': 0.062, 'phase': 0.0, 'uniform': 0.0, 'mitm': 11.375, 'branch_bound': 0.5}
+SEED 24 4 {'plain': 0.0, 'noise': 0.0, 'latent': 0.0, 'phase': 0.0, 'uniform': 0.0, 'mitm': 13.438, 'branch_bound': 0.812}
+SEED 24 5 {'plain': 0.0, 'noise': 0.0, 'latent': 0.0, 'phase': 0.0, 'uniform': 0.062, 'mitm': 15.75, 'branch_bound': 0.75}
+SEED 24 6 {'plain': 0.062, 'noise': 0.062, 'latent': 0.0, 'phase': 0.062, 'uniform': 0.25, 'mitm': 13.188, 'branch_bound': 0.938}
+SEED 24 7 {'plain': 0.0, 'noise': 0.0, 'latent': 0.0, 'phase': 0.0, 'uniform': 0.0, 'mitm': 11.438, 'branch_bound': 0.625}
+SEED 24 8 {'plain': 0.0, 'noise': 0.0, 'latent': 0.0, 'phase': 0.0, 'uniform': 0.125, 'mitm': 14.75, 'branch_bound': 1.312}
+SEED 24 9 {'plain': 0.0, 'noise': 0.0, 'latent': 0.0, 'phase': 0.0, 'uniform': 0.0, 'mitm': 8.938, 'branch_bound': 0.938}
+DATA {'d': 32, 'maxw': 63270843, 'prep_cpu_s': 6.145746104, 'mean_test_truth': 11.70625, 'min_test_truth': 1, 'max_test_truth': 25, 'cap_bytes': 1064521728}
+SEED 32 0 {'plain': 0.0, 'noise': 0.0, 'latent': 0.0, 'phase': 0.0, 'uniform': 0.0, 'mitm': 0.75, 'branch_bound': 0.0}
+SEED 32 1 {'plain': 0.0, 'noise': 0.0, 'latent': 0.0, 'phase': 0.0, 'uniform': 0.0, 'mitm': 0.0, 'branch_bound': 0.062}
+SEED 32 2 {'plain': 0.0, 'noise': 0.0, 'latent': 0.0, 'phase': 0.0, 'uniform': 0.0, 'mitm': 1.562, 'branch_bound': 0.0}
+SEED 32 3 {'plain': 0.0, 'noise': 0.0, 'latent': 0.0, 'phase': 0.0, 'uniform': 0.0, 'mitm': 0.062, 'branch_bound': 0.0}
+SEED 32 4 {'plain': 0.0, 'noise': 0.0, 'latent': 0.0, 'phase': 0.0, 'uniform': 0.0, 'mitm': 0.375, 'branch_bound': 0.0}
+SEED 32 5 {'plain': 0.0, 'noise': 0.0, 'latent': 0.0, 'phase': 0.0, 'uniform': 0.0, 'mitm': 0.375, 'branch_bound': 0.0}
+SEED 32 6 {'plain': 0.0, 'noise': 0.0, 'latent': 0.0, 'phase': 0.0, 'uniform': 0.0, 'mitm': 0.812, 'branch_bound': 0.0}
+SEED 32 7 {'plain': 0.0, 'noise': 0.0, 'latent': 0.0, 'phase': 0.0, 'uniform': 0.0, 'mitm': 0.438, 'branch_bound': 0.062}
+SEED 32 8 {'plain': 0.0, 'noise': 0.0, 'latent': 0.0, 'phase': 0.0, 'uniform': 0.0, 'mitm': 1.062, 'branch_bound': 0.0}
+SEED 32 9 {'plain': 0.0, 'noise': 0.0, 'latent': 0.0, 'phase': 0.0, 'uniform': 0.0, 'mitm': 0.75, 'branch_bound': 0.0}

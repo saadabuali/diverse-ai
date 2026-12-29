@@ -1,0 +1,144 @@
+/opt/pyvenv/lib/python3.13/site-packages/torch/profiler/profiler.py:217: UserWarning: Warning: Profiler clears events at the end of each cycle.Only events from the current cycle will be reported.To keep events across cycles, set acc_events=True.
+  _warn_once(
+factorial  00 time  latent steps= 799 train=800.4ms fixed=12.45% budget8=49.20% det=7.96%
+factorial  00 time  scn    steps= 805 train=800.6ms fixed=58.25% budget8=86.36% det=43.85%
+factorial  00 time  direct steps= 984 train=800.2ms fixed=36.96% budget8=77.50% det=31.79%
+factorial  00 steps latent steps= 300 train=279.4ms fixed=4.64% budget8=27.87% det=4.30%
+factorial  00 steps scn    steps= 300 train=281.7ms fixed=35.89% budget8=74.57% det=30.57%
+factorial  00 steps direct steps= 300 train=239.0ms fixed=8.30% budget8=43.90% det=7.42%
+factorial  01 time  direct steps= 984 train=800.2ms fixed=28.76% budget8=72.14% det=28.37%
+factorial  01 time  latent steps= 839 train=800.8ms fixed=14.89% budget8=58.53% det=9.77%
+factorial  01 time  scn    steps= 815 train=800.0ms fixed=50.98% budget8=81.64% det=39.26%
+factorial  01 steps direct steps= 300 train=246.3ms fixed=7.76% budget8=39.56% det=8.64%
+factorial  01 steps latent steps= 300 train=290.7ms fixed=3.12% budget8=23.17% det=3.81%
+factorial  01 steps scn    steps= 300 train=282.3ms fixed=17.68% budget8=63.50% det=10.69%
+completed 12 training runs
+/opt/pyvenv/lib/python3.13/site-packages/torch/profiler/profiler.py:217: UserWarning: Warning: Profiler clears events at the end of each cycle.Only events from the current cycle will be reported.To keep events across cycles, set acc_events=True.
+  _warn_once(
+factorial  02 time  direct steps= 946 train=800.3ms fixed=39.11% budget8=79.49% det=34.18%
+factorial  02 time  scn    steps= 805 train=800.7ms fixed=57.62% budget8=84.16% det=42.97%
+factorial  02 time  latent steps= 804 train=800.8ms fixed=12.55% budget8=52.06% det=10.94%
+factorial  02 steps direct steps= 300 train=250.4ms fixed=6.74% budget8=31.72% det=8.50%
+factorial  02 steps scn    steps= 300 train=293.2ms fixed=36.08% budget8=80.71% det=29.44%
+factorial  02 steps latent steps= 300 train=291.5ms fixed=4.25% budget8=25.86% det=3.71%
+factorial  03 time  direct steps= 977 train=800.6ms fixed=40.09% budget8=82.83% det=35.74%
+factorial  03 time  scn    steps= 813 train=800.9ms fixed=49.76% budget8=81.86% det=36.08%
+factorial  03 time  latent steps= 844 train=800.9ms fixed=17.04% budget8=47.40% det=11.82%
+factorial  03 steps direct steps= 300 train=250.4ms fixed=8.79% budget8=41.86% det=7.81%
+factorial  03 steps scn    steps= 300 train=289.2ms fixed=34.42% budget8=76.41% det=24.37%
+factorial  03 steps latent steps= 300 train=283.1ms fixed=5.18% budget8=25.43% det=4.00%
+factorial  04 time  latent steps= 838 train=800.3ms fixed=15.58% budget8=55.15% det=11.67%
+factorial  04 time  scn    steps= 816 train=800.2ms fixed=52.54% budget8=82.88% det=38.67%
+factorial  04 time  direct steps= 953 train=800.2ms fixed=26.90% budget8=74.45% det=24.76%
+factorial  04 steps latent steps= 300 train=307.6ms fixed=3.03% budget8=22.18% det=4.44%
+factorial  04 steps scn    steps= 300 train=288.4ms fixed=42.87% budget8=82.05% det=33.94%
+factorial  04 steps direct steps= 300 train=246.2ms fixed=6.88% budget8=39.06% det=9.33%
+completed 18 training runs
+/opt/pyvenv/lib/python3.13/site-packages/torch/profiler/profiler.py:217: UserWarning: Warning: Profiler clears events at the end of each cycle.Only events from the current cycle will be reported.To keep events across cycles, set acc_events=True.
+  _warn_once(
+factorial  05 time  latent steps= 830 train=800.4ms fixed=16.36% budget8=50.65% det=13.87%
+factorial  05 time  scn    steps= 822 train=800.1ms fixed=34.18% budget8=75.31% det=23.34%
+factorial  05 time  direct steps= 976 train=800.8ms fixed=39.75% budget8=81.09% det=35.79%
+factorial  05 steps latent steps= 300 train=289.6ms fixed=3.56% budget8=22.32% det=0.98%
+factorial  05 steps scn    steps= 300 train=280.2ms fixed=20.36% budget8=65.60% det=13.87%
+factorial  05 steps direct steps= 300 train=240.9ms fixed=11.82% budget8=47.99% det=16.50%
+factorial  06 time  direct steps= 989 train=800.8ms fixed=27.98% budget8=68.07% det=24.61%
+factorial  06 time  latent steps= 833 train=800.0ms fixed=13.96% budget8=55.58% det=8.30%
+factorial  06 time  scn    steps= 830 train=800.4ms fixed=55.37% budget8=85.33% det=42.48%
+factorial  06 steps direct steps= 300 train=251.5ms fixed=9.03% budget8=43.14% det=9.81%
+factorial  06 steps latent steps= 300 train=282.9ms fixed=3.56% budget8=23.18% det=2.88%
+factorial  06 steps scn    steps= 300 train=283.0ms fixed=14.79% budget8=61.58% det=13.13%
+factorial  07 time  scn    steps= 766 train=800.1ms fixed=60.30% budget8=88.10% det=45.65%
+factorial  07 time  latent steps= 829 train=800.2ms fixed=20.17% budget8=56.32% det=14.50%
+factorial  07 time  direct steps= 962 train=800.9ms fixed=40.48% budget8=81.86% det=31.25%
+factorial  07 steps scn    steps= 300 train=302.2ms fixed=41.06% budget8=80.71% det=31.84%
+factorial  07 steps latent steps= 300 train=287.6ms fixed=8.35% budget8=28.72% det=5.96%
+factorial  07 steps direct steps= 300 train=265.6ms fixed=11.43% budget8=47.57% det=8.98%
+completed 18 training runs
+/opt/pyvenv/lib/python3.13/site-packages/torch/profiler/profiler.py:217: UserWarning: Warning: Profiler clears events at the end of each cycle.Only events from the current cycle will be reported.To keep events across cycles, set acc_events=True.
+  _warn_once(
+factorial  08 time  direct steps= 946 train=800.2ms fixed=9.47% budget8=46.57% det=6.84%
+factorial  08 time  latent steps= 830 train=800.5ms fixed=17.33% budget8=59.60% det=12.35%
+factorial  08 time  scn    steps= 831 train=800.1ms fixed=49.02% budget8=81.91% det=33.30%
+factorial  08 steps direct steps= 300 train=241.0ms fixed=2.05% budget8=15.97% det=1.27%
+factorial  08 steps latent steps= 300 train=283.8ms fixed=3.52% budget8=25.17% det=4.54%
+factorial  08 steps scn    steps= 300 train=287.8ms fixed=19.82% budget8=60.69% det=11.82%
+factorial  09 time  latent steps= 831 train=800.2ms fixed=9.81% budget8=48.01% det=5.62%
+factorial  09 time  direct steps= 974 train=800.3ms fixed=35.50% budget8=77.01% det=29.59%
+factorial  09 time  scn    steps= 778 train=800.3ms fixed=52.10% budget8=82.66% det=37.60%
+factorial  09 steps latent steps= 300 train=287.4ms fixed=3.66% budget8=24.73% det=3.32%
+factorial  09 steps direct steps= 300 train=234.6ms fixed=10.55% budget8=44.48% det=13.13%
+factorial  09 steps scn    steps= 300 train=279.6ms fixed=35.35% budget8=76.95% det=27.98%
+completed 12 training runs
+/opt/pyvenv/lib/python3.13/site-packages/torch/profiler/profiler.py:217: UserWarning: Warning: Profiler clears events at the end of each cycle.Only events from the current cycle will be reported.To keep events across cycles, set acc_events=True.
+  _warn_once(
+entangled  00 time  scn    steps= 813 train=800.7ms fixed=23.19% budget8=46.86% det=17.09%
+entangled  00 time  latent steps= 813 train=800.2ms fixed=5.42% budget8=27.10% det=4.39%
+entangled  00 time  direct steps= 960 train=800.2ms fixed=20.70% budget8=68.23% det=23.93%
+entangled  00 steps scn    steps= 300 train=280.3ms fixed=7.47% budget8=35.39% det=6.88%
+entangled  00 steps latent steps= 300 train=284.1ms fixed=3.12% budget8=20.91% det=2.25%
+entangled  00 steps direct steps= 300 train=241.0ms fixed=4.44% budget8=26.98% det=5.76%
+entangled  01 time  scn    steps= 831 train=800.5ms fixed=19.82% budget8=43.98% det=17.19%
+entangled  01 time  direct steps= 961 train=800.1ms fixed=21.73% budget8=69.27% det=25.24%
+entangled  01 time  latent steps= 831 train=800.5ms fixed=4.25% budget8=24.41% det=3.86%
+entangled  01 steps scn    steps= 300 train=280.7ms fixed=10.94% budget8=36.85% det=9.72%
+entangled  01 steps direct steps= 300 train=272.6ms fixed=4.44% budget8=26.20% det=5.62%
+entangled  01 steps latent steps= 300 train=292.2ms fixed=3.12% budget8=16.13% det=1.90%
+entangled  02 time  scn    steps= 834 train=801.2ms fixed=22.27% budget8=44.22% det=16.99%
+entangled  02 time  direct steps= 956 train=800.1ms fixed=22.71% budget8=60.85% det=23.78%
+entangled  02 time  latent steps= 800 train=800.2ms fixed=4.20% budget8=25.44% det=4.35%
+entangled  02 steps scn    steps= 300 train=278.4ms fixed=8.54% budget8=31.15% det=8.25%
+entangled  02 steps direct steps= 300 train=249.4ms fixed=6.98% budget8=34.43% det=9.62%
+entangled  02 steps latent steps= 300 train=285.9ms fixed=2.15% budget8=17.24% det=2.15%
+completed 18 training runs
+/opt/pyvenv/lib/python3.13/site-packages/torch/profiler/profiler.py:217: UserWarning: Warning: Profiler clears events at the end of each cycle.Only events from the current cycle will be reported.To keep events across cycles, set acc_events=True.
+  _warn_once(
+entangled  03 time  direct steps= 934 train=800.5ms fixed=16.60% budget8=61.28% det=19.63%
+entangled  03 time  latent steps= 788 train=800.6ms fixed=4.00% budget8=24.99% det=4.69%
+entangled  03 time  scn    steps= 818 train=800.0ms fixed=27.00% budget8=45.26% det=21.88%
+entangled  03 steps direct steps= 300 train=246.4ms fixed=4.98% budget8=26.07% det=6.15%
+entangled  03 steps latent steps= 300 train=287.7ms fixed=3.27% budget8=19.38% det=3.86%
+entangled  03 steps scn    steps= 300 train=287.9ms fixed=18.07% budget8=43.71% det=16.02%
+entangled  04 time  scn    steps= 794 train=800.3ms fixed=16.41% budget8=40.72% det=14.21%
+entangled  04 time  direct steps= 932 train=800.7ms fixed=22.22% budget8=65.68% det=24.41%
+entangled  04 time  latent steps= 812 train=800.4ms fixed=4.15% budget8=24.29% det=4.93%
+entangled  04 steps scn    steps= 300 train=293.4ms fixed=9.72% budget8=37.11% det=10.25%
+entangled  04 steps direct steps= 300 train=244.3ms fixed=4.10% budget8=23.58% det=5.71%
+entangled  04 steps latent steps= 300 train=319.0ms fixed=2.69% budget8=16.61% det=2.59%
+entangled  05 time  direct steps= 962 train=800.4ms fixed=24.61% budget8=69.63% det=23.68%
+entangled  05 time  latent steps= 808 train=800.4ms fixed=4.20% budget8=24.41% det=5.37%
+entangled  05 time  scn    steps= 836 train=800.3ms fixed=23.10% budget8=43.91% det=18.31%
+entangled  05 steps direct steps= 300 train=251.1ms fixed=6.01% budget8=30.57% det=8.11%
+entangled  05 steps latent steps= 300 train=289.9ms fixed=2.34% budget8=18.50% det=2.69%
+entangled  05 steps scn    steps= 300 train=294.2ms fixed=12.11% budget8=34.09% det=11.08%
+completed 18 training runs
+/opt/pyvenv/lib/python3.13/site-packages/torch/profiler/profiler.py:217: UserWarning: Warning: Profiler clears events at the end of each cycle.Only events from the current cycle will be reported.To keep events across cycles, set acc_events=True.
+  _warn_once(
+entangled  06 time  direct steps= 957 train=800.0ms fixed=21.39% budget8=66.56% det=22.36%
+entangled  06 time  latent steps= 783 train=800.8ms fixed=4.49% budget8=24.44% det=3.86%
+entangled  06 time  scn    steps= 763 train=830.3ms fixed=17.92% budget8=42.96% det=13.28%
+entangled  06 steps direct steps= 300 train=233.0ms fixed=5.66% budget8=26.49% det=5.22%
+entangled  06 steps latent steps= 300 train=278.0ms fixed=3.08% budget8=19.31% det=3.17%
+entangled  06 steps scn    steps= 300 train=280.6ms fixed=5.81% budget8=29.81% det=4.59%
+entangled  07 time  scn    steps= 802 train=800.5ms fixed=18.46% budget8=43.04% det=13.09%
+entangled  07 time  latent steps= 839 train=800.5ms fixed=3.03% budget8=22.63% det=2.29%
+entangled  07 time  direct steps= 972 train=800.5ms fixed=23.34% budget8=68.47% det=24.56%
+entangled  07 steps scn    steps= 300 train=283.5ms fixed=7.67% budget8=31.27% det=7.03%
+entangled  07 steps latent steps= 300 train=285.0ms fixed=2.44% budget8=17.06% det=1.56%
+entangled  07 steps direct steps= 300 train=245.4ms fixed=4.25% budget8=28.47% det=6.01%
+completed 12 training runs
+/opt/pyvenv/lib/python3.13/site-packages/torch/profiler/profiler.py:217: UserWarning: Warning: Profiler clears events at the end of each cycle.Only events from the current cycle will be reported.To keep events across cycles, set acc_events=True.
+  _warn_once(
+entangled  08 time  direct steps= 959 train=800.4ms fixed=17.43% budget8=61.87% det=21.39%
+entangled  08 time  latent steps= 838 train=800.2ms fixed=3.22% budget8=21.57% det=3.76%
+entangled  08 time  scn    steps= 812 train=800.9ms fixed=21.63% budget8=41.92% det=16.75%
+entangled  08 steps direct steps= 300 train=242.6ms fixed=5.18% budget8=26.61% det=5.76%
+entangled  08 steps latent steps= 300 train=289.6ms fixed=2.44% budget8=16.51% det=2.64%
+entangled  08 steps scn    steps= 300 train=281.2ms fixed=9.08% budget8=34.39% det=9.03%
+entangled  09 time  direct steps= 974 train=800.6ms fixed=20.90% budget8=60.80% det=22.27%
+entangled  09 time  latent steps= 836 train=801.0ms fixed=5.96% budget8=30.34% det=7.28%
+entangled  09 time  scn    steps= 827 train=800.2ms fixed=21.44% budget8=43.10% det=17.14%
+entangled  09 steps direct steps= 300 train=260.1ms fixed=5.27% budget8=28.32% det=6.15%
+entangled  09 steps latent steps= 300 train=288.4ms fixed=3.27% budget8=21.95% det=2.93%
+entangled  09 steps scn    steps= 300 train=278.6ms fixed=7.86% budget8=36.06% det=8.69%
+completed 12 training runs
