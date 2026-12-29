@@ -1,24 +1,27 @@
-factorial 501 shallow_fast 1351 66 [('stream', 25.93), ('blockgray', 0.0), ('wide', 10.37)]
-factorial 501 compact_dense_fast 1347 52 [('stream', 1.97), ('blockgray', 0.0), ('wide', 0.0)]
-factorial 501 shallow 1351 63 [('stream', 8.48), ('blockgray', 3.5), ('wide', 0.0)]
-factorial 501 shallow_dense 1295 93 [('stream', 2.86), ('blockgray', 4.33), ('wide', 4.23)]
-factorial 501 compact_dense 1347 68 [('stream', 1.32), ('blockgray', 1.69), ('wide', 8.24)]
-factorial 501 compact_orthinit 1361 68 [('stream', 10.66), ('blockgray', 0.0), ('wide', 8.15)]
-factorial 501 compact_balance 1361 28 [('stream', 0.0), ('blockgray', 0.0), ('wide', 0.0)]
-factorial 501 compact_fast 1361 40 [('stream', 7.57), ('blockgray', 10.3), ('wide', 8.43)]
-factorial 502 shallow 1351 36 [('stream', 0.81), ('blockgray', 1.42), ('wide', 1.5)]
-factorial 502 compact_fast 1361 39 [('stream', 0.0), ('blockgray', 2.99), ('wide', 10.64)]
-factorial 502 shallow_dense 1295 50 [('stream', 0.26), ('blockgray', 1.79), ('wide', 1.64)]
-factorial 502 shallow_fast 1351 47 [('stream', 3.74), ('blockgray', 3.74), ('wide', 3.78)]
-factorial 502 compact_orthinit 1361 45 [('stream', 2.41), ('blockgray', 0.0), ('wide', 3.09)]
-factorial 502 compact_balance 1361 30 [('stream', 0.44), ('blockgray', 0.0), ('wide', 0.0)]
-factorial 502 compact_dense_fast 1347 48 [('stream', 0.0), ('blockgray', 3.01), ('wide', 0.0)]
-factorial 502 compact_dense 1347 54 [('stream', 2.46), ('blockgray', 0.0), ('wide', 0.0)]
-factorial 503 compact_orthinit 1361 57 [('stream', 0.81), ('blockgray', 4.83), ('wide', 0.0)]
-factorial 503 shallow 1351 76 [('stream', 11.65), ('blockgray', 13.18), ('wide', 9.18)]
-factorial 503 shallow_dense 1295 95 [('stream', 3.92), ('blockgray', 5.52), ('wide', 1.66)]
-factorial 503 compact_balance 1361 55 [('stream', 3.73), ('blockgray', 5.27), ('wide', 4.56)]
-factorial 503 compact_fast 1361 86 [('stream', 16.6), ('blockgray', 13.22), ('wide', 25.78)]
-factorial 503 shallow_fast 1351 82 [('stream', 19.21), ('blockgray', 30.71), ('wide', 32.96)]
-factorial 503 compact_dense 1347 103 [('stream', 7.31), ('blockgray', 7.44), ('wide', 9.34)]
-factorial 503 compact_dense_fast 1347 98 [('stream', 15.85), ('blockgray', 13.31), ('wide', 6.25)]
+factorial 30 compact_dense 1347 642 53.3 20.75
+factorial 30 direct 2832 595 61.87 26.56
+factorial 30 orth_fixed 2776 695 73.55 36.52
+factorial 30 learned7 2832 532 77.99 51.46
+factorial 30 scn3 2832 460 84.4 52.69
+factorial 30 dense_matched 2832 538 51.42 30.57
+factorial 30 dense_same 2776 752 78.83 40.67
+factorial 30 orth_reg 2832 419 68.45 38.48
+factorial 30 compact7 1361 525 65.38 34.13
+factorial 31 compact_dense 1347 668 59.04 26.76
+factorial 31 dense_matched 2832 632 82.13 43.02
+factorial 31 learned7 2832 495 71.94 43.02
+factorial 31 compact7 1361 525 66.17 35.89
+factorial 31 orth_reg 2832 416 71.79 42.33
+factorial 31 dense_same 2776 671 58.52 36.96
+factorial 31 orth_fixed 2776 593 74.45 38.09
+factorial 31 direct 2832 594 64.76 28.03
+factorial 31 scn3 2832 482 82.71 54.88
+factorial 32 orth_fixed 2776 622 64.02 28.37
+factorial 32 compact_dense 1347 696 53.07 18.99
+factorial 32 dense_same 2776 697 71.3 35.64
+factorial 32 learned7 2832 537 67.06 40.14
+factorial 32 direct 2832 603 9.92 2.34
+factorial 32 dense_matched 2832 679 72.11 37.35
+factorial 32 orth_reg 2832 423 76.46 48.14
+factorial 32 compact7 1361 538 49.93 18.75
+factorial 32 scn3 2832 537 75.98 45.36

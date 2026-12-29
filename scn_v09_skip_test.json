@@ -1,0 +1,67 @@
+[
+  {
+    "requested": 0,
+    "expected_high": 0,
+    "executed_high": 0,
+    "dense_high": 256,
+    "max_error": 0.0,
+    "median_forward_ms": {
+      "adaptive": 0.230848,
+      "dense": 0.403138,
+      "high": 0.561453,
+      "low": 0.289199
+    }
+  },
+  {
+    "requested": 0.25,
+    "expected_high": 64,
+    "executed_high": 64,
+    "dense_high": 256,
+    "max_error": 0.0,
+    "median_forward_ms": {
+      "adaptive": 0.4898365,
+      "dense": 0.521494,
+      "high": 0.498014,
+      "low": 0.232475
+    }
+  },
+  {
+    "requested": 0.5,
+    "expected_high": 128,
+    "executed_high": 128,
+    "dense_high": 256,
+    "max_error": 0.0,
+    "median_forward_ms": {
+      "adaptive": 0.4858205,
+      "dense": 0.5262905,
+      "high": 0.400719,
+      "low": 0.2153495
+    }
+  },
+  {
+    "requested": 0.75,
+    "expected_high": 192,
+    "executed_high": 192,
+    "dense_high": 256,
+    "max_error": 0.0,
+    "median_forward_ms": {
+      "adaptive": 0.42191100000000004,
+      "dense": 0.4191415,
+      "high": 0.4539935,
+      "low": 0.2321395
+    }
+  },
+  {
+    "requested": 1,
+    "expected_high": 256,
+    "executed_high": 256,
+    "dense_high": 256,
+    "max_error": 0.0,
+    "median_forward_ms": {
+      "adaptive": 0.485816,
+      "dense": 0.5071825,
+      "high": 0.431085,
+      "low": 0.257422
+    }
+  }
+]

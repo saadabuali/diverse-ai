@@ -1,122 +1,102 @@
-"""Experiment 012: paired CPU-only training and decoding. All timings process CPU."""
-import v11 as v
-from v11 import torch,nn,F,np,math,time,csv,argparse
-import itertools,random,json
-from pathlib import Path
-old=v.old
-TASKS=['factorial','entangled','interaction','routes']
-MODELS=['dense_same','dense_matched','learned7','orth_reg','compact7','compact_dense','fused7','fusedcompact','fused_orthinit']
-DECODERS=['iid','stratified','structured','stream']
-D,K=12,8
-BF=old.BITS.float()
-# Fixed grid terrain toll groups: each edge has one of 12 toll categories, plus a fixed base toll.
-# All monotone paths from (0,0) to (6,6) have exactly six right moves.
-rng=np.random.default_rng(12345)
-edgegroup=rng.integers(0,12,size=(7,7,2)); edgebase=rng.uniform(0,.3,size=(7,7,2))
-routebits=[]; routecounts=[]; routebase=[]
-for rr in itertools.combinations(range(12),6):
-    bits=np.zeros(12,dtype=np.float32);bits[list(rr)]=1
-    i=j=0;counts=np.zeros(12,dtype=np.float32);base=0.
-    for bit in bits.astype(int):
-        counts[edgegroup[i,j,bit]]+=1;base+=edgebase[i,j,bit]
-        if bit:i+=1
-        else:j+=1
-    routebits.append(bits);routecounts.append(counts);routebase.append(base)
-RB=torch.tensor(np.array(routebits));RC=torch.tensor(np.array(routecounts));RBASE=torch.tensor(routebase,dtype=torch.float32)
-RID=(RB@BF).long()
-def route_data(seed):
-    g=torch.Generator().manual_seed(22000+seed)
-    x=torch.rand(old.NTRAIN+old.NTEST,D,generator=g)*2-1
-    cost=(x+1.1)@RC.T+RBASE
-    ix=cost.topk(8,largest=False).indices;y=RB[ix];order=torch.rand(len(x),K,generator=g).argsort(-1);y=y.gather(1,order[:,:,None].expand(-1,-1,D))
+"""Experiment 011, CPU-only paired screening and validation."""
+import scn_v08_experiment as old
+from scn_v08_experiment import torch,nn,F,np,math,time,csv,argparse
+import random
+D,K=old.D,old.K
+TASKS=['factorial','entangled','interaction']
+SCREEN=['direct','scn3','learned7','dense_same','dense_matched','orth_fixed','orth_reg','compact7','compact_dense']
+Q=torch.tensor([[(-1.)**((i&j).bit_count()) for j in range(8)] for i in range(8)])/math.sqrt(8)
+def data(seed,task):
+    if task!='interaction':return old.data(seed,task)
+    g=torch.Generator().manual_seed(18000+seed)
+    w=torch.randn(D,24,generator=g)/math.sqrt(D); b=torch.randn(24,generator=g)*.25
+    v=torch.randn(K,24,D,generator=g)/math.sqrt(24); c=torch.randn(K,D,generator=g)*.15
+    xs=[];ys=[];count=0
+    while count<old.NTRAIN+old.NTEST:
+        x=torch.randn(2048,D,generator=g); h=torch.tanh(x@w+b)
+        f=torch.einsum('nh,khd->nkd',h,v)+c
+        s=torch.sigmoid(2*x[:,0:1])[:,None,:];o=torch.ones_like(s)
+        amp=torch.cat([o,o,o,s,o,s,s,s],dim=1)
+        y=torch.einsum('kr,nrd->nkd',Q,f*amp)>0
+        ids=(y*old.BITS).sum(-1).sort(-1).values;good=(ids[:,1:]!=ids[:,:-1]).all(-1)
+        xs.append(x[good]);ys.append(y[good].float());count+=int(good.sum())
+    x=torch.cat(xs)[:old.NTRAIN+old.NTEST];y=torch.cat(ys)[:len(x)]
+    order=torch.rand(len(x),K,generator=g).argsort(-1);y=y.gather(1,order[:,:,None].expand(-1,-1,D))
     return x[:old.NTRAIN],y[:old.NTRAIN],x[old.NTRAIN:],y[old.NTRAIN:]
-class Fused(v.Learned):
+class Learned(nn.Module):
+    def __init__(self,compact=False,reg=False):
+        super().__init__();a,b=(16,9) if compact else (27,19)
+        self.enc=nn.Sequential(nn.Linear(D,a,bias=False),nn.Tanh(),nn.Linear(a,b),nn.Tanh());self.basis=nn.Linear(b,K*D);self.codes=nn.Parameter(torch.randn(K,7)*.5);self.reg=reg
     def forward(self,x):
-        w,b=self.effective();return F.linear(self.enc(x),w,b).reshape(-1,K,D)
-def make(kind,seed):
-    if kind not in ['fused7','fusedcompact','fused_orthinit','compact_orthinit']:return v.make(kind,seed)
-    torch.manual_seed(1000+seed);m=Fused(kind in ('fusedcompact','compact_orthinit'))
-    if kind in ('fused_orthinit','compact_orthinit'):
+        b=self.basis(self.enc(x)).reshape(-1,K,D);return b[:,:1]+self.codes@b[:,1:]
+    def effective(self):
+        w=self.basis.weight.reshape(K,D,-1);b=self.basis.bias.reshape(K,D)
+        return (w[:1]+torch.einsum('kr,rdh->kdh',self.codes,w[1:])).reshape(K*D,-1),(b[:1]+self.codes@b[1:]).flatten()
+    def train_loss(self,x,y):
+        loss=old.nll(self(x),y)
+        if self.reg:
+            z=F.normalize(self.codes-self.codes.mean(0),dim=0);loss=loss+.05*(z.T@z-torch.eye(7)).square().sum()/7
+        return loss
+class Dense(nn.Module):
+    def __init__(self,a,b):
+        super().__init__();self.enc=nn.Sequential(nn.Linear(D,a,bias=False),nn.Tanh(),nn.Linear(a,b),nn.Tanh());self.out=nn.Linear(b,K*D)
+    def forward(self,x):return self.out(self.enc(x)).reshape(-1,K,D)
+class Orth(Dense):
+    def forward(self,x):return Q@self.out(self.enc(x)).reshape(-1,K,D)
+class Expanded(nn.Module):
+    def __init__(self,m):
+        super().__init__();self.enc=m.enc
         with torch.no_grad():
-            w,b=m.effective();w=w.reshape(K,D,-1);b=b.reshape(K,D)
-            # Change the factorization but preserve effective initial logits exactly.
-            c=v.Q[:,1:]*math.sqrt(8);M=torch.cat([torch.ones(K,1),c],1);inv=torch.linalg.inv(M)
-            m.basis.weight.copy_(torch.einsum('rk,kdh->rdh',inv,w).reshape_as(m.basis.weight));m.basis.bias.copy_((inv@b).flatten());m.codes.copy_(c)
+            if isinstance(m,Learned):w,b=m.effective()
+            elif isinstance(m,Orth):
+                w=torch.einsum('kr,rdh->kdh',Q,m.out.weight.reshape(K,D,-1)).reshape(K*D,-1);b=(Q@m.out.bias.reshape(K,D)).flatten()
+            else:
+                w0=m.basis.weight.reshape(4,D,-1);b0=m.basis.bias.reshape(4,D);w=(w0[:1]+torch.einsum('kr,rdh->kdh',m.codes,w0[1:])).reshape(K*D,-1);b=(b0[:1]+m.codes@b0[1:]).flatten()
+            self.register_buffer('weight',w.detach().clone());self.register_buffer('bias',b.detach().clone())
+    def forward(self,x):return F.linear(self.enc(x),self.weight,self.bias).reshape(-1,K,D)
+def make(kind,seed):
+    torch.manual_seed(1000+seed)
+    if kind in ('direct','latent'):return old.Model(kind)
+    if kind=='scn3':return old.Model('scn')
+    if kind in ('learned7','orth_reg','compact7'):return Learned(kind=='compact7',kind=='orth_reg')
+    if kind=='dense_matched':return Dense(33,18)
+    if kind=='compact_dense':return Dense(18,9)
+    base=Learned();m=Orth(27,19) if kind=='orth_fixed' else Dense(27,19)
+    with torch.no_grad():
+        m.enc.load_state_dict(base.enc.state_dict());w,b=base.effective()
+        if kind=='orth_fixed':w=torch.einsum('rk,kdh->rdh',Q.T,w.reshape(K,D,-1)).reshape(K*D,-1);b=(Q.T@b.reshape(K,D)).flatten()
+        m.out.weight.copy_(w);m.out.bias.copy_(b)
+        probe=torch.randn(32,D);assert (base(probe)-m(probe)).abs().max()<2e-6
     return m
-# 32 subsets of the five least confident bits; each mode's candidates sorted by log-probability.
-SUB=((torch.arange(32)[:,None]>>torch.arange(5))&1).float()
-@torch.inference_mode()
-def decode(m,x,y,seed,kind,budget=None,attempts=None,block=8):
-    g=torch.Generator().manual_seed(seed);t=time.process_time_ns()
-    logits=m(x); target=(y@BF).long(); seen=torch.zeros(len(x),K,dtype=torch.bool); rows=torch.arange(len(x))[:,None]
-    correct=count=attempted=0;hist=[]
-    if kind=='structured':
-        a,ix=logits.abs().topk(5,dim=-1,largest=False,sorted=True)
-        # all subsets in order of increasing negative log-probability cost
-        order=(a@SUB.T).argsort(-1)
-        flips=((2.**ix.float())@SUB.T).long().gather(-1,order)
-        base=((logits>0).float()@BF).long()
-        cand=(base[:,:,None]^flips).transpose(1,2).reshape(len(x),-1)
-    elif kind=='stream':
-        ix=logits.abs().topk(5,dim=-1,largest=False,sorted=True).indices
-        flipweights=1 << ix; base=((logits>0).float()@BF).long(); current=base.clone()
-    else:probs=logits.sigmoid()
-    while True:
-        if attempts is not None and count>=attempts:break
-        if budget is not None and (time.process_time_ns()-t)/1e6>=budget:break
-        if kind in ('structured','stream') and count>=256:break
-        b=block if attempts is None else min(block,attempts-count)
-        if kind=='structured':ids=cand[:,count:count+b];b=ids.shape[1]
-        elif kind=='stream':
-            assert b==8
-            r=count//8
-            if r:current=current ^ flipweights[:,:, (r & -r).bit_length()-1]
-            ids=current
-        else:
-            modes=torch.randint(K,(len(x),b),generator=g) if kind=='iid' else (torch.arange(count,count+b)[None,:]+torch.arange(len(x))[:,None])%K
-            ids=((torch.rand(len(x),b,D,generator=g)<probs[rows,modes]).float()@BF).long()
-        hit=ids[:,:,None]==target[:,None,:];newseen=seen|hit.any(1);nc=int(hit.any(-1).sum());attempted+=b
-        if budget is not None and (time.process_time_ns()-t)/1e6>budget:break
-        seen=newseen;correct+=nc;count+=b
-    return dict(cov=100*float(seen.float().mean()),unique=float(seen.sum(-1).float().mean()),accuracy=correct/(len(x)*count) if count else 0.,attempts=count,attempted=attempted,ms=(time.process_time_ns()-t)/1e6)
-@torch.inference_mode()
-def memory(m,x,y,seed,kind):
-    with torch.profiler.profile(activities=[torch.profiler.ProfilerActivity.CPU],profile_memory=True) as p:decode(m,x,y,seed,kind,attempts=32)
-    live=peak=0
-    for e in sorted(p.events(),key=lambda e:e.time_range.start):
-        live+=e.self_cpu_memory_usage;peak=max(peak,live)
-    return peak
-@torch.inference_mode()
-def classical(x,y,budget=8):
-    t=time.process_time_ns();pred=(x+1.1)@RC.T+RBASE;ids=RID[pred.topk(8,largest=False).indices];target=(y@BF).long();hit=(ids[:,:,None]==target[:,None,:]);cov=100*float(hit.any(1).float().mean());acc=float(hit.any(-1).float().mean());ms=(time.process_time_ns()-t)/1e6
-    return dict(cov=cov if ms<=budget else 0.,ms=ms,accuracy=acc if ms<=budget else 0.,attempts=8 if ms<=budget else 0)
+def train(m,x,y,seed,ms):
+    opt=torch.optim.Adam(m.parameters(),lr=.003);g=torch.Generator().manual_seed(90000+seed);t=time.process_time_ns();steps=0
+    while not steps or (time.process_time_ns()-t)/1e6<ms:
+        ix=torch.randint(len(x),(old.BATCH,),generator=g);opt.zero_grad(set_to_none=True)
+        loss=m.train_loss(x[ix],y[ix]) if isinstance(m,Learned) else old.nll(m(x[ix]),y[ix]);loss.backward();opt.step();steps+=1
+    return steps,(time.process_time_ns()-t)/1e6
+def evaluate(m,x,y,seed,profile):
+    e=Expanded(m) if isinstance(m,(Learned,Orth)) or getattr(m,'kind',None)=='scn' else m
+    with torch.inference_mode():
+        eq=float((m(x)-e(x)).abs().max());assert eq<1e-4
+        nll=float(old.nll(e(x),y));det,detacc=old.deterministic(e,x,y)
+    for _ in range(2):old.evaluate(e,x,y,123,attempts=32)
+    fixed=[old.evaluate(e,x,y,60000+seed,attempts=32) for _ in range(3)]
+    row=dict(logit_error=eq,nll=nll,det_coverage=det,det_accuracy=detacc,cache_ms=old.cache_time(e,x),deploy_bytes=sum(p.numel()*p.element_size() for p in e.parameters())+sum(p.numel()*p.element_size() for p in e.buffers()),peak_tensor_bytes=old.memory(e,x,y,seed) if profile else None)
+    for k in fixed[0]:row['fixed_'+k]=float(np.median([r[k] for r in fixed]))
+    for budget in (2,8):
+        rr=[old.evaluate(e,x,y,70000+seed*100+j,budget_ms=budget) for j in range(5)]
+        for k in rr[0]:row[f'budget{budget}_{k}']=float(np.mean([r[k] for r in rr]))
+    return row
 def main():
-    ap=argparse.ArgumentParser();ap.add_argument('--task',choices=TASKS,required=True);ap.add_argument('--seeds',required=True);ap.add_argument('--models',default=','.join(MODELS));ap.add_argument('--out',required=True);ap.add_argument('--ms',type=float,default=800);ap.add_argument('--profile',action='store_true');ap.add_argument('--decoders',default=','.join(DECODERS));a=ap.parse_args()
+    ap=argparse.ArgumentParser();ap.add_argument('--task',required=True,choices=TASKS);ap.add_argument('--seeds',required=True);ap.add_argument('--models',default=','.join(SCREEN));ap.add_argument('--out',required=True);ap.add_argument('--ms',type=float,default=800);ap.add_argument('--profile',action='store_true');a=ap.parse_args()
     with open(a.out,'w',newline='') as f:
         writer=None
         for seed in map(int,a.seeds.split(',')):
-            x,y,xt,yt=route_data(seed) if a.task=='routes' else v.data(seed,a.task)
-            kinds=a.models.split(',');random.Random(123+seed).shuffle(kinds)
+            x,y,xt,yt=data(seed,a.task);kinds=a.models.split(',');random.Random(9100+seed).shuffle(kinds)
             for kind in kinds:
-                m=make(kind,seed);p=sum(z.numel() for z in m.parameters());assert p<=2832,(kind,p)
-                steps,ms=v.train(m,x,y,seed,a.ms);m.eval()
-                e=v.Expanded(m) if isinstance(m,(v.Learned,v.Orth)) else m
-                with torch.inference_mode():eq=float((m(xt)-e(xt)).abs().max());assert eq<1e-4
-                legacy_mem=old.memory(e,xt,yt,seed) if a.profile and seed==int(a.seeds.split(',')[0]) else None
-                decoder_order=a.decoders.split(',');random.Random(20000+seed).shuffle(decoder_order)
-                for dk in decoder_order:
-                    for _ in range(2):decode(e,xt,yt,1,dk,attempts=32)
-                    r=dict(task=a.task,seed=seed,model=kind,decoder=dk,params=p,train_steps=steps,train_ms=ms,logit_error=eq,deploy_bytes=sum(z.numel()*z.element_size() for z in itertools.chain(e.parameters(),e.buffers())))
-                    fixed=[decode(e,xt,yt,50000+seed,dk,attempts=32) for j in range(3)]
-                    for k in fixed[0]:r['fixed_'+k]=float(np.median([z[k] for z in fixed]))
-                    for bud in (4,8):
-                        rs=[decode(e,xt,yt,60000+seed*100+j,dk,budget=bud) for j in range(3)]
-                        for k in rs[0]:r[f'b{bud}_{k}']=float(np.mean([z[k] for z in rs]))
-                    r['peak_tensor_bytes']=memory(e,xt,yt,seed,dk) if a.profile and seed==int(a.seeds.split(',')[0]) else None
-                    r['legacy_peak_tensor_bytes']=legacy_mem
-                    if writer is None:writer=csv.DictWriter(f,fieldnames=list(r));writer.writeheader()
-                    writer.writerow(r);f.flush();print(a.task,seed,kind,dk,steps,round(r['b8_cov'],2),round(r['fixed_cov'],2),flush=True)
-            if a.task=='routes':
-                for _ in range(2):classical(xt,yt)
-                cl=[classical(xt,yt) for _ in range(5)];print('CLASSICAL',seed,json.dumps(cl),flush=True)
+                m=make(kind,seed);p=sum(p.numel() for p in m.parameters());assert p<=2832,(kind,p)
+                steps,ms=train(m,x,y,seed,a.ms);m.eval();row=dict(task=a.task,seed=seed,model=kind,params=p,train_steps=steps,train_ms=ms)
+                row.update(evaluate(m,xt,yt,seed,a.profile))
+                if writer is None:writer=csv.DictWriter(f,fieldnames=list(row));writer.writeheader()
+                writer.writerow(row);f.flush();print(a.task,seed,kind,p,steps,round(row['budget8_coverage'],2),round(row['fixed_coverage'],2),flush=True)
 if __name__=='__main__':main()

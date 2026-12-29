@@ -1,0 +1,2304 @@
+{
+  "rows": 280,
+  "training_runs": 160,
+  "groups": [
+    {
+      "task": "entangled",
+      "regime": "steps",
+      "model": "direct",
+      "train_steps": 300.0,
+      "train_ms": 382.23401320000005,
+      "cache_ms": 0.1716266,
+      "peak_tensor_bytes": null,
+      "test_nll": 7.128045177459716,
+      "det_coverage": 6.4111328125,
+      "fixed_coverage": 5.1318359375,
+      "fixed_accuracy": 0.0137939453125,
+      "fixed_cpu_ms": 1.6452206999999999,
+      "budget2_coverage": 4.767795138888888,
+      "budget8_coverage": 19.446072048611107,
+      "budget8_unique": 1.555685763888889,
+      "budget8_attempts": 159.2888888888889,
+      "budget8_cpu_ms": 8.8087307,
+      "high_fraction": null,
+      "equivalence_error": null
+    },
+    {
+      "task": "entangled",
+      "regime": "steps",
+      "model": "elastic",
+      "train_steps": 300.0,
+      "train_ms": 762.8563752,
+      "cache_ms": 0.6014210999999999,
+      "peak_tensor_bytes": null,
+      "test_nll": 5.847195339202881,
+      "det_coverage": 20.5419921875,
+      "fixed_coverage": 21.0400390625,
+      "fixed_accuracy": 0.07579345703125,
+      "fixed_cpu_ms": 2.1637989,
+      "budget2_coverage": 1.3829210069444444,
+      "budget8_coverage": 48.19878472222222,
+      "budget8_unique": 3.8559027777777772,
+      "budget8_attempts": 155.02222222222218,
+      "budget8_cpu_ms": 8.985410522222223,
+      "high_fraction": 1.0,
+      "equivalence_error": 0.0
+    },
+    {
+      "task": "entangled",
+      "regime": "steps",
+      "model": "elastic_dense",
+      "train_steps": 300.0,
+      "train_ms": 762.8563752,
+      "cache_ms": 0.5267967,
+      "peak_tensor_bytes": null,
+      "test_nll": 5.847195339202881,
+      "det_coverage": 20.5419921875,
+      "fixed_coverage": 21.0400390625,
+      "fixed_accuracy": 0.07579345703125,
+      "fixed_cpu_ms": 2.0869980999999997,
+      "budget2_coverage": 2.6708984375,
+      "budget8_coverage": 49.391818576388886,
+      "budget8_unique": 3.951345486111111,
+      "budget8_attempts": 165.6888888888889,
+      "budget8_cpu_ms": 9.014650155555557,
+      "high_fraction": 1.0,
+      "equivalence_error": 0.0
+    },
+    {
+      "task": "entangled",
+      "regime": "steps",
+      "model": "elastic_high",
+      "train_steps": 300.0,
+      "train_ms": 762.8563752,
+      "cache_ms": 0.47998890000000005,
+      "peak_tensor_bytes": null,
+      "test_nll": 5.847195339202881,
+      "det_coverage": 20.5419921875,
+      "fixed_coverage": 21.0400390625,
+      "fixed_accuracy": 0.07579345703125,
+      "fixed_cpu_ms": 2.0377862,
+      "budget2_coverage": 4.845920138888889,
+      "budget8_coverage": 48.658311631944436,
+      "budget8_unique": 3.8926649305555556,
+      "budget8_attempts": 157.15555555555557,
+      "budget8_cpu_ms": 9.029386,
+      "high_fraction": 1.0,
+      "equivalence_error": 0.0
+    },
+    {
+      "task": "entangled",
+      "regime": "steps",
+      "model": "elastic_low",
+      "train_steps": 300.0,
+      "train_ms": 762.8563752,
+      "cache_ms": 0.2938288,
+      "peak_tensor_bytes": null,
+      "test_nll": 7.456801033020019,
+      "det_coverage": 4.4091796875,
+      "fixed_coverage": 5.8203125,
+      "fixed_accuracy": 0.0174560546875,
+      "fixed_cpu_ms": 1.8482888000000002,
+      "budget2_coverage": 4.900173611111111,
+      "budget8_coverage": 19.505208333333332,
+      "budget8_unique": 1.5604166666666668,
+      "budget8_attempts": 158.57777777777775,
+      "budget8_cpu_ms": 8.861489177777777,
+      "high_fraction": 0.0,
+      "equivalence_error": 0.0
+    },
+    {
+      "task": "entangled",
+      "regime": "steps",
+      "model": "latent",
+      "train_steps": 300.0,
+      "train_ms": 465.1934668,
+      "cache_ms": 0.5139596,
+      "peak_tensor_bytes": null,
+      "test_nll": 7.59227032661438,
+      "det_coverage": 2.5732421875,
+      "fixed_coverage": 2.79296875,
+      "fixed_accuracy": 0.0071533203125,
+      "fixed_cpu_ms": 2.0965253,
+      "budget2_coverage": 0.09223090277777776,
+      "budget8_coverage": 11.725802951388891,
+      "budget8_unique": 0.9380642361111111,
+      "budget8_attempts": 154.3111111111111,
+      "budget8_cpu_ms": 9.079881600000002,
+      "high_fraction": null,
+      "equivalence_error": null
+    },
+    {
+      "task": "entangled",
+      "regime": "steps",
+      "model": "scn",
+      "train_steps": 300.0,
+      "train_ms": 449.8448931,
+      "cache_ms": 0.3136743,
+      "peak_tensor_bytes": null,
+      "test_nll": 6.90866527557373,
+      "det_coverage": 9.1552734375,
+      "fixed_coverage": 9.7265625,
+      "fixed_accuracy": 0.03466796875,
+      "fixed_cpu_ms": 1.8839617,
+      "budget2_coverage": 8.409288194444445,
+      "budget8_coverage": 26.862521701388893,
+      "budget8_unique": 2.1490017361111113,
+      "budget8_attempts": 156.8,
+      "budget8_cpu_ms": 9.013328700000002,
+      "high_fraction": null,
+      "equivalence_error": null
+    },
+    {
+      "task": "entangled",
+      "regime": "time",
+      "model": "direct",
+      "train_steps": 615.8,
+      "train_ms": 800.6939617999999,
+      "cache_ms": 0.175887,
+      "peak_tensor_bytes": 1159168.0,
+      "test_nll": 6.132596826553344,
+      "det_coverage": 16.11328125,
+      "fixed_coverage": 13.1005859375,
+      "fixed_accuracy": 0.040185546875,
+      "fixed_cpu_ms": 1.7178584000000001,
+      "budget2_coverage": 12.476128472222223,
+      "budget8_coverage": 39.76345486111111,
+      "budget8_unique": 3.181076388888889,
+      "budget8_attempts": 160.0,
+      "budget8_cpu_ms": 8.825965366666667,
+      "high_fraction": null,
+      "equivalence_error": null
+    },
+    {
+      "task": "entangled",
+      "regime": "time",
+      "model": "elastic",
+      "train_steps": 307.9,
+      "train_ms": 801.1487245000001,
+      "cache_ms": 0.6252637000000001,
+      "peak_tensor_bytes": 1159168.0,
+      "test_nll": 5.798551034927368,
+      "det_coverage": 21.064453125,
+      "fixed_coverage": 22.109375,
+      "fixed_accuracy": 0.08062744140625,
+      "fixed_cpu_ms": 2.1940687,
+      "budget2_coverage": 0.0,
+      "budget8_coverage": 48.57693142361111,
+      "budget8_unique": 3.886154513888889,
+      "budget8_attempts": 149.68888888888887,
+      "budget8_cpu_ms": 8.92980661111111,
+      "high_fraction": 1.0,
+      "equivalence_error": 0.0
+    },
+    {
+      "task": "entangled",
+      "regime": "time",
+      "model": "elastic_dense",
+      "train_steps": 307.9,
+      "train_ms": 801.1487245000001,
+      "cache_ms": 0.5236549,
+      "peak_tensor_bytes": 1159270.4,
+      "test_nll": 5.798551034927368,
+      "det_coverage": 21.064453125,
+      "fixed_coverage": 22.109375,
+      "fixed_accuracy": 0.08062744140625,
+      "fixed_cpu_ms": 2.0614601,
+      "budget2_coverage": 6.696506076388888,
+      "budget8_coverage": 49.57682291666667,
+      "budget8_unique": 3.966145833333333,
+      "budget8_attempts": 158.57777777777775,
+      "budget8_cpu_ms": 9.002610855555556,
+      "high_fraction": 1.0,
+      "equivalence_error": 0.0
+    },
+    {
+      "task": "entangled",
+      "regime": "time",
+      "model": "elastic_high",
+      "train_steps": 307.9,
+      "train_ms": 801.1487245000001,
+      "cache_ms": 0.4725290999999999,
+      "peak_tensor_bytes": 1159172.8,
+      "test_nll": 5.798551034927368,
+      "det_coverage": 21.064453125,
+      "fixed_coverage": 22.109375,
+      "fixed_accuracy": 0.08062744140625,
+      "fixed_cpu_ms": 1.9705209,
+      "budget2_coverage": 6.895616319444445,
+      "budget8_coverage": 49.62022569444445,
+      "budget8_unique": 3.969618055555556,
+      "budget8_attempts": 157.51111111111112,
+      "budget8_cpu_ms": 9.034362944444444,
+      "high_fraction": 1.0,
+      "equivalence_error": 0.0
+    },
+    {
+      "task": "entangled",
+      "regime": "time",
+      "model": "elastic_low",
+      "train_steps": 307.9,
+      "train_ms": 801.1487245000001,
+      "cache_ms": 0.29152540000000005,
+      "peak_tensor_bytes": 1159168.0,
+      "test_nll": 7.463018608093262,
+      "det_coverage": 4.4873046875,
+      "fixed_coverage": 6.0302734375,
+      "fixed_accuracy": 0.0181884765625,
+      "fixed_cpu_ms": 1.7939183999999997,
+      "budget2_coverage": 5.228949652777778,
+      "budget8_coverage": 18.995768229166664,
+      "budget8_unique": 1.5196614583333332,
+      "budget8_attempts": 152.53333333333336,
+      "budget8_cpu_ms": 8.900738577777776,
+      "high_fraction": 0.0,
+      "equivalence_error": 0.0
+    },
+    {
+      "task": "entangled",
+      "regime": "time",
+      "model": "latent",
+      "train_steps": 506.3,
+      "train_ms": 800.6713416,
+      "cache_ms": 0.5202467,
+      "peak_tensor_bytes": 1159168.0,
+      "test_nll": 7.478280353546142,
+      "det_coverage": 3.6572265625,
+      "fixed_coverage": 3.5009765625,
+      "fixed_accuracy": 0.0091796875,
+      "fixed_cpu_ms": 2.0650433999999995,
+      "budget2_coverage": 0.419921875,
+      "budget8_coverage": 13.476019965277777,
+      "budget8_unique": 1.0780815972222222,
+      "budget8_attempts": 150.4,
+      "budget8_cpu_ms": 9.030936144444444,
+      "high_fraction": null,
+      "equivalence_error": null
+    },
+    {
+      "task": "entangled",
+      "regime": "time",
+      "model": "scn",
+      "train_steps": 506.5,
+      "train_ms": 800.9330580999999,
+      "cache_ms": 0.31586460000000005,
+      "peak_tensor_bytes": 1159172.8,
+      "test_nll": 6.587341070175171,
+      "det_coverage": 13.818359375,
+      "fixed_coverage": 16.708984375,
+      "fixed_accuracy": 0.0719970703125,
+      "fixed_cpu_ms": 1.8407615999999998,
+      "budget2_coverage": 11.884223090277777,
+      "budget8_coverage": 34.363064236111114,
+      "budget8_unique": 2.749045138888889,
+      "budget8_attempts": 156.8,
+      "budget8_cpu_ms": 8.900773566666667,
+      "high_fraction": null,
+      "equivalence_error": null
+    },
+    {
+      "task": "factorial",
+      "regime": "steps",
+      "model": "direct",
+      "train_steps": 300.0,
+      "train_ms": 375.35889710000004,
+      "cache_ms": 0.1667884,
+      "peak_tensor_bytes": null,
+      "test_nll": 6.5674680233001705,
+      "det_coverage": 9.140625,
+      "fixed_coverage": 8.3349609375,
+      "fixed_accuracy": 0.02374267578125,
+      "fixed_cpu_ms": 1.6167262999999998,
+      "budget2_coverage": 8.35177951388889,
+      "budget8_coverage": 28.700086805555554,
+      "budget8_unique": 2.296006944444444,
+      "budget8_attempts": 159.2888888888889,
+      "budget8_cpu_ms": 8.938818922222222,
+      "high_fraction": null,
+      "equivalence_error": null
+    },
+    {
+      "task": "factorial",
+      "regime": "steps",
+      "model": "elastic",
+      "train_steps": 300.0,
+      "train_ms": 769.665444,
+      "cache_ms": 0.6177844,
+      "peak_tensor_bytes": null,
+      "test_nll": 4.654276990890503,
+      "det_coverage": 32.1923828125,
+      "fixed_coverage": 39.9951171875,
+      "fixed_accuracy": 0.17667236328125,
+      "fixed_cpu_ms": 2.185502,
+      "budget2_coverage": 0.0,
+      "budget8_coverage": 70.78884548611111,
+      "budget8_unique": 5.663107638888889,
+      "budget8_attempts": 154.3111111111111,
+      "budget8_cpu_ms": 9.002566877777777,
+      "high_fraction": 0.998828125,
+      "equivalence_error": 0.0
+    },
+    {
+      "task": "factorial",
+      "regime": "steps",
+      "model": "elastic_dense",
+      "train_steps": 300.0,
+      "train_ms": 769.665444,
+      "cache_ms": 0.5255236,
+      "peak_tensor_bytes": null,
+      "test_nll": 4.654276990890503,
+      "det_coverage": 32.1923828125,
+      "fixed_coverage": 39.9951171875,
+      "fixed_accuracy": 0.17667236328125,
+      "fixed_cpu_ms": 2.0988615,
+      "budget2_coverage": 1.752387152777778,
+      "budget8_coverage": 70.73404947916666,
+      "budget8_unique": 5.658723958333333,
+      "budget8_attempts": 153.6,
+      "budget8_cpu_ms": 8.905186555555556,
+      "high_fraction": 0.998828125,
+      "equivalence_error": 0.0
+    },
+    {
+      "task": "factorial",
+      "regime": "steps",
+      "model": "elastic_high",
+      "train_steps": 300.0,
+      "train_ms": 769.665444,
+      "cache_ms": 0.45823680000000006,
+      "peak_tensor_bytes": null,
+      "test_nll": 4.6533736228942875,
+      "det_coverage": 32.1923828125,
+      "fixed_coverage": 40.029296875,
+      "fixed_accuracy": 0.17681884765625,
+      "fixed_cpu_ms": 1.9787202999999998,
+      "budget2_coverage": 9.098307291666668,
+      "budget8_coverage": 70.89192708333334,
+      "budget8_unique": 5.671354166666667,
+      "budget8_attempts": 155.73333333333332,
+      "budget8_cpu_ms": 9.002852722222222,
+      "high_fraction": 1.0,
+      "equivalence_error": 0.0
+    },
+    {
+      "task": "factorial",
+      "regime": "steps",
+      "model": "elastic_low",
+      "train_steps": 300.0,
+      "train_ms": 769.665444,
+      "cache_ms": 0.2968125,
+      "peak_tensor_bytes": null,
+      "test_nll": 6.2405863285064695,
+      "det_coverage": 17.9833984375,
+      "fixed_coverage": 14.1552734375,
+      "fixed_accuracy": 0.04462890625,
+      "fixed_cpu_ms": 1.8409488,
+      "budget2_coverage": 12.784830729166666,
+      "budget8_coverage": 39.30013020833333,
+      "budget8_unique": 3.144010416666667,
+      "budget8_attempts": 158.93333333333334,
+      "budget8_cpu_ms": 8.821958444444444,
+      "high_fraction": 0.0,
+      "equivalence_error": 0.0
+    },
+    {
+      "task": "factorial",
+      "regime": "steps",
+      "model": "latent",
+      "train_steps": 300.0,
+      "train_ms": 463.66674120000005,
+      "cache_ms": 0.5083172,
+      "peak_tensor_bytes": null,
+      "test_nll": 7.254233551025391,
+      "det_coverage": 3.7939453125,
+      "fixed_coverage": 4.287109375,
+      "fixed_accuracy": 0.011767578125,
+      "fixed_cpu_ms": 2.1170465000000003,
+      "budget2_coverage": 0.7915581597222221,
+      "budget8_coverage": 17.037217881944446,
+      "budget8_unique": 1.3629774305555555,
+      "budget8_attempts": 156.8,
+      "budget8_cpu_ms": 9.001118755555556,
+      "high_fraction": null,
+      "equivalence_error": null
+    },
+    {
+      "task": "factorial",
+      "regime": "steps",
+      "model": "scn",
+      "train_steps": 300.0,
+      "train_ms": 443.0847667,
+      "cache_ms": 0.30123580000000005,
+      "peak_tensor_bytes": null,
+      "test_nll": 5.05217719078064,
+      "det_coverage": 22.763671875,
+      "fixed_coverage": 29.833984375,
+      "fixed_accuracy": 0.12254638671875,
+      "fixed_cpu_ms": 1.8430991999999997,
+      "budget2_coverage": 24.88498263888889,
+      "budget8_coverage": 63.23133680555556,
+      "budget8_unique": 5.058506944444444,
+      "budget8_attempts": 160.0,
+      "budget8_cpu_ms": 8.854764522222222,
+      "high_fraction": null,
+      "equivalence_error": null
+    },
+    {
+      "task": "factorial",
+      "regime": "time",
+      "model": "direct",
+      "train_steps": 625.9,
+      "train_ms": 800.6021023000001,
+      "cache_ms": 0.16059130000000002,
+      "peak_tensor_bytes": 1159172.8,
+      "test_nll": 5.565486478805542,
+      "det_coverage": 19.8779296875,
+      "fixed_coverage": 20.8740234375,
+      "fixed_accuracy": 0.0700439453125,
+      "fixed_cpu_ms": 1.5873136999999997,
+      "budget2_coverage": 19.5849609375,
+      "budget8_coverage": 51.84407552083333,
+      "budget8_unique": 4.1475260416666675,
+      "budget8_attempts": 156.0888888888889,
+      "budget8_cpu_ms": 8.774846155555554,
+      "high_fraction": null,
+      "equivalence_error": null
+    },
+    {
+      "task": "factorial",
+      "regime": "time",
+      "model": "elastic",
+      "train_steps": 309.5,
+      "train_ms": 801.1794679000001,
+      "cache_ms": 0.6343460999999999,
+      "peak_tensor_bytes": 1159169.6,
+      "test_nll": 4.619872665405273,
+      "det_coverage": 32.734375,
+      "fixed_coverage": 40.751953125,
+      "fixed_accuracy": 0.1846923828125,
+      "fixed_cpu_ms": 2.5458939000000003,
+      "budget2_coverage": 2.2650824652777777,
+      "budget8_coverage": 71.95312499999999,
+      "budget8_unique": 5.75625,
+      "budget8_attempts": 162.13333333333335,
+      "budget8_cpu_ms": 8.984533177777777,
+      "high_fraction": 0.998046875,
+      "equivalence_error": 0.0
+    },
+    {
+      "task": "factorial",
+      "regime": "time",
+      "model": "elastic_dense",
+      "train_steps": 309.5,
+      "train_ms": 801.1794679000001,
+      "cache_ms": 0.5271349,
+      "peak_tensor_bytes": 1159169.6,
+      "test_nll": 4.619872665405273,
+      "det_coverage": 32.734375,
+      "fixed_coverage": 40.751953125,
+      "fixed_accuracy": 0.1846923828125,
+      "fixed_cpu_ms": 2.0736101,
+      "budget2_coverage": 5.247938368055557,
+      "budget8_coverage": 71.88368055555556,
+      "budget8_unique": 5.750694444444445,
+      "budget8_attempts": 157.15555555555554,
+      "budget8_cpu_ms": 8.988892533333333,
+      "high_fraction": 0.998046875,
+      "equivalence_error": 0.0
+    },
+    {
+      "task": "factorial",
+      "regime": "time",
+      "model": "elastic_high",
+      "train_steps": 309.5,
+      "train_ms": 801.1794679000001,
+      "cache_ms": 0.4556489,
+      "peak_tensor_bytes": 1159168.0,
+      "test_nll": 4.62105712890625,
+      "det_coverage": 32.734375,
+      "fixed_coverage": 40.7763671875,
+      "fixed_accuracy": 0.184765625,
+      "fixed_cpu_ms": 2.1710958,
+      "budget2_coverage": 9.739583333333334,
+      "budget8_coverage": 71.07964409722221,
+      "budget8_unique": 5.686371527777778,
+      "budget8_attempts": 154.3111111111111,
+      "budget8_cpu_ms": 9.092717833333335,
+      "high_fraction": 1.0,
+      "equivalence_error": 0.0
+    },
+    {
+      "task": "factorial",
+      "regime": "time",
+      "model": "elastic_low",
+      "train_steps": 309.5,
+      "train_ms": 801.1794679000001,
+      "cache_ms": 0.2946913,
+      "peak_tensor_bytes": 1159168.0,
+      "test_nll": 6.215541696548462,
+      "det_coverage": 18.681640625,
+      "fixed_coverage": 14.5556640625,
+      "fixed_accuracy": 0.04638671875,
+      "fixed_cpu_ms": 1.8455339,
+      "budget2_coverage": 11.52126736111111,
+      "budget8_coverage": 39.10915798611111,
+      "budget8_unique": 3.128732638888889,
+      "budget8_attempts": 151.46666666666664,
+      "budget8_cpu_ms": 8.876777677777778,
+      "high_fraction": 0.0,
+      "equivalence_error": 0.0
+    },
+    {
+      "task": "factorial",
+      "regime": "time",
+      "model": "latent",
+      "train_steps": 518.6,
+      "train_ms": 801.7394994,
+      "cache_ms": 0.49280999999999997,
+      "peak_tensor_bytes": 1159168.0,
+      "test_nll": 6.655594301223755,
+      "det_coverage": 6.9091796875,
+      "fixed_coverage": 8.3349609375,
+      "fixed_accuracy": 0.02481689453125,
+      "fixed_cpu_ms": 1.9571975,
+      "budget2_coverage": 0.9049479166666666,
+      "budget8_coverage": 28.40440538194444,
+      "budget8_unique": 2.2723524305555554,
+      "budget8_attempts": 156.0888888888889,
+      "budget8_cpu_ms": 8.968550633333333,
+      "high_fraction": null,
+      "equivalence_error": null
+    },
+    {
+      "task": "factorial",
+      "regime": "time",
+      "model": "scn",
+      "train_steps": 510.4,
+      "train_ms": 800.7680587000001,
+      "cache_ms": 0.3243951,
+      "peak_tensor_bytes": 1159168.0,
+      "test_nll": 4.451357078552246,
+      "det_coverage": 33.9794921875,
+      "fixed_coverage": 44.599609375,
+      "fixed_accuracy": 0.22801513671875,
+      "fixed_cpu_ms": 1.8665772,
+      "budget2_coverage": 38.79448784722223,
+      "budget8_coverage": 73.74186197916666,
+      "budget8_unique": 5.899348958333333,
+      "budget8_attempts": 154.31111111111113,
+      "budget8_cpu_ms": 8.797960833333333,
+      "high_fraction": null,
+      "equivalence_error": null
+    }
+  ],
+  "paired": [
+    {
+      "task": "entangled",
+      "regime": "steps",
+      "metric": "budget8_coverage",
+      "competitor": "scn",
+      "diff": 21.336263020833336,
+      "ci95": [
+        16.651850322163547,
+        26.020675719503124
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "entangled",
+      "regime": "steps",
+      "metric": "budget8_coverage",
+      "competitor": "direct",
+      "diff": 28.752712673611107,
+      "ci95": [
+        25.654823632352265,
+        31.85060171486995
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "entangled",
+      "regime": "steps",
+      "metric": "budget8_coverage",
+      "competitor": "latent",
+      "diff": 36.472981770833336,
+      "ci95": [
+        32.30325163598161,
+        40.64271190568506
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "entangled",
+      "regime": "steps",
+      "metric": "budget8_coverage",
+      "competitor": "elastic_low",
+      "diff": 28.693576388888886,
+      "ci95": [
+        25.260669146542387,
+        32.12648363123538
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "entangled",
+      "regime": "steps",
+      "metric": "budget8_coverage",
+      "competitor": "elastic_high",
+      "diff": -0.45952690972222215,
+      "ci95": [
+        -1.6794960159735206,
+        0.7604421965290764
+      ],
+      "higher": 3,
+      "lower": 5,
+      "ties": 2
+    },
+    {
+      "task": "entangled",
+      "regime": "steps",
+      "metric": "budget8_coverage",
+      "competitor": "elastic_dense",
+      "diff": -1.1930338541666665,
+      "ci95": [
+        -3.0943609088318125,
+        0.7082932004984792
+      ],
+      "higher": 2,
+      "lower": 6,
+      "ties": 2
+    },
+    {
+      "task": "entangled",
+      "regime": "steps",
+      "metric": "budget2_coverage",
+      "competitor": "scn",
+      "diff": -7.0263671875,
+      "ci95": [
+        -9.846260479881114,
+        -4.2064738951188865
+      ],
+      "higher": 0,
+      "lower": 10,
+      "ties": 0
+    },
+    {
+      "task": "entangled",
+      "regime": "steps",
+      "metric": "budget2_coverage",
+      "competitor": "direct",
+      "diff": -3.384874131944444,
+      "ci95": [
+        -5.6899370849215005,
+        -1.0798111789673879
+      ],
+      "higher": 2,
+      "lower": 8,
+      "ties": 0
+    },
+    {
+      "task": "entangled",
+      "regime": "steps",
+      "metric": "budget2_coverage",
+      "competitor": "latent",
+      "diff": 1.2906901041666667,
+      "ci95": [
+        -0.7883075873756542,
+        3.3696877957089875
+      ],
+      "higher": 2,
+      "lower": 2,
+      "ties": 6
+    },
+    {
+      "task": "entangled",
+      "regime": "steps",
+      "metric": "budget2_coverage",
+      "competitor": "elastic_low",
+      "diff": -3.5172526041666665,
+      "ci95": [
+        -6.17505345951648,
+        -0.8594517488168534
+      ],
+      "higher": 2,
+      "lower": 8,
+      "ties": 0
+    },
+    {
+      "task": "entangled",
+      "regime": "steps",
+      "metric": "budget2_coverage",
+      "competitor": "elastic_high",
+      "diff": -3.462999131944444,
+      "ci95": [
+        -7.562929567466144,
+        0.636931303577255
+      ],
+      "higher": 1,
+      "lower": 8,
+      "ties": 1
+    },
+    {
+      "task": "entangled",
+      "regime": "steps",
+      "metric": "budget2_coverage",
+      "competitor": "elastic_dense",
+      "diff": -1.2879774305555554,
+      "ci95": [
+        -7.433130417990151,
+        4.8571755568790405
+      ],
+      "higher": 2,
+      "lower": 2,
+      "ties": 6
+    },
+    {
+      "task": "entangled",
+      "regime": "steps",
+      "metric": "fixed_coverage",
+      "competitor": "scn",
+      "diff": 11.3134765625,
+      "ci95": [
+        7.795384551033343,
+        14.831568573966656
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "entangled",
+      "regime": "steps",
+      "metric": "fixed_coverage",
+      "competitor": "direct",
+      "diff": 15.908203125,
+      "ci95": [
+        13.371282973745195,
+        18.445123276254805
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "entangled",
+      "regime": "steps",
+      "metric": "fixed_coverage",
+      "competitor": "latent",
+      "diff": 18.2470703125,
+      "ci95": [
+        15.29318644073011,
+        21.20095418426989
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "entangled",
+      "regime": "steps",
+      "metric": "fixed_coverage",
+      "competitor": "elastic_low",
+      "diff": 15.2197265625,
+      "ci95": [
+        12.834832331464543,
+        17.604620793535457
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "entangled",
+      "regime": "steps",
+      "metric": "fixed_coverage",
+      "competitor": "elastic_high",
+      "diff": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "higher": 0,
+      "lower": 0,
+      "ties": 10
+    },
+    {
+      "task": "entangled",
+      "regime": "steps",
+      "metric": "fixed_coverage",
+      "competitor": "elastic_dense",
+      "diff": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "higher": 0,
+      "lower": 0,
+      "ties": 10
+    },
+    {
+      "task": "entangled",
+      "regime": "steps",
+      "metric": "cache_ms",
+      "competitor": "scn",
+      "diff": 0.28774679999999997,
+      "ci95": [
+        0.2576798030840149,
+        0.31781379691598505
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "entangled",
+      "regime": "steps",
+      "metric": "cache_ms",
+      "competitor": "direct",
+      "diff": 0.4297945,
+      "ci95": [
+        0.39596251286483103,
+        0.463626487135169
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "entangled",
+      "regime": "steps",
+      "metric": "cache_ms",
+      "competitor": "latent",
+      "diff": 0.08746150000000001,
+      "ci95": [
+        0.053571284714213796,
+        0.12135171528578623
+      ],
+      "higher": 9,
+      "lower": 1,
+      "ties": 0
+    },
+    {
+      "task": "entangled",
+      "regime": "steps",
+      "metric": "cache_ms",
+      "competitor": "elastic_low",
+      "diff": 0.3075923,
+      "ci95": [
+        0.2796335851685025,
+        0.33555101483149746
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "entangled",
+      "regime": "steps",
+      "metric": "cache_ms",
+      "competitor": "elastic_high",
+      "diff": 0.12143219999999999,
+      "ci95": [
+        0.09474473083845368,
+        0.1481196691615463
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "entangled",
+      "regime": "steps",
+      "metric": "cache_ms",
+      "competitor": "elastic_dense",
+      "diff": 0.07462440000000001,
+      "ci95": [
+        0.04219037846351182,
+        0.1070584215364882
+      ],
+      "higher": 9,
+      "lower": 1,
+      "ties": 0
+    },
+    {
+      "task": "entangled",
+      "regime": "steps",
+      "metric": "fixed_cpu_ms",
+      "competitor": "scn",
+      "diff": 0.27983719999999995,
+      "ci95": [
+        0.1720995573416484,
+        0.3875748426583515
+      ],
+      "higher": 9,
+      "lower": 1,
+      "ties": 0
+    },
+    {
+      "task": "entangled",
+      "regime": "steps",
+      "metric": "fixed_cpu_ms",
+      "competitor": "direct",
+      "diff": 0.5185782,
+      "ci95": [
+        0.34163197947101565,
+        0.6955244205289843
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "entangled",
+      "regime": "steps",
+      "metric": "fixed_cpu_ms",
+      "competitor": "latent",
+      "diff": 0.06727359999999993,
+      "ci95": [
+        -0.058558871910907084,
+        0.19310607191090695
+      ],
+      "higher": 8,
+      "lower": 2,
+      "ties": 0
+    },
+    {
+      "task": "entangled",
+      "regime": "steps",
+      "metric": "fixed_cpu_ms",
+      "competitor": "elastic_low",
+      "diff": 0.3155101,
+      "ci95": [
+        0.20820532356323174,
+        0.4228148764367683
+      ],
+      "higher": 9,
+      "lower": 1,
+      "ties": 0
+    },
+    {
+      "task": "entangled",
+      "regime": "steps",
+      "metric": "fixed_cpu_ms",
+      "competitor": "elastic_high",
+      "diff": 0.12601269999999992,
+      "ci95": [
+        0.01875210209143857,
+        0.23327329790856127
+      ],
+      "higher": 8,
+      "lower": 2,
+      "ties": 0
+    },
+    {
+      "task": "entangled",
+      "regime": "steps",
+      "metric": "fixed_cpu_ms",
+      "competitor": "elastic_dense",
+      "diff": 0.07680079999999996,
+      "ci95": [
+        -0.018631013891721157,
+        0.17223261389172106
+      ],
+      "higher": 9,
+      "lower": 1,
+      "ties": 0
+    },
+    {
+      "task": "entangled",
+      "regime": "time",
+      "metric": "budget8_coverage",
+      "competitor": "scn",
+      "diff": 14.2138671875,
+      "ci95": [
+        8.67386899220488,
+        19.75386538279512
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "entangled",
+      "regime": "time",
+      "metric": "budget8_coverage",
+      "competitor": "direct",
+      "diff": 8.8134765625,
+      "ci95": [
+        3.0986751250476843,
+        14.528277999952316
+      ],
+      "higher": 9,
+      "lower": 1,
+      "ties": 0
+    },
+    {
+      "task": "entangled",
+      "regime": "time",
+      "metric": "budget8_coverage",
+      "competitor": "latent",
+      "diff": 35.10091145833333,
+      "ci95": [
+        29.401956407354426,
+        40.79986650931223
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "entangled",
+      "regime": "time",
+      "metric": "budget8_coverage",
+      "competitor": "elastic_low",
+      "diff": 29.581163194444446,
+      "ci95": [
+        24.248549575782942,
+        34.91377681310595
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "entangled",
+      "regime": "time",
+      "metric": "budget8_coverage",
+      "competitor": "elastic_high",
+      "diff": -1.0432942708333364,
+      "ci95": [
+        -1.7794349891578274,
+        -0.30715355250884535
+      ],
+      "higher": 0,
+      "lower": 8,
+      "ties": 2
+    },
+    {
+      "task": "entangled",
+      "regime": "time",
+      "metric": "budget8_coverage",
+      "competitor": "elastic_dense",
+      "diff": -0.9998914930555586,
+      "ci95": [
+        -2.32264033074433,
+        0.3228573446332127
+      ],
+      "higher": 3,
+      "lower": 7,
+      "ties": 0
+    },
+    {
+      "task": "entangled",
+      "regime": "time",
+      "metric": "budget2_coverage",
+      "competitor": "scn",
+      "diff": -11.884223090277777,
+      "ci95": [
+        -14.937587655701439,
+        -8.830858524854115
+      ],
+      "higher": 0,
+      "lower": 10,
+      "ties": 0
+    },
+    {
+      "task": "entangled",
+      "regime": "time",
+      "metric": "budget2_coverage",
+      "competitor": "direct",
+      "diff": -12.476128472222223,
+      "ci95": [
+        -14.416005455787616,
+        -10.53625148865683
+      ],
+      "higher": 0,
+      "lower": 10,
+      "ties": 0
+    },
+    {
+      "task": "entangled",
+      "regime": "time",
+      "metric": "budget2_coverage",
+      "competitor": "latent",
+      "diff": -0.419921875,
+      "ci95": [
+        -0.7646460085016882,
+        -0.07519774149831177
+      ],
+      "higher": 0,
+      "lower": 5,
+      "ties": 5
+    },
+    {
+      "task": "entangled",
+      "regime": "time",
+      "metric": "budget2_coverage",
+      "competitor": "elastic_low",
+      "diff": -5.228949652777778,
+      "ci95": [
+        -5.931581763463429,
+        -4.5263175420921264
+      ],
+      "higher": 0,
+      "lower": 10,
+      "ties": 0
+    },
+    {
+      "task": "entangled",
+      "regime": "time",
+      "metric": "budget2_coverage",
+      "competitor": "elastic_high",
+      "diff": -6.895616319444445,
+      "ci95": [
+        -11.106014098526817,
+        -2.6852185403620714
+      ],
+      "higher": 0,
+      "lower": 9,
+      "ties": 1
+    },
+    {
+      "task": "entangled",
+      "regime": "time",
+      "metric": "budget2_coverage",
+      "competitor": "elastic_dense",
+      "diff": -6.696506076388888,
+      "ci95": [
+        -13.665833552699185,
+        0.2728213999214084
+      ],
+      "higher": 0,
+      "lower": 5,
+      "ties": 5
+    },
+    {
+      "task": "entangled",
+      "regime": "time",
+      "metric": "fixed_coverage",
+      "competitor": "scn",
+      "diff": 5.400390625,
+      "ci95": [
+        1.8596312243511077,
+        8.941150025648891
+      ],
+      "higher": 8,
+      "lower": 2,
+      "ties": 0
+    },
+    {
+      "task": "entangled",
+      "regime": "time",
+      "metric": "fixed_coverage",
+      "competitor": "direct",
+      "diff": 9.0087890625,
+      "ci95": [
+        5.63253822404678,
+        12.38503990095322
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "entangled",
+      "regime": "time",
+      "metric": "fixed_coverage",
+      "competitor": "latent",
+      "diff": 18.6083984375,
+      "ci95": [
+        14.91530949197147,
+        22.30148738302853
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "entangled",
+      "regime": "time",
+      "metric": "fixed_coverage",
+      "competitor": "elastic_low",
+      "diff": 16.0791015625,
+      "ci95": [
+        13.174271951514909,
+        18.98393117348509
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "entangled",
+      "regime": "time",
+      "metric": "fixed_coverage",
+      "competitor": "elastic_high",
+      "diff": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "higher": 0,
+      "lower": 0,
+      "ties": 10
+    },
+    {
+      "task": "entangled",
+      "regime": "time",
+      "metric": "fixed_coverage",
+      "competitor": "elastic_dense",
+      "diff": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "higher": 0,
+      "lower": 0,
+      "ties": 10
+    },
+    {
+      "task": "entangled",
+      "regime": "time",
+      "metric": "cache_ms",
+      "competitor": "scn",
+      "diff": 0.3093991,
+      "ci95": [
+        0.2861121334154237,
+        0.3326860665845763
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "entangled",
+      "regime": "time",
+      "metric": "cache_ms",
+      "competitor": "direct",
+      "diff": 0.4493767,
+      "ci95": [
+        0.4295720950315923,
+        0.4691813049684077
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "entangled",
+      "regime": "time",
+      "metric": "cache_ms",
+      "competitor": "latent",
+      "diff": 0.10501699999999999,
+      "ci95": [
+        0.08400405141916364,
+        0.12602994858083633
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "entangled",
+      "regime": "time",
+      "metric": "cache_ms",
+      "competitor": "elastic_low",
+      "diff": 0.3337383,
+      "ci95": [
+        0.3080159080740132,
+        0.3594606919259868
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "entangled",
+      "regime": "time",
+      "metric": "cache_ms",
+      "competitor": "elastic_high",
+      "diff": 0.15273459999999997,
+      "ci95": [
+        0.12857725390669558,
+        0.17689194609330436
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "entangled",
+      "regime": "time",
+      "metric": "cache_ms",
+      "competitor": "elastic_dense",
+      "diff": 0.10160879999999999,
+      "ci95": [
+        0.0725269097088386,
+        0.13069069029116137
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "entangled",
+      "regime": "time",
+      "metric": "fixed_cpu_ms",
+      "competitor": "scn",
+      "diff": 0.35330709999999993,
+      "ci95": [
+        0.28109865702570314,
+        0.4255155429742967
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "entangled",
+      "regime": "time",
+      "metric": "fixed_cpu_ms",
+      "competitor": "direct",
+      "diff": 0.4762103,
+      "ci95": [
+        0.404192859565343,
+        0.5482277404346569
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "entangled",
+      "regime": "time",
+      "metric": "fixed_cpu_ms",
+      "competitor": "latent",
+      "diff": 0.1290252999999999,
+      "ci95": [
+        0.06469830395954987,
+        0.19335229604044993
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "entangled",
+      "regime": "time",
+      "metric": "fixed_cpu_ms",
+      "competitor": "elastic_low",
+      "diff": 0.40015029999999996,
+      "ci95": [
+        0.3150162189790297,
+        0.4852843810209702
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "entangled",
+      "regime": "time",
+      "metric": "fixed_cpu_ms",
+      "competitor": "elastic_high",
+      "diff": 0.22354779999999996,
+      "ci95": [
+        0.03623702274604304,
+        0.4108585772539569
+      ],
+      "higher": 9,
+      "lower": 1,
+      "ties": 0
+    },
+    {
+      "task": "entangled",
+      "regime": "time",
+      "metric": "fixed_cpu_ms",
+      "competitor": "elastic_dense",
+      "diff": 0.13260859999999994,
+      "ci95": [
+        0.06678973304871785,
+        0.19842746695128202
+      ],
+      "higher": 9,
+      "lower": 1,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "steps",
+      "metric": "budget8_coverage",
+      "competitor": "scn",
+      "diff": 7.5575086805555545,
+      "ci95": [
+        -1.4164258278419704,
+        16.53144318895308
+      ],
+      "higher": 7,
+      "lower": 3,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "steps",
+      "metric": "budget8_coverage",
+      "competitor": "direct",
+      "diff": 42.08875868055555,
+      "ci95": [
+        34.657000575295605,
+        49.520516785815495
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "steps",
+      "metric": "budget8_coverage",
+      "competitor": "latent",
+      "diff": 53.751627604166664,
+      "ci95": [
+        46.79077430256534,
+        60.71248090576799
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "steps",
+      "metric": "budget8_coverage",
+      "competitor": "elastic_low",
+      "diff": 31.48871527777778,
+      "ci95": [
+        26.09000342082264,
+        36.88742713473292
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "steps",
+      "metric": "budget8_coverage",
+      "competitor": "elastic_high",
+      "diff": -0.10308159722222285,
+      "ci95": [
+        -0.973704761426634,
+        0.7675415669821882
+      ],
+      "higher": 5,
+      "lower": 5,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "steps",
+      "metric": "budget8_coverage",
+      "competitor": "elastic_dense",
+      "diff": 0.054796006944442865,
+      "ci95": [
+        -0.6842613060812451,
+        0.7938533199701309
+      ],
+      "higher": 5,
+      "lower": 2,
+      "ties": 3
+    },
+    {
+      "task": "factorial",
+      "regime": "steps",
+      "metric": "budget2_coverage",
+      "competitor": "scn",
+      "diff": -24.88498263888889,
+      "ci95": [
+        -32.93097236820827,
+        -16.8389929095695
+      ],
+      "higher": 0,
+      "lower": 10,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "steps",
+      "metric": "budget2_coverage",
+      "competitor": "direct",
+      "diff": -8.35177951388889,
+      "ci95": [
+        -10.380278514469712,
+        -6.323280513308067
+      ],
+      "higher": 0,
+      "lower": 10,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "steps",
+      "metric": "budget2_coverage",
+      "competitor": "latent",
+      "diff": -0.7915581597222221,
+      "ci95": [
+        -1.8285646488045324,
+        0.2454483293600882
+      ],
+      "higher": 0,
+      "lower": 5,
+      "ties": 5
+    },
+    {
+      "task": "factorial",
+      "regime": "steps",
+      "metric": "budget2_coverage",
+      "competitor": "elastic_low",
+      "diff": -12.784830729166666,
+      "ci95": [
+        -15.063189571686966,
+        -10.506471886646366
+      ],
+      "higher": 0,
+      "lower": 10,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "steps",
+      "metric": "budget2_coverage",
+      "competitor": "elastic_high",
+      "diff": -9.098307291666668,
+      "ci95": [
+        -17.174380668033653,
+        -1.022233915299683
+      ],
+      "higher": 0,
+      "lower": 7,
+      "ties": 3
+    },
+    {
+      "task": "factorial",
+      "regime": "steps",
+      "metric": "budget2_coverage",
+      "competitor": "elastic_dense",
+      "diff": -1.752387152777778,
+      "ci95": [
+        -4.98025768136726,
+        1.4754833758117043
+      ],
+      "higher": 0,
+      "lower": 2,
+      "ties": 8
+    },
+    {
+      "task": "factorial",
+      "regime": "steps",
+      "metric": "fixed_coverage",
+      "competitor": "scn",
+      "diff": 10.1611328125,
+      "ci95": [
+        1.8072116536833196,
+        18.515053971316682
+      ],
+      "higher": 7,
+      "lower": 3,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "steps",
+      "metric": "fixed_coverage",
+      "competitor": "direct",
+      "diff": 31.66015625,
+      "ci95": [
+        26.4841064999722,
+        36.8362060000278
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "steps",
+      "metric": "fixed_coverage",
+      "competitor": "latent",
+      "diff": 35.7080078125,
+      "ci95": [
+        30.33006775974694,
+        41.08594786525306
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "steps",
+      "metric": "fixed_coverage",
+      "competitor": "elastic_low",
+      "diff": 25.83984375,
+      "ci95": [
+        21.765303386407105,
+        29.914384113592895
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "steps",
+      "metric": "fixed_coverage",
+      "competitor": "elastic_high",
+      "diff": -0.0341796875,
+      "ci95": [
+        -0.08637957846187022,
+        0.01802020346187022
+      ],
+      "higher": 0,
+      "lower": 2,
+      "ties": 8
+    },
+    {
+      "task": "factorial",
+      "regime": "steps",
+      "metric": "fixed_coverage",
+      "competitor": "elastic_dense",
+      "diff": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "higher": 0,
+      "lower": 0,
+      "ties": 10
+    },
+    {
+      "task": "factorial",
+      "regime": "steps",
+      "metric": "cache_ms",
+      "competitor": "scn",
+      "diff": 0.3165486,
+      "ci95": [
+        0.28202469421945703,
+        0.351072505780543
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "steps",
+      "metric": "cache_ms",
+      "competitor": "direct",
+      "diff": 0.45099599999999995,
+      "ci95": [
+        0.43599984256447516,
+        0.46599215743552475
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "steps",
+      "metric": "cache_ms",
+      "competitor": "latent",
+      "diff": 0.10946719999999999,
+      "ci95": [
+        0.0865558120763207,
+        0.13237858792367926
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "steps",
+      "metric": "cache_ms",
+      "competitor": "elastic_low",
+      "diff": 0.32097190000000003,
+      "ci95": [
+        0.31142548548569293,
+        0.33051831451430713
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "steps",
+      "metric": "cache_ms",
+      "competitor": "elastic_high",
+      "diff": 0.1595476,
+      "ci95": [
+        0.12810206374009636,
+        0.19099313625990366
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "steps",
+      "metric": "cache_ms",
+      "competitor": "elastic_dense",
+      "diff": 0.09226079999999999,
+      "ci95": [
+        0.07350677042693254,
+        0.11101482957306744
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "steps",
+      "metric": "fixed_cpu_ms",
+      "competitor": "scn",
+      "diff": 0.3424028,
+      "ci95": [
+        0.17631219071026635,
+        0.5084934092897336
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "steps",
+      "metric": "fixed_cpu_ms",
+      "competitor": "direct",
+      "diff": 0.5687757000000001,
+      "ci95": [
+        0.38401054767117604,
+        0.7535408523288242
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "steps",
+      "metric": "fixed_cpu_ms",
+      "competitor": "latent",
+      "diff": 0.06845550000000003,
+      "ci95": [
+        -0.09993079916589803,
+        0.2368417991658981
+      ],
+      "higher": 8,
+      "lower": 2,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "steps",
+      "metric": "fixed_cpu_ms",
+      "competitor": "elastic_low",
+      "diff": 0.3445532,
+      "ci95": [
+        0.3091849012581065,
+        0.3799214987418935
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "steps",
+      "metric": "fixed_cpu_ms",
+      "competitor": "elastic_high",
+      "diff": 0.20678169999999993,
+      "ci95": [
+        0.05868244912075257,
+        0.3548809508792473
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "steps",
+      "metric": "fixed_cpu_ms",
+      "competitor": "elastic_dense",
+      "diff": 0.08664049999999998,
+      "ci95": [
+        0.044411695258231125,
+        0.12886930474176883
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "time",
+      "metric": "budget8_coverage",
+      "competitor": "scn",
+      "diff": -1.78873697916667,
+      "ci95": [
+        -9.442194398963363,
+        5.864720440630023
+      ],
+      "higher": 5,
+      "lower": 5,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "time",
+      "metric": "budget8_coverage",
+      "competitor": "direct",
+      "diff": 20.109049479166668,
+      "ci95": [
+        9.488374637477467,
+        30.72972432085587
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "time",
+      "metric": "budget8_coverage",
+      "competitor": "latent",
+      "diff": 43.54871961805556,
+      "ci95": [
+        37.3496568273837,
+        49.74778240872742
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "time",
+      "metric": "budget8_coverage",
+      "competitor": "elastic_low",
+      "diff": 32.84396701388889,
+      "ci95": [
+        26.60866476756301,
+        39.07926926021477
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "time",
+      "metric": "budget8_coverage",
+      "competitor": "elastic_high",
+      "diff": 0.8734809027777786,
+      "ci95": [
+        -1.721135081584051,
+        3.468096887139608
+      ],
+      "higher": 4,
+      "lower": 4,
+      "ties": 2
+    },
+    {
+      "task": "factorial",
+      "regime": "time",
+      "metric": "budget8_coverage",
+      "competitor": "elastic_dense",
+      "diff": 0.06944444444444287,
+      "ci95": [
+        -1.0868519719465752,
+        1.225740860835461
+      ],
+      "higher": 4,
+      "lower": 3,
+      "ties": 3
+    },
+    {
+      "task": "factorial",
+      "regime": "time",
+      "metric": "budget2_coverage",
+      "competitor": "scn",
+      "diff": -36.52940538194444,
+      "ci95": [
+        -47.1991750032951,
+        -25.859635760593783
+      ],
+      "higher": 0,
+      "lower": 10,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "time",
+      "metric": "budget2_coverage",
+      "competitor": "direct",
+      "diff": -17.31987847222222,
+      "ci95": [
+        -24.289098400325834,
+        -10.350658544118609
+      ],
+      "higher": 1,
+      "lower": 9,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "time",
+      "metric": "budget2_coverage",
+      "competitor": "latent",
+      "diff": 1.360134548611111,
+      "ci95": [
+        -3.848587734783804,
+        6.568856832006025
+      ],
+      "higher": 1,
+      "lower": 5,
+      "ties": 4
+    },
+    {
+      "task": "factorial",
+      "regime": "time",
+      "metric": "budget2_coverage",
+      "competitor": "elastic_low",
+      "diff": -9.256184895833332,
+      "ci95": [
+        -15.104404573597677,
+        -3.4079652180689877
+      ],
+      "higher": 1,
+      "lower": 9,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "time",
+      "metric": "budget2_coverage",
+      "competitor": "elastic_high",
+      "diff": -7.474500868055555,
+      "ci95": [
+        -14.023793017142282,
+        -0.9252087189688298
+      ],
+      "higher": 1,
+      "lower": 5,
+      "ties": 4
+    },
+    {
+      "task": "factorial",
+      "regime": "time",
+      "metric": "budget2_coverage",
+      "competitor": "elastic_dense",
+      "diff": -2.9828559027777786,
+      "ci95": [
+        -6.646060301316767,
+        0.6803484957612107
+      ],
+      "higher": 0,
+      "lower": 3,
+      "ties": 7
+    },
+    {
+      "task": "factorial",
+      "regime": "time",
+      "metric": "fixed_coverage",
+      "competitor": "scn",
+      "diff": -3.84765625,
+      "ci95": [
+        -11.649798933090533,
+        3.9544864330905325
+      ],
+      "higher": 6,
+      "lower": 4,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "time",
+      "metric": "fixed_coverage",
+      "competitor": "direct",
+      "diff": 19.8779296875,
+      "ci95": [
+        12.191765645291834,
+        27.564093729708166
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "time",
+      "metric": "fixed_coverage",
+      "competitor": "latent",
+      "diff": 32.4169921875,
+      "ci95": [
+        26.942928422941343,
+        37.89105595205866
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "time",
+      "metric": "fixed_coverage",
+      "competitor": "elastic_low",
+      "diff": 26.1962890625,
+      "ci95": [
+        22.132227534205697,
+        30.260350590794303
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "time",
+      "metric": "fixed_coverage",
+      "competitor": "elastic_high",
+      "diff": -0.0244140625,
+      "ci95": [
+        -0.07964250885737806,
+        0.03081438385737805
+      ],
+      "higher": 0,
+      "lower": 1,
+      "ties": 9
+    },
+    {
+      "task": "factorial",
+      "regime": "time",
+      "metric": "fixed_coverage",
+      "competitor": "elastic_dense",
+      "diff": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "higher": 0,
+      "lower": 0,
+      "ties": 10
+    },
+    {
+      "task": "factorial",
+      "regime": "time",
+      "metric": "cache_ms",
+      "competitor": "scn",
+      "diff": 0.309951,
+      "ci95": [
+        0.28604981950024944,
+        0.3338521804997505
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "time",
+      "metric": "cache_ms",
+      "competitor": "direct",
+      "diff": 0.47375480000000003,
+      "ci95": [
+        0.44911384463850657,
+        0.4983957553614935
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "time",
+      "metric": "cache_ms",
+      "competitor": "latent",
+      "diff": 0.1415361,
+      "ci95": [
+        0.09433251046801161,
+        0.18873968953198839
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "time",
+      "metric": "cache_ms",
+      "competitor": "elastic_low",
+      "diff": 0.33965480000000003,
+      "ci95": [
+        0.3169365993800039,
+        0.36237300061999617
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "time",
+      "metric": "cache_ms",
+      "competitor": "elastic_high",
+      "diff": 0.1786972,
+      "ci95": [
+        0.12516433892787998,
+        0.23223006107212002
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "time",
+      "metric": "cache_ms",
+      "competitor": "elastic_dense",
+      "diff": 0.10721119999999999,
+      "ci95": [
+        0.07815513904215123,
+        0.13626726095784877
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "time",
+      "metric": "fixed_cpu_ms",
+      "competitor": "scn",
+      "diff": 0.6793167,
+      "ci95": [
+        -0.08941000552389633,
+        1.4480434055238964
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "time",
+      "metric": "fixed_cpu_ms",
+      "competitor": "direct",
+      "diff": 0.9585801999999999,
+      "ci95": [
+        0.19902702168808017,
+        1.7181333783119195
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "time",
+      "metric": "fixed_cpu_ms",
+      "competitor": "latent",
+      "diff": 0.5886963999999999,
+      "ci95": [
+        -0.37001249675155023,
+        1.54740529675155
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "time",
+      "metric": "fixed_cpu_ms",
+      "competitor": "elastic_low",
+      "diff": 0.7003600000000001,
+      "ci95": [
+        -0.058575207092485204,
+        1.4592952070924854
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "time",
+      "metric": "fixed_cpu_ms",
+      "competitor": "elastic_high",
+      "diff": 0.3747980999999999,
+      "ci95": [
+        -0.11269986400016174,
+        0.8622960640001616
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    },
+    {
+      "task": "factorial",
+      "regime": "time",
+      "metric": "fixed_cpu_ms",
+      "competitor": "elastic_dense",
+      "diff": 0.47228380000000014,
+      "ci95": [
+        -0.27622045112397475,
+        1.220788051123975
+      ],
+      "higher": 10,
+      "lower": 0,
+      "ties": 0
+    }
+  ],
+  "gate": {
+    "min_high_fraction": 0.9921875,
+    "max_high_fraction": 1.0,
+    "all_high_models": 34,
+    "all_low_models": 0,
+    "models": 40,
+    "max_equivalence_error": 0.0
+  },
+  "max_train_ms_time": 809.840537,
+  "max_mean_inference_ms_8": 9.74599777777778,
+  "previous_fixed_step_check": {
+    "fixed_coverage": {
+      "count": 60,
+      "max_abs_difference": 0.0
+    },
+    "fixed_accuracy": {
+      "count": 60,
+      "max_abs_difference": 0.0
+    },
+    "det_coverage": {
+      "count": 60,
+      "max_abs_difference": 0.0
+    },
+    "test_nll": {
+      "count": 60,
+      "max_abs_difference": 1.239776611328125e-05
+    }
+  }
+}

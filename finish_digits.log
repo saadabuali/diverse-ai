@@ -1,6 +1,9 @@
-803 digits direct 306 84.94 84.94
-803 digits mode50 209 82.0 82.0
-803 digits sampled 217 82.23 73.81
-803 digits marginal 239 83.42 83.42
-803 digits mode25 234 81.37 81.37
-803 digits mode75 252 83.72 83.72
+digits 703 scn 1351 73 [('bit', 57.26, 49.82), ('pair', 57.26, 45.18), ('triple', 56.67, 37.27)]
+digits 703 pair_static_adam 1343 67 [('joint', 65.01, 45.57)]
+digits 703 dense_rms 1295 71 [('bit', 63.46, 57.62), ('pair', 63.46, 58.17), ('triple', 63.12, 49.19)]
+digits 703 dense_ada 1295 85 [('bit', 64.97, 59.55), ('pair', 64.97, 31.13), ('triple', 64.4, 38.86)]
+digits 703 dense_adam 1295 100 [('bit', 70.03, 32.86), ('pair', 70.03, 43.88), ('triple', 69.94, 50.64)]
+digits 703 densewide_rms 1404 106 [('bit', 67.02, 62.45), ('pair', 67.02, 46.98), ('triple', 67.11, 50.98)]
+digits 703 pair_static_rms 1343 46 [('joint', 59.53, 48.24)]
+digits 703 triple_static_rms 1391 72 [('joint', 61.99, 54.86)]
+digits 703 pair_input_rms 1367 60 [('joint', 71.56, 64.46)]

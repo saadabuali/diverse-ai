@@ -1,0 +1,11 @@
+model
+orth_reg         68.806667
+learned7         66.473333
+dense_matched    65.138889
+dense_same       63.485556
+orth_fixed       63.053333
+scn3             51.348889
+compact7         48.902222
+compact_dense    41.067778
+direct           37.641111
+Name: budget8_coverage_rounded, dtype: float64

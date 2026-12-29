@@ -1,24 +1,27 @@
-interaction 501 shallow_fast 1351 77 [('stream', 16.44), ('blockgray', 7.34), ('wide', 0.0)]
-interaction 501 compact_dense_fast 1347 128 [('stream', 25.8), ('blockgray', 18.26), ('wide', 12.66)]
-interaction 501 shallow 1351 77 [('stream', 7.36), ('blockgray', 11.62), ('wide', 18.68)]
-interaction 501 shallow_dense 1295 119 [('stream', 10.25), ('blockgray', 3.65), ('wide', 16.23)]
-interaction 501 compact_dense 1347 100 [('stream', 10.48), ('blockgray', 9.81), ('wide', 0.0)]
-interaction 501 compact_orthinit 1361 58 [('stream', 9.57), ('blockgray', 2.29), ('wide', 3.76)]
-interaction 501 compact_balance 1361 26 [('stream', 3.87), ('blockgray', 3.6), ('wide', 0.0)]
-interaction 501 compact_fast 1361 82 [('stream', 26.19), ('blockgray', 0.0), ('wide', 12.34)]
-interaction 502 shallow 1351 83 [('stream', 15.59), ('blockgray', 6.64), ('wide', 3.53)]
-interaction 502 compact_fast 1361 69 [('stream', 4.83), ('blockgray', 10.32), ('wide', 6.69)]
-interaction 502 shallow_dense 1295 96 [('stream', 7.01), ('blockgray', 4.75), ('wide', 9.64)]
-interaction 502 shallow_fast 1351 71 [('stream', 11.52), ('blockgray', 11.43), ('wide', 9.83)]
-interaction 502 compact_orthinit 1361 58 [('stream', 5.11), ('blockgray', 0.0), ('wide', 0.0)]
-interaction 502 compact_balance 1361 21 [('stream', 2.2), ('blockgray', 0.0), ('wide', 0.0)]
-interaction 502 compact_dense_fast 1347 56 [('stream', 8.06), ('blockgray', 0.0), ('wide', 5.35)]
-interaction 502 compact_dense 1347 96 [('stream', 6.93), ('blockgray', 0.0), ('wide', 0.0)]
-interaction 503 compact_orthinit 1361 62 [('stream', 6.04), ('blockgray', 6.14), ('wide', 0.0)]
-interaction 503 shallow 1351 89 [('stream', 18.44), ('blockgray', 19.66), ('wide', 15.79)]
-interaction 503 shallow_dense 1295 114 [('stream', 8.38), ('blockgray', 5.79), ('wide', 7.16)]
-interaction 503 compact_balance 1361 54 [('stream', 5.45), ('blockgray', 3.74), ('wide', 5.37)]
-interaction 503 compact_fast 1361 86 [('stream', 10.97), ('blockgray', 4.67), ('wide', 4.74)]
-interaction 503 shallow_fast 1351 82 [('stream', 31.05), ('blockgray', 0.0), ('wide', 7.73)]
-interaction 503 compact_dense 1347 105 [('stream', 28.27), ('blockgray', 26.4), ('wide', 28.56)]
-interaction 503 compact_dense_fast 1347 340 [('stream', 64.99), ('blockgray', 58.79), ('wide', 67.72)]
+interaction 30 compact_dense 1347 579 36.83 8.11
+interaction 30 direct 2832 596 34.4 9.57
+interaction 30 orth_fixed 2776 631 60.06 23.97
+interaction 30 learned7 2832 535 65.36 30.37
+interaction 30 scn3 2832 514 39.06 13.57
+interaction 30 dense_matched 2832 676 60.53 24.07
+interaction 30 dense_same 2776 676 61.3 24.37
+interaction 30 orth_reg 2832 413 62.81 28.71
+interaction 30 compact7 1361 524 36.96 12.3
+interaction 31 compact_dense 1347 667 34.2 11.18
+interaction 31 dense_matched 2832 623 54.6 21.29
+interaction 31 learned7 2832 510 62.71 30.18
+interaction 31 compact7 1361 525 45.76 18.75
+interaction 31 orth_reg 2832 416 61.29 29.3
+interaction 31 dense_same 2776 692 50.65 24.27
+interaction 31 orth_fixed 2776 601 56.39 22.51
+interaction 31 direct 2832 591 32.88 9.08
+interaction 31 scn3 2832 493 48.6 19.53
+interaction 32 orth_fixed 2776 621 58.5 23.97
+interaction 32 compact_dense 1347 659 29.29 8.5
+interaction 32 dense_same 2776 709 60.12 21.92
+interaction 32 learned7 2832 566 56.81 28.76
+interaction 32 direct 2832 616 34.56 12.06
+interaction 32 dense_matched 2832 591 65.17 21.83
+interaction 32 orth_reg 2832 433 68.62 28.52
+interaction 32 compact7 1361 584 55.9 19.19
+interaction 32 scn3 2832 622 38.15 12.89

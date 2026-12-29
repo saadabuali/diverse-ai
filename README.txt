@@ -1,18 +1,18 @@
-Experiment 014 — dense-space optimization, CPU-only
-Dependencies: Python 3, PyTorch (tested 2.10.0+cpu), numpy, pandas, scipy.
-All four tasks and streaming decoding are inherited from Experiment 013. 8 valid 12-bit outputs per input; 1536 train, 256 test; batch 64. The routes task is simulated. Screen seeds 601–603; validation seeds 611–620. All models share a batch RNG schedule for a given seed. Compact dense optimizers start from the same effective model as shallow SCN. Full-size controls use their prior dense architecture. Screened learning rates are embedded in experiment14.py (suffix in thousandths). Full controls use the selected compact RMSprop and Adam rates, not a separate full-size tuning sweep.
-Primary compact budget: 400 ms training process CPU time and 4 ms inference process CPU time per 256-input batch. Full controls: 800/8 ms. Both inference budgets evaluated on every model; 32/256 fixed attempts measured too. Three repetitions per decoding setting. Optimizer creation/warmup, data preparation, and factor expansion are outside timed budgets. Training can overrun by one step and late inference blocks are discarded. Timing was variable; largest actual training run 592.0 ms against 400 ms for a compact model. Maximum mean elapsed inference (three repeats) 14.64 ms against 4 ms and 40.23 ms against 8 ms. Fixed-attempt coverage helps distinguish timing effects. No hard memory cap, no total process RAM measurement. State byte counts include tensors, not Python overhead. Training step memory measured on a representative seed/task, inference memory on first validation seed per task, profiler-based additional tensor high-water estimates. Intervals unadjusted, paired over ten seeds averaging all four tasks.
+Experiment 011: Shared Reasoning Factorization, 2026-12-28
+CPU: AMD EPYC 9V74, PyTorch 2.10.0+cpu, one thread per worker.
 
-Reproduce (run commands from this folder):
-for task in factorial entangled interaction routes; do
- python experiment14.py --task "$task" --seeds 601,602,603 --out "screen_$task.csv" > "screen_$task.log" 2>&1 &
-done
-wait
-for task in factorial entangled interaction routes; do
- python experiment14.py --task "$task" --seeds 611,612,613,614,615,616,617,618,619,620 --models rms6,scn6,adafactor30,tangent12,adam12,factrms12,adamw12,sgd100,full_rms6,full_adam12 --profile --out "val_$task.csv" > "val_$task.log" 2>&1 &
-done
-wait
-python summarize14.py
-python profile_training.py
+Screening: nine methods, 3 tasks, seeds 30-32, 81 completed runs. Due to incremental file export truncation, the screen_results_from_logs.csv is reconstructed from all 81 console records (coverage rounded to 2 decimals). Full unrounded screening metrics are not claimed. Selection: highest average 8ms coverage orth_reg; compact7 selected for compression. All nine methods retained for independent validation.
+Validation: nine methods x three tasks x ten fresh seeds (100-109), 270 runs. All metrics are from complete fresh CSV records. Primary metric mean exact distinct valid coverage in a batch of 256 problems, with 8 ms CPU allowance and 800 ms training allowance. Secondary 32 attempts and 2 ms. All methods share cached probability sampling, verifier, Adam lr=.003, batch 64. Each seed/task has a distinct teacher, with 1536 training examples and 256 held-out examples, 8 distinct shuffled 12-bit correct outputs. Same teacher used for train/test within a seed. Interaction teacher uses fixed Walsh basis with input-dependent interaction strengths (not a neutral test of all possible bases). Mechanism controls start from the same effective function and encoder; their parameter counts are 2776 vs 2832. Dense_matched has 2832 with different encoder dimensions. Compact7 has 1361 vs compact_dense 1347. Original direct MLP has a narrow decoder bottleneck. Latent MLP omitted in this round, having been a weak baseline in prior experiments. Expanded deployment model bytes assume only fused weights retained; expansion is performed once before timing. Rank-three expanded SCN has 17184 bytes vs 11328 training parameter bytes, so it is not a strict deployment memory match. Rank-seven expansion reduces model weights from 11328 to 11104 bytes. Inference memory counts profiler-tracked dynamic tensor allocations, not RAM or training memory. No hard memory cap. CPU deadline check at block boundaries, late blocks discarded. Reported averages include overrun time; no strict time guarantee. Timing depends on hardware and scheduling. Confidence intervals are paired t intervals over 10 seed-level means, unadjusted for multiple comparisons. The additional half-budget diagnostic was decided after main validation and uses the same 10 seeds. No real-world generalization or scientific novelty established.
 
-Actual screening was interrupted by a runtime limit; factorial and routes seed 603 were rerun, and finish_*.csv supersede any incomplete records from original screen. screen.csv is the 216-record cleaned screening set. The validation contains 400 unique records, all completed. Timing-dependent results will vary with machine and load. Code for all dependencies inherited from Experiment 013 is included.
+Reproduce (Python 3, torch numpy pandas scipy; CPU only):
+for task in factorial entangled interaction; do python experiment.py --task "$task" --seeds 30,31,32 --out screen_$task.csv > screen_$task.log; done
+python screen_parse.py
+python experiment.py --task factorial --seeds 100,101,102,103,104 --profile --out val_factorial_a.csv
+python experiment.py --task factorial --seeds 105,106,107,108,109 --profile --out val_factorial_b.csv
+python experiment.py --task entangled --seeds 100,101,102,103,104,105,106,107,108,109 --profile --out val_entangled.csv
+python experiment.py --task interaction --seeds 100,101,102,103,104,105,106,107,108,109 --profile --out val_interaction.csv
+python summarize.py
+for task in factorial entangled interaction; do python half_budget.py --task "$task" --out half_$task.csv > half_$task.log; done
+python summarize_half.py
+
+We ran four validation workers concurrently; timings can differ if reproduced serially. All calculations used original truth targets and exact bitwise match. Actual measurements only, no extrapolated results.
