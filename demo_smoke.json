@@ -1,0 +1,55 @@
+{
+  "task": "factorial",
+  "seed": 42,
+  "steps": 100,
+  "rows": [
+    {
+      "model": "SCN",
+      "decoder": "random",
+      "params": 1361,
+      "deploy_bytes": 5220,
+      "train_ms": 131.562322,
+      "inference_ms": 11.336989,
+      "coverage_pct": 21.630859375,
+      "unique_per_context": 1.73046875,
+      "accuracy": 0.0093841552734375,
+      "attempts_per_context": 256
+    },
+    {
+      "model": "SCN",
+      "decoder": "stream",
+      "params": 1361,
+      "deploy_bytes": 5220,
+      "train_ms": 131.562322,
+      "inference_ms": 5.02733,
+      "coverage_pct": 36.865234375,
+      "unique_per_context": 2.94921875,
+      "accuracy": 0.0125885009765625,
+      "attempts_per_context": 256
+    },
+    {
+      "model": "Dense",
+      "decoder": "random",
+      "params": 1347,
+      "deploy_bytes": 5388,
+      "train_ms": 107.708713,
+      "inference_ms": 10.728953,
+      "coverage_pct": 12.646484375,
+      "unique_per_context": 1.01171875,
+      "accuracy": 0.00439453125,
+      "attempts_per_context": 256
+    },
+    {
+      "model": "Dense",
+      "decoder": "stream",
+      "params": 1347,
+      "deploy_bytes": 5388,
+      "train_ms": 107.708713,
+      "inference_ms": 4.518252,
+      "coverage_pct": 25.78125,
+      "unique_per_context": 2.0625,
+      "accuracy": 0.008758544921875,
+      "attempts_per_context": 256
+    }
+  ]
+}

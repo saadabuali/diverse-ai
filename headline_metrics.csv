@@ -1,0 +1,13 @@
+experiment,comparison,metric,units,candidate,baseline,relative_change_pct,delta,ci_low,ci_high,wins
+12,"Orthogonal SCN vs matched dense, both streaming",b8_cov,%,90.89274089,86.77246094,4.74837282,4.12027995,3.33203278,4.90852712,10.00000000
+12,"Streaming vs IID, same SCN",b8_cov,%,90.89274089,69.90193685,30.02893050,20.99080404,19.58142952,22.40017855,10.00000000
+12,"Streaming vs IID, same SCN",b8_ms,ms,5.09053474,8.32176057,-38.82863253,-3.23122583,,,
+12,"Streaming vs IID, same SCN",peak_tensor_bytes,bytes,405508.00000000,487424.00000000,-16.80590205,-81916.00000000,,,
+12,"Compact SCN vs compact dense, both streaming",b8_cov,%,82.50610352,70.86425781,16.42837456,11.64184570,8.65137549,14.63231592,10.00000000
+12,Compact SCN vs full-size matched dense,params,parameters,1361.00000000,2832.00000000,-51.94209040,-1471.00000000,,,
+12,Compact SCN vs full-size matched dense,deploy_bytes,bytes,5220.00000000,11328.00000000,-53.91949153,-6108.00000000,,,
+14,Dense Adafactor vs dense Adam,optimizer_state_bytes,bytes,964.00000000,10376.00000000,-90.70932922,-9412.00000000,,,
+15,Pair joint vs wider dense,f256_cov,%,60.78687871,69.25070202,-12.22200363,-8.46382332,-10.63186619,-6.29578045,0.00000000
+16,Mode distillation vs marginal distillation,f256_cov,%,81.80259693,77.28559029,5.84456510,4.51700664,3.27710558,5.75690769,10.00000000
+16,Mode distillation vs direct compact (total compute),f256_cov,%,81.80259693,86.28897154,-5.19924451,-4.48637462,-5.32163087,-3.65111836,0.00000000
+16,Mode distillation vs direct compact (student allowance),f256_cov,%,81.80259693,79.05040848,3.48156132,2.75218844,1.70254914,3.80182775,10.00000000

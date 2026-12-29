@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "experiments": 16,
+  "main_evaluation_rows": 23040,
+  "archived_python_files_compiled": 95,
+  "restored_exp015_shard_match": true,
+  "limitations": "Structural and aggregate checks of historical data; not independent reproduction of all training runs or a security audit."
+}

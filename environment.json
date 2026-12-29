@@ -1,0 +1,6 @@
+{
+  "python": "3.13.5",
+  "torch": "2.10.0+cpu",
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "threads_per_worker": 1
+}
